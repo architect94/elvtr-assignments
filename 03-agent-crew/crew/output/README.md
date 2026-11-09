@@ -1,0 +1,1 @@
+A crew run writes its results here: `freelance_briefs_opening_era.candidate.json` (ACCEPT or ACCEPT_WITH_CHANGES), or `review_REVISE_draft_NOT_APPROVED.json` (REVISE), plus `crew_result.json`, `run_log.json` and `run_state.json`. The recorded live run of November 1, 2026 is preserved unchanged in `../../evidence/live-run-2026-11-01/receipts/`.

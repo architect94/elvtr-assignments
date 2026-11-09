@@ -1,0 +1,6 @@
+ERROR: An ordinary first release reaches the guidance without fixture grants
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_loop_guidance.gd:34)
+       [1] run (res://tests/test_loop_guidance.gd:89)
+

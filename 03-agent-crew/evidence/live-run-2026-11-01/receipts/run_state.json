@@ -1,0 +1,238 @@
+{
+  "runId": "20261102T0140",
+  "startedAt": "2026-11-02T01:40:05.077Z",
+  "base": "http://127.0.0.1:3100",
+  "stages": {
+    "research": {
+      "issueId": "1c1a07fe-a5d6-4b4e-9bfc-20d367cb0431",
+      "identifier": "XAL-222",
+      "agent": "Historical Researcher",
+      "startedAt": "2026-11-02T01:40:05.836Z",
+      "output": {
+        "items": [
+          {
+            "kind": "Radio, television and audio repair assistance",
+            "earliest_date": "1971-11-01",
+            "prerequisites": "Customer or established repair shop; fault-appropriate skills, diagnostic tools, soldering tools, parts and service information. A client shop can supply the bench; novices need supervision.",
+            "rationale": "An established US service occupation before 1971. Opening-date availability is a plausible simulation bound conditional on a willing client, not a verified vacancy or guaranteed income.",
+            "source": "XAL-209 row 1, accepted matrix revision b7175e7e-c224-49db-8818-9e1b95b426ca; BLS Occupational Outlook Handbook 1963–64, pp. 427–429: https://fraser.stlouisfed.org/title/occupational-outlook-handbook-3964/occupational-outlook-handbook-1963-64-edition-497807/content/fulltext/bls_1375_1963pt2",
+            "confidence": "high"
+          },
+          {
+            "kind": "Electronics assembly and wiring",
+            "earliest_date": "1971-11-01",
+            "prerequisites": "Electronics shop or manufacturer supplying components, instructions, bench and tools; supervision or demonstrated assembly skill. Client-premises work avoids assuming a garage workshop is equipped.",
+            "rationale": "Contemporary manufacturing included electronic assembly and wiring. Paid work at opening is plausible; evidence for factory employment does not establish a plentiful casual subcontract market.",
+            "source": "XAL-209 row 2, accepted matrix revision b7175e7e-c224-49db-8818-9e1b95b426ca; BLS Occupational Outlook Handbook 1972–73, Assemblers, printed p. 529: https://files.eric.ed.gov/fulltext/ED063469.pdf (relevant passage was search-extracted; full publication not inspected).",
+            "confidence": "medium"
+          },
+          {
+            "kind": "Client-system contract programming",
+            "earliest_date": "1971-11-01",
+            "prerequisites": "Computing business or service bureau commissioning a defined task; compatible language and documentation; authorized client-machine access, or client-authorized bureau/time-sharing account with terminal, telephone connection and assigned usage costs.",
+            "rationale": "Commercial programming services and telephone-connected time-sharing predated opening. A founder could plausibly undertake a client task with arranged access; ordinary local shops cannot be assumed to own computers, and garage equipment provides no automatic mainframe access.",
+            "source": "XAL-209 row 3, accepted matrix revision b7175e7e-c224-49db-8818-9e1b95b426ca; Software Age September 1969 p. 43 (search-extracted advertisement): https://bitsavers.computerhistory.org/magazines/Software_Age/Software_Age_V03_N09_196909.pdf ; Forbes 1970 contemporary reprint: https://archive.computerhistory.org/resources/text/GEIS/102658919.time_sharing_forbes.1970.pdf",
+            "confidence": "medium"
+          },
+          {
+            "kind": "Paid electronics or hobbyist article",
+            "earliest_date": "1971-11-01",
+            "prerequisites": "Accepting editor, credible subject knowledge, manuscript and diagrams; tested project and photographs where required.",
+            "rationale": "Mims retrospectively reports payment for a Popular Electronics project article in 1970. A paid article was possible by opening, but submission is not acceptance and no immediate payment, fixed turnaround or repeatable daily demand is established.",
+            "source": "XAL-209 row 4, accepted matrix revision b7175e7e-c224-49db-8818-9e1b95b426ca; Forrest M. Mims III, first-person retrospective biography: https://forrestmims.org/biography/ ; specialist archive context: https://deramp.com/swtpc.com/PopularElectronics/Popular_Electronics.htm",
+            "confidence": "high"
+          },
+          {
+            "kind": "Commissioned technical instructions and diagrams",
+            "earliest_date": "1971-11-01",
+            "prerequisites": "Specific electronics client, publisher or service firm commissioning documentation; product access and client review; writing and drafting ability, typing supplies and any client-supplied test equipment.",
+            "rationale": "Technical writing and operating-instruction production existed before opening. An external paid commission is a plausible inference, not directly demonstrated by Mims writing instructions for his own company. No general freelance publisher market or video-game publishing contract pool is established.",
+            "source": "XAL-209 row 5, accepted matrix revision b7175e7e-c224-49db-8818-9e1b95b426ca; BLS Occupational Outlook Handbook 1963–64: https://fraser.stlouisfed.org/title/occupational-outlook-handbook-3964/occupational-outlook-handbook-1963-64-edition-497807/content/fulltext/bls_1375_1963pt2 ; Mims retrospective account: https://forrestmims.org/biography/",
+            "confidence": "medium"
+          },
+          {
+            "kind": "Existing non-video coin-op equipment servicing",
+            "earliest_date": "1971-11-01",
+            "prerequisites": "Operator with installed amusement machines and a service need; authorized access, model documentation, parts, suitable tools and mechanical/electrical competence. Operator workshop or supplied tools if needed.",
+            "rationale": "The Strong catalogs a Nutting Computer Quiz maintenance manual dated approximately 1968–early 1970s, supporting pre-video coin-op maintenance. A paid founder service arrangement is inferred; the record does not establish local freelance vacancies, unlimited routes or November 1 video-cabinet work.",
+            "source": "XAL-209 row 6, accepted matrix revision b7175e7e-c224-49db-8818-9e1b95b426ca; The Strong, Finding Aid to Alexander Smith's Nutting Associates Collection, pp. 2–3: https://museumofplay.org/app/uploads/2021/09/Finding-Aid-to-Alexander-Smiths-Nutting-Associates-collection_120817_.pdf (archival description; underlying manual not inspected).",
+            "confidence": "medium"
+          }
+        ]
+      },
+      "finishedAt": "2026-11-02T01:41:30.290Z",
+      "via": "document"
+    },
+    "design": {
+      "issueId": "bedc0399-6725-4920-9e2e-5533a583ad7b",
+      "identifier": "XAL-223",
+      "agent": "Economy & Balance Analyst",
+      "startedAt": "2026-11-02T01:41:30.447Z",
+      "output": {
+        "briefs": [
+          {
+            "id": "contract.radio_bench_v1",
+            "title": "The Radio Hums Along",
+            "description": "Help a repair shop chase a radio hum at its equipped bench. The shop supplies tools, parts and supervision. Your garage audience can wait.",
+            "introduced_on": "1971-11-01",
+            "repeatable": true,
+            "art": "work",
+            "work": 8,
+            "cash_cents": 38000,
+            "data": 2,
+            "research_basis": "Radio, television and audio repair assistance; XAL-209 row 1, accepted matrix revision b7175e7e-c224-49db-8818-9e1b95b426ca. Fictional supervised client job; payout/work/Data estimated for gameplay, not historical wages."
+          },
+          {
+            "id": "contract.wiring_batch_v1",
+            "title": "Wires Before Empires",
+            "description": "Wire a small batch at an electronics shop. Its bench, parts, tools and supervisor are ready. Your gaming empire needs rent first.",
+            "introduced_on": "1971-11-01",
+            "repeatable": true,
+            "art": "work",
+            "work": 10,
+            "cash_cents": 47000,
+            "data": 3,
+            "research_basis": "Electronics assembly and wiring; XAL-209 row 2, accepted matrix revision b7175e7e-c224-49db-8818-9e1b95b426ca. Fictional client-premises commission; repeat availability is a gameplay placeholder, not evidence of plentiful casual work; payout/work/Data estimated."
+          },
+          {
+            "id": "contract.client_report_v1",
+            "title": "Numbers Before High Scores",
+            "description": "Fix a service bureau's report program on its own machine. It supplies documentation, authorized access and machine time. High scores come later.",
+            "introduced_on": "1971-11-08",
+            "repeatable": true,
+            "art": "platforms",
+            "work": 14,
+            "cash_cents": 65000,
+            "data": 4,
+            "research_basis": "Client-system contract programming; XAL-209 row 3, accepted matrix revision b7175e7e-c224-49db-8818-9e1b95b426ca. Fictional defined task for a compatible programmer; client pays access costs; no garage mainframe assumed. Payout/work/Data estimated; repeat supply placeholder."
+          },
+          {
+            "id": "contract.switch_diagrams_v1",
+            "title": "Which Switch Is Which?",
+            "description": "Label a client's control diagram and tidy its instructions. The client supplies the equipment and reviews the copy. Future gamers may also appreciate labels.",
+            "introduced_on": "1971-11-15",
+            "repeatable": true,
+            "art": "letters",
+            "work": 6,
+            "cash_cents": 28000,
+            "data": 1,
+            "research_basis": "Commissioned technical instructions and diagrams; XAL-209 row 5, accepted matrix revision b7175e7e-c224-49db-8818-9e1b95b426ca. Fictional specific-client commission with product access; external freelance arrangement and repeat supply are gameplay placeholders; payout/work/Data estimated."
+          },
+          {
+            "id": "contract.quiz_service_v1",
+            "title": "The Quiz Machine Objects",
+            "description": "Service an operator's existing non-video quiz machine. The operator supplies its manual, tools and parts. It has questions about your career plans.",
+            "introduced_on": "1971-12-01",
+            "repeatable": true,
+            "art": "work",
+            "work": 12,
+            "cash_cents": 56000,
+            "data": 3,
+            "research_basis": "Existing non-video coin-op equipment servicing; XAL-209 row 6, accepted matrix revision b7175e7e-c224-49db-8818-9e1b95b426ca. Fictional operator commission requiring mechanical/electrical competence; no early video-cabinet route assumed. Payout/work/Data estimated; repeat supply placeholder."
+          }
+        ],
+        "affordability_note": "All amounts are provisional nominal game dollars for the opening era, not sourced historical fees; cash_cents is dollars times 100. Rates are $46.43-$47.50/work versus existing $50 and $46.43/work, with lower Data yield than the introductory brief. At 14 work/week, one wiring job uses 10 work, earns $470 on completion, pays $330 rent and leaves $140 plus 4 work for a game. Eight seven-day periods starting Nov 1, 8, 15, 22, 29 and Dec 6, 13, 20 each have cash in $470, rent out $330, net +$140; cumulative net is $140/$280/$420/$560/$700/$840/$980/$1120 by Dec 27. Reserve a full ninth $330 rent debit through Jan 1: $3760 receipts - $2970 reserved rent = $790 saved toward a first game, before other costs, with 32 work left across eight full weeks and the final five days uncommitted. Charging only eight rents leaves $1120; this is a rent-only trace, not a validated engine settlement schedule or a first-game cost claim. Two no-contract weeks among the eight instead yield 6*$470 - 9*$330 = -$150, showing the time-money cost; a subsequent wiring week restores $140 net. Completion-only pay requires starting liquidity for any rent due before the first payout; these briefs do not erase an existing crisis. Repeat supply is an explicit gameplay placeholder supported by fictional willing clients, not a historical vacancy claim; no paid article is used because acceptance/payment timing is unproven."
+      },
+      "finishedAt": "2026-11-02T01:43:26.380Z",
+      "via": "document"
+    },
+    "review": {
+      "issueId": "c9282684-98b9-4753-bb49-b2d757bf9b65",
+      "identifier": "XAL-224",
+      "agent": "Editor (Content & UI)",
+      "startedAt": "2026-11-02T01:43:26.601Z",
+      "output": {
+        "verdict": "ACCEPT_WITH_CHANGES",
+        "findings": [
+          {
+            "text": "Radio brief description ended 'Your garage audience can wait.' There is no audience at this stage of the opening; changed to 'Your first game can wait.'",
+            "severity": "LOW"
+          },
+          {
+            "text": "Switch-diagram brief used 'Future gamers may also appreciate labels.' The word 'gamers' reads as a modern term in a 1971 opening and the line was a stretch; reworded to 'Someday your own machines will need clear labels too.'",
+            "severity": "LOW"
+          },
+          {
+            "text": "Schema and Data scale NOT verified: the task rules forbid opening the checkout, so freelance_briefs_v1.json was not read. The art keys (work, platforms, letters), the data field, and the claim that Data yield is lower than the intro brief's could not be checked here. The briefs follow the field names the Analyst supplied (id, title, description, introduced_on, repeatable, art, work, cash_cents, data). Whoever integrates should validate against the schema.",
+            "severity": "LOW"
+          },
+          {
+            "text": "Pay/work scale checked by arithmetic: radio 8/$380 = $47.50/work, wiring 10/$470 = $47.00, client report 14/$650 = $46.43 (equals maintenance exactly), switch 6/$280 = $46.67, quiz 12/$560 = $46.67; intro is $50.00 and maintenance $46.43. All sit inside the existing band. Data per work (0.25-0.30, switch 0.17) is also in proportion. The affordability trace was recomputed and is correct (8 x $140 = $1120; $3760 - 9 x $330 = $790; 6 x $470 - 9 x $330 = -$150).",
+            "severity": "LOW"
+          },
+          {
+            "text": "Research support: every brief maps to a research row with earliest_date 1971-11-01, so all introduced_on dates (11-01, 11-08, 11-15, 12-01) are on or after the bound. The staggered dates after 11-01 are a pacing choice with no research reason; fine, but they should not be described as historical. Only radio and wiring are available on day one, so the first-week income is wiring at +$140 net or radio at +$50 net after one rent.",
+            "severity": "LOW"
+          },
+          {
+            "text": "Not proven: whether the first payout lands before the first rent debit. Completion-only pay needs 5 days of work at the stated 14 work/week for wiring, and rent is weekly. The Analyst's note concedes starting liquidity is needed. The engine's work accrual, rent timing and repeat/cooldown behaviour were not checked (content-only task), so the claim that a new founder can always cover rent from these briefs is unverified. The Architect/Economy Editor should settle it against the simulation.",
+            "severity": "MEDIUM"
+          },
+          {
+            "text": "Tone and invented history: descriptions stay within the research (client or shop supplies bench, tools, supervision, access; no garage mainframe; non-video machine only; no paid article). The Nutting Computer Quiz is not named, and no real firms or wages are claimed. research_basis correctly labels amounts and repeat supply as gameplay placeholders. Repeatability is fictional and should stay labelled that way in any player-facing history text.",
+            "severity": "LOW"
+          }
+        ],
+        "briefs": [
+          {
+            "id": "contract.radio_bench_v1",
+            "title": "The Radio Hums Along",
+            "description": "Help a repair shop chase a radio hum at its equipped bench. The shop supplies tools, parts and supervision. Your first game can wait.",
+            "introduced_on": "1971-11-01",
+            "repeatable": true,
+            "art": "work",
+            "work": 8,
+            "cash_cents": 38000,
+            "data": 2
+          },
+          {
+            "id": "contract.wiring_batch_v1",
+            "title": "Wires Before Empires",
+            "description": "Wire a small batch at an electronics shop. Its bench, parts, tools and supervisor are ready. Your gaming empire needs rent first.",
+            "introduced_on": "1971-11-01",
+            "repeatable": true,
+            "art": "work",
+            "work": 10,
+            "cash_cents": 47000,
+            "data": 3
+          },
+          {
+            "id": "contract.client_report_v1",
+            "title": "Numbers Before High Scores",
+            "description": "Fix a service bureau's report program on its own machine. It supplies documentation, authorized access and machine time. High scores come later.",
+            "introduced_on": "1971-11-08",
+            "repeatable": true,
+            "art": "platforms",
+            "work": 14,
+            "cash_cents": 65000,
+            "data": 4
+          },
+          {
+            "id": "contract.switch_diagrams_v1",
+            "title": "Which Switch Is Which?",
+            "description": "Label a client's control diagram and tidy its instructions. The client supplies the equipment and reviews the copy. Someday your own machines will need clear labels too.",
+            "introduced_on": "1971-11-15",
+            "repeatable": true,
+            "art": "letters",
+            "work": 6,
+            "cash_cents": 28000,
+            "data": 1
+          },
+          {
+            "id": "contract.quiz_service_v1",
+            "title": "The Quiz Machine Objects",
+            "description": "Service an operator's existing non-video quiz machine. The operator supplies its manual, tools and parts. It has questions about your career plans.",
+            "introduced_on": "1971-12-01",
+            "repeatable": true,
+            "art": "work",
+            "work": 12,
+            "cash_cents": 56000,
+            "data": 3
+          }
+        ]
+      },
+      "finishedAt": "2026-11-02T02:11:59.926Z",
+      "via": "document"
+    }
+  }
+}

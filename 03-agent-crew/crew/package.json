@@ -1,0 +1,15 @@
+{
+  "name": "eog-opening-era-work-crew",
+  "version": "1.0.0",
+  "description": "Evolution of Gaming: three Paperclip agents produce opening-era (Nov-Dec 1971) freelance contract briefs for the game.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node eog_crew.mjs",
+    "resume": "node eog_crew.mjs --resume",
+    "mock": "node test/mock_paperclip.mjs",
+    "test": "node test/run_mock_test.mjs"
+  },
+  "dependencies": {}
+}

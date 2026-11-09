@@ -1,0 +1,31 @@
+flowchart LR
+    Z([Zach runs: node eog_content_pipeline.mjs<br/>decisions.json = his answers from the hub])
+    G[("EOG checkout<br/>docs/gdd class GDD §2 §3 Table G<br/>_shared/rules.md design constants<br/>source/data: freelance_briefs_v1 · opening_origin · founder_origins_v1 · platform_catalogue_v1")]
+    O{{"eog_content_pipeline.mjs — orchestrator<br/>retrieve, brief each stage, poll, validate,<br/>feed errors back (≤2), gate on the critic, resume"}}
+    RET[/"0 · RETRIEVE (code)<br/>retrieval.json: every source + sha256,<br/>excerpts the writer may use"/]
+    VAL[/"3 · VALIDATE (code)<br/>loader schemas · dates ≥ 1971-11-01 ·<br/>ids · pay vs rent · {cash} once · no library"/]
+
+    subgraph PC["Paperclip server (localhost:3100) — every hand-off is an issue + a crew-output document"]
+        H["1 · Historical Researcher (Codex)<br/>plausibility matrix, period notes,<br/>anachronisms to avoid"]
+        W["2 · Content Pipeline Builder (Codex)<br/>three JSON files in the loaders' shapes:<br/>briefs · opening story · founder openings"]
+        C["4 · Editor (Content & UI) (Claude)<br/>critic: per-file verdict against retrieval.json,<br/>voice check, findings"]
+        L["5 · Build & Release Technician (Codex)<br/>lane B: write files, run 4 suites headless,<br/>commit, exact counts"]
+    end
+
+    OUT[/"6 · RECORD<br/>output/files/*.json · SHA256SUMS.txt<br/>crew_result.json · run_log.json<br/>REVISE×2 or load failure → NOT approved (exit 3)"/]
+
+    Z --> O
+    G -- "read before anything is generated" --> RET --> O
+    O -- "① brief + sources" --> H
+    H -- "② research JSON" --> O
+    O -- "③ brief + sources + research" --> W
+    W -- "④ three files" --> VAL
+    VAL -- "errors as a comment, re-armed" --> W
+    VAL -- "valid" --> O
+    O -- "⑤ sources + research + draft" --> C
+    C -- "⑥ verdict per file + final" --> O
+    O -. "REVISE once: findings back to ②" .-> W
+    O -- "⑦ files as a document" --> L
+    L -- "⑧ commit + suite counts" --> O
+    O --> OUT
+    OUT -. "accepted files → PR for main (Zach merges)" .-> G

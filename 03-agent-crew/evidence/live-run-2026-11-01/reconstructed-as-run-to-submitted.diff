@@ -1,0 +1,122 @@
+5,7c5,7
+< // Three agents coordinate through the local Paperclip server to produce game-ready
+< // data for Evolution of Gaming: new freelance contract briefs that open in
+< // November–December 1971, in the exact schema of source/data/freelance_briefs_v1.json.
+---
+> // Three agents coordinate through the local Paperclip server to produce an EOG-format
+> // content candidate for Evolution of Gaming: new freelance contract briefs that open in
+> // November–December 1971, shaped like source/data/freelance_briefs_v1.json.
+10c10
+< //   2. Economy & Balance Analyst    -> turns that research into game-ready contract briefs
+---
+> //   2. Economy & Balance Analyst    -> turns that research into contract briefs on EOG's scale
+15,16c15,16
+< // the agent posts its JSON document, validates every stage, and finally checks the result
+< // against the game's own schema and economy numbers before writing it to ./output.
+---
+> // the agent posts its JSON document, validates every stage, applies the reviewer's verdict as a gate,
+> // and checks the final fields/shapes and an illustrative economy scenario before writing ./output.
+17a18,19
+> // Exit codes: 0 candidate written (ACCEPT / ACCEPT_WITH_CHANGES), 3 reviewer said REVISE (draft kept, not approved),
+> //             2 a stage timed out, 1 any other stop (e.g. Paperclip unreachable). Finished stages are kept for --resume.
+21,23c23,25
+< // Needs:   Node 18+ (built-in fetch). No npm packages. No API keys: the local Paperclip
+< //          board API needs no credentials, and the agents use the AI accounts already
+< //          connected inside Paperclip.
+---
+> // Needs:   Node 18+ (built-in fetch). No npm packages and no keys embedded here. A live run needs my
+> //          configured local Paperclip server (local-trust board API) with these agents and their AI
+> //          accounts connected inside Paperclip.
+117c119,121
+<   let issue = saved?.issueId ? await api("GET", `/api/issues/${saved.issueId}`) : null;
+---
+>   // A saved, unfinished stage is reused only if the same agent still owns it; a reviewer swap starts a fresh issue.
+>   if (saved?.issueId && saved.agent !== agent.name) say(`${stage.label}: agent changed from ${saved.agent} to ${agent.name}; opening a fresh issue (previous: ${saved.identifier})`);
+>   let issue = saved?.issueId && saved.agent === agent.name ? await api("GET", `/api/issues/${saved.issueId}`) : null;
+142c146
+<         say(`${stage.label}: output accepted (${out.via}), ${stage.summary(out.parsed)}`);
+---
+>         say(`${stage.label}: valid output received (${out.via}), ${stage.summary(out.parsed)}`);
+233c237,238
+<     agentName: "Editor (Content & UI)",
+---
+>     // Independent reviewer. Override with REVIEWER_AGENT (e.g. a Codex-backed agent if the Claude account is down).
+>     agentName: process.env.REVIEWER_AGENT || "Editor (Content & UI)",
+236c241
+< YOUR ROLE: Editor (Content & UI), independent reviewer.
+---
+> YOUR ROLE: independent reviewer (editorial and content review for this crew).
+280c285,288
+<   // Deterministic: best repeatable brief available each week from the opening to the first existing contract.
+---
+>   // ILLUSTRATIVE SCENARIO, not a maximum and not a payout-timing proof.
+>   // Each 7-day week from the opening to the first existing contract, the founder repeats the single repeatable
+>   // brief with the highest pay per work, as many WHOLE times as fit in 14 work. Other mixes of jobs can earn more
+>   // in the same work budget, and the engine's real payout and rent timing is not modelled here.
+292d299
+<   const weeksWithWork = plan.filter((p) => p.brief).length;
+296,298c303,306
+<     weeks_simulated: week, weeks_with_paid_work: weeksWithWork,
+<     max_paid_work_cents: earned, garage_rent_cents: rent,
+<     rent_covered_pct: Math.round((100 * earned) / rent),
+---
+>     scenario: "illustrative: highest pay-per-work repeatable brief, whole repetitions within 14 work per week; not a maximum; payout timing not modelled",
+>     weeks_simulated: week, weeks_with_paid_work: plan.filter((p) => p.brief).length,
+>     scenario_paid_work_cents: earned, garage_rent_cents: rent,
+>     scenario_rent_covered_pct: Math.round((100 * earned) / rent),
+302d309
+<     note: "Upper bound: founder spends every week on paid work and builds no game. A real player trades some of these weeks for development.",
+321a329,333
+>   // Review gate. Valid JSON is not the same as an approved result.
+>   //   ACCEPT               -> candidate file, no open findings carried
+>   //   ACCEPT_WITH_CHANGES  -> candidate file, unresolved findings carried inside it
+>   //   REVISE               -> NOT approved: draft kept as evidence only, exit code 3
+>   const verdict = outputs.review.verdict;
+324c336
+<   if (finalProblems.length) throw new Error("Final briefs failed the game schema check: " + finalProblems.join("; "));
+---
+>   if (finalProblems.length) throw new Error("Final briefs failed the crew field/shape check: " + finalProblems.join("; "));
+325a338,348
+>   const unresolved = (outputs.review.findings || []).filter((f) => verdict !== "ACCEPT" || f.severity !== "LOW");
+>   const result = {
+>     game: "Evolution of Gaming", run_id: state.runId, finished_at: new Date().toISOString(),
+>     stages: Object.fromEntries(STAGES.map((s) => [s.key, { agent: s.agentName, issue: state.stages[s.key].identifier, via: state.stages[s.key].via, startedAt: state.stages[s.key].startedAt, finishedAt: state.stages[s.key].finishedAt }])),
+>     research: outputs.research, design: outputs.design, review: { verdict, findings: outputs.review.findings },
+>     orchestrator_checks: {
+>       field_shape: "PASS (crew-defined fields and ranges)",
+>       engine_compatibility: "PENDING (not checked against the game loader)",
+>       economy_scenario: check,
+>     },
+>   };
+327c350,360
+<   const gameReady = {
+---
+>   if (verdict === "REVISE") {
+>     writeFileSync(join(OUT, "review_REVISE_draft_NOT_APPROVED.json"), JSON.stringify({
+>       status: "NOT APPROVED - reviewer verdict REVISE; draft kept as evidence only, do not load into the game",
+>       findings: outputs.review.findings, draft_briefs: final,
+>     }, null, 2));
+>     writeFileSync(join(OUT, "crew_result.json"), JSON.stringify({ ...result, outcome: "REVISE - not approved" }, null, 2));
+>     say(`Reviewer (${STAGES[2].agentName}) verdict REVISE: no candidate written. Draft and findings saved as evidence in output/review_REVISE_draft_NOT_APPROVED.json`);
+>     return 3;
+>   }
+> 
+>   const candidate = {
+328a362,363
+>     review_status: verdict === "ACCEPT" ? "accepted candidate - not yet merged into the game" : "candidate accepted with changes - unresolved findings below; not yet merged into the game",
+>     unresolved_findings: unresolved,
+332,340c367,370
+<   writeFileSync(join(OUT, "freelance_briefs_opening_era.json"), JSON.stringify(gameReady, null, 2));
+<   writeFileSync(join(OUT, "crew_result.json"), JSON.stringify({
+<     game: "Evolution of Gaming", run_id: state.runId, finished_at: new Date().toISOString(),
+<     stages: Object.fromEntries(STAGES.map((s) => [s.key, { agent: s.agentName, issue: state.stages[s.key].identifier, via: state.stages[s.key].via, startedAt: state.stages[s.key].startedAt, finishedAt: state.stages[s.key].finishedAt }])),
+<     research: outputs.research, design: outputs.design, review: { verdict: outputs.review.verdict, findings: outputs.review.findings },
+<     orchestrator_checks: { schema: "PASS", economy: check },
+<   }, null, 2));
+<   say(`Done. Editor verdict ${outputs.review.verdict}. ${final.length} briefs written to output/freelance_briefs_opening_era.json`);
+<   say(`Economy check: ${check.opens_before_january} briefs open before 1972-01-01; paid work could cover up to ${check.rent_covered_pct}% of Nov–Dec garage rent`);
+---
+>   writeFileSync(join(OUT, "freelance_briefs_opening_era.candidate.json"), JSON.stringify(candidate, null, 2));
+>   writeFileSync(join(OUT, "crew_result.json"), JSON.stringify({ ...result, outcome: `${verdict} - EOG-format content candidate` }, null, 2));
+>   say(`Done. Reviewer (${STAGES[2].agentName}) verdict ${verdict}. ${final.length} briefs written to output/freelance_briefs_opening_era.candidate.json (${unresolved.length} unresolved findings carried)`);
+>   say(`Field/shape check PASS; engine compatibility pending. Illustrative scenario (best pay-per-work job, whole repeats): ${check.scenario_rent_covered_pct}% of Nov–Dec rent; not a maximum, payout timing not modelled`);

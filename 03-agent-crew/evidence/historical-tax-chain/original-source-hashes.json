@@ -1,0 +1,38 @@
+[
+  {
+    "sourceFile": "results-reviewed.json",
+    "sha256": "590B17EC31D5F0C4A39E25522978A8110C1A5CD0917D0D0C50711F7CE8A031CF"
+  },
+  {
+    "sourceFile": "REPORT.md",
+    "sha256": "DA7E13343E77A65C33E9BFEDE67C8BB27151771BDE26B3405B4FA7A83FFC1FB2"
+  },
+  {
+    "sourceFile": "merge-test_crisis_pause.stdout.log",
+    "sha256": "5DDE7264BC26B7A8D9D5DCB39A6CE70E0C9C0D036B8DB82E8933F42CC66BC15A"
+  },
+  {
+    "sourceFile": "merge-test_finance.stdout.log",
+    "sha256": "C894F7BF27AE96052FF188F3923F0B44CCED769F3E9E39FB1AA0EC5DD3D20271"
+  },
+  {
+    "sourceFile": "merge-test_year_end_tax.stdout.log",
+    "sha256": "0697331C6BABE4428FE2DD8AC62520BB372D5CAA725EC618599DF1E8F84275BC"
+  },
+  {
+    "sourceFile": "merge-test_pipeline.stdout.log",
+    "sha256": "8000E60AB337FA007D0221B3A348FEE0231DE76A415856237025C36075C3B3CE"
+  },
+  {
+    "sourceFile": "merge-test_opening_budget.stdout.log",
+    "sha256": "45DAA899A7FCC8347CA346EE7A9C155AC0EC92CA063AF94171551740DBCDF93C"
+  },
+  {
+    "sourceFile": "merge-test_loop_guidance.stderr.log",
+    "sha256": "92FDA2E057531671F527CECF20B74B85EFC6A2982B72CA5101052B9913CC71F7"
+  },
+  {
+    "sourceFile": "merge-test_garage_chapter.stderr.log",
+    "sha256": "8C9D1D4869E28D2A803B0D24DAF79CD0DE000549756DD0D7DB12A2BD0ED61654"
+  }
+]

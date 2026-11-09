@@ -1,0 +1,203 @@
+{
+  "computed": "2026-11-01 PT, from the unchanged live-run briefs in evidence/live-run-2026-11-01/receipts/; no agents re-run",
+  "rent": {
+    "weeks": 9,
+    "per_week_cents": 33000,
+    "total_cents": 297000
+  },
+  "A_recorded_orchestrator_scenario": {
+    "label": "illustrative: single highest pay-per-work job, whole repetitions within 14 work/week (what the live run's economy check computed)",
+    "total_cents": 342000,
+    "pct_of_rent": 115,
+    "weeks": [
+      [
+        "1971-11-01",
+        "contract.radio_bench_v1",
+        1,
+        38000
+      ],
+      [
+        "1971-11-08",
+        "contract.radio_bench_v1",
+        1,
+        38000
+      ],
+      [
+        "1971-11-15",
+        "contract.radio_bench_v1",
+        1,
+        38000
+      ],
+      [
+        "1971-11-22",
+        "contract.radio_bench_v1",
+        1,
+        38000
+      ],
+      [
+        "1971-11-29",
+        "contract.radio_bench_v1",
+        1,
+        38000
+      ],
+      [
+        "1971-12-06",
+        "contract.radio_bench_v1",
+        1,
+        38000
+      ],
+      [
+        "1971-12-13",
+        "contract.radio_bench_v1",
+        1,
+        38000
+      ],
+      [
+        "1971-12-20",
+        "contract.radio_bench_v1",
+        1,
+        38000
+      ],
+      [
+        "1971-12-27",
+        "contract.radio_bench_v1",
+        1,
+        38000
+      ]
+    ],
+    "why_not_a_maximum": "The radio job has the best pay per work ($47.50) but only fits once in 14 work ($380). The wiring job alone pays $470 in the same week, and some two-job mixes pay more."
+  },
+  "B_best_whole_job_mix_per_week": {
+    "label": "illustrative comparison: best whole-job mix that fits 14 work in each 7-day week, no carry-over between weeks",
+    "total_cents": 574000,
+    "pct_of_rent": 193,
+    "weeks": [
+      [
+        "1971-11-01",
+        [
+          [
+            "contract.wiring_batch_v1",
+            1
+          ]
+        ],
+        47000
+      ],
+      [
+        "1971-11-08",
+        [
+          [
+            "contract.client_report_v1",
+            1
+          ]
+        ],
+        65000
+      ],
+      [
+        "1971-11-15",
+        [
+          [
+            "contract.radio_bench_v1",
+            1
+          ],
+          [
+            "contract.switch_diagrams_v1",
+            1
+          ]
+        ],
+        66000
+      ],
+      [
+        "1971-11-22",
+        [
+          [
+            "contract.radio_bench_v1",
+            1
+          ],
+          [
+            "contract.switch_diagrams_v1",
+            1
+          ]
+        ],
+        66000
+      ],
+      [
+        "1971-11-29",
+        [
+          [
+            "contract.radio_bench_v1",
+            1
+          ],
+          [
+            "contract.switch_diagrams_v1",
+            1
+          ]
+        ],
+        66000
+      ],
+      [
+        "1971-12-06",
+        [
+          [
+            "contract.radio_bench_v1",
+            1
+          ],
+          [
+            "contract.switch_diagrams_v1",
+            1
+          ]
+        ],
+        66000
+      ],
+      [
+        "1971-12-13",
+        [
+          [
+            "contract.radio_bench_v1",
+            1
+          ],
+          [
+            "contract.switch_diagrams_v1",
+            1
+          ]
+        ],
+        66000
+      ],
+      [
+        "1971-12-20",
+        [
+          [
+            "contract.radio_bench_v1",
+            1
+          ],
+          [
+            "contract.switch_diagrams_v1",
+            1
+          ]
+        ],
+        66000
+      ],
+      [
+        "1971-12-27",
+        [
+          [
+            "contract.radio_bench_v1",
+            1
+          ],
+          [
+            "contract.switch_diagrams_v1",
+            1
+          ]
+        ],
+        66000
+      ]
+    ]
+  },
+  "C_analyst_trace": {
+    "label": "Economy Analyst's own estimate (stage 2): one wiring job per week",
+    "receipts_cents": 376000,
+    "rent_reserved_cents": 297000,
+    "saved_cents": 79000,
+    "explanation": "Eight $470 wiring payments (periods starting Nov 1 through Dec 20) against nine weeks of rent reserved through Jan 1: $3,760 - $2,970 = $790. Different assumption from A and B."
+  },
+  "limits": "None of these calculations models the engine's real work accrual, completion-only payout timing, or rent debit schedule. The reviewer's MEDIUM finding (does the first payout land before the first rent bill?) remains open."
+}

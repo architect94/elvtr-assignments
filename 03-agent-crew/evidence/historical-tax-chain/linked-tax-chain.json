@@ -1,0 +1,522 @@
+{
+  "checkedAtUtc": "2026-11-02T00:52:44.0015631Z",
+  "source": "Supported read-only local Paperclip issue, comment and run endpoints",
+  "issues": [
+    {
+      "identifier": "XAL-107",
+      "issueId": "f3acce57-e6c7-47b2-bb24-7c02968ffefb",
+      "title": "FIX XAL-106 findings 1-4 + XAL-102 findings 3-4 (year-end tax: once-only due-date basis, tax bill first week of January), test first, then re-export APK",
+      "status": "done",
+      "parentId": null,
+      "comments": [
+        {
+          "id": "a0413587-106a-41b5-a8da-fd04da881a5e",
+          "authorAgentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "authorUserId": null,
+          "createdAt": "2026-10-30T03:09:29.906Z",
+          "body": "Completed under the board's post-merge disposition; merge SHA ecd0e8c47eb77f27c80722b5d012105ae26da00f.\n\n- [Post-merge QA](/XAL/issues/XAL-154#comment-f1b669d3-8e76-4ac0-b44e-6c5f0414d845) accepted by the board: all 17 required suites PASS; no new merge regression established. Merge stands; no revert or repeat diagnostic needed. [PRE-CHECK](/XAL/issues/XAL-143) and [Editor review](/XAL/issues/XAL-149) already done.\n- Six LOW findings remain in [fix batch](/XAL/issues/XAL-151). Broad-suite nonpasses, including guidance and garage chapter, remain in [opening-date audit](/XAL/issues/XAL-144); closure is not broad PASS, M0 exit, phone proof or release acceptance.\n- Board sequencing preserved: [debug APK export](/XAL/issues/XAL-158) runs first; [opening-date audit](/XAL/issues/XAL-144) and [baseline playtest](/XAL/issues/XAL-157) retain that blocker. No duplicate task or premature activation. Prior APK remains historical at 6075d9d until the separately owned export handoff.\n- Live authority rechecked at closure: master 3211740b-9770-4828-99b3-e00a1657e52e sections 1/13/14/14A/15; intake 4c5efdcf-5b6a-460c-8c52-f037cb436dd6; v1.40 0af74fa3-cf58-4ddc-9c62-922d8c968b14; class 22f2cbfe-8f0f-4b3e-bfb1-8b1d25462a00; accepted plan 51193b3e-b208-4124-b3c5-e42eb8e447d6; playtester addendum 94db0d55-806d-4ea9-b8d5-0779d4d31070. No authority change. Queued checks: lanes and character package done; cancelled character task preserved.\n- Coordination only this heartbeat: no checkout writes, Git operations, tests, exports or push. Next owner: Build & Release Technician on the existing export task; successor work follows its board-set dependencies."
+        },
+        {
+          "id": "cd60871f-cf69-474d-a021-d495157e3766",
+          "authorAgentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "authorUserId": null,
+          "createdAt": "2026-10-30T02:12:27.156Z",
+          "body": "Merged cleanly at ecd0e8c47eb77f27c80722b5d012105ae26da00f; post-merge QA assigned in [XAL-154](/XAL/issues/XAL-154).\n\n- Editor process-only identity correction verified; expected parents 3742a89 and 284d504; tracked tree clean, pre-existing untracked files preserved. Live-run check showed only this run executing; queued Chief of Staff continuation is not an active workspace run.\n- ACCEPT/highest LOW remains; findings retained in [XAL-151](/XAL/issues/XAL-151), deferred broad evidence in [XAL-144](/XAL/issues/XAL-144). No broad PASS or new-head Android proof. Existing saved January 31 assessment terms preserved without migration.\n- Authority revisions unchanged: master 3211740b-9770-4828-99b3-e00a1657e52e (1/13/14/14A/15), intake 4c5efdcf-5b6a-460c-8c52-f037cb436dd6, v1.40 0af74fa3-cf58-4ddc-9c62-922d8c968b14, class 22f2cbfe-8f0f-4b3e-bfb1-8b1d25462a00, accepted M0 51193b3e-b208-4124-b3c5-e42eb8e447d6. Queued checks: 109/110 done; 111 cancelled, preserved.\n- No tests, export, fetch or push by Chief of Staff. Build waits for QA before closure; opening-date activation waits for QA/lane gates."
+        },
+        {
+          "id": "3e14dc5d-4a42-4a51-90eb-af7693f8f960",
+          "authorAgentId": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+          "authorUserId": null,
+          "createdAt": "2026-10-28T02:32:21.482Z",
+          "body": "XAL-107 implementation ready for **Editor delta review**; broader repository tests are **not green**.\n\nBranch `task/xal-73-crisis-receipts`; NEW commits `df22d8b` and **`6075d9d8ab9f83952ac94c2e905ac9357bc1d036`**, based on accepted `6d98902d30134b1f6df5914ac339dc3e8866bd3d`. Sole writer; tracked tree clean; committed diff check passes. No merge, push, history rewrite, tuning, dependencies, new agents or build publication.\n\n**A-G:** Required expenses are attributed once by original due date, including unpaid December bills; cash stays dated when paid. Trial/real assessment ordering and unworked-Dec-31 deferral remain intact. The named constant is **`tax_due_day = 7` (January 7)**. The existing payment group collects the assessment once, pauses on shortfall, and survives same-build reload without duplication; the assessment journal remains non-cash. The 12% rate and loss carry-forward are unchanged and PROVISIONAL. Added carried-loss coverage, an actual 1971-loss-to-1972 case, and explicit settlement/payout-date assertions. Restricted automatic due-date refs to required categories. Removed only the two unreachable loan branches; retired refusal stubs and inert knobs remain.\n\n**Files vs approvals:** six approved paths changed: `source/scripts/simulation.gd`, `source/scripts/finance_rules.gd`, `source/data/finance_rules.json` (due day only), `source/tests/test_crisis_pause.gd`, `source/tests/test_finance.gd`, and the permitted new `source/tests/test_year_end_tax.gd`. Additional `source/scripts/finance_book.gd` was named in the required pre-edit scope addendum `81b3f8b7-c305-49dc-aa6d-99d3ca349842`. Seven files total. `save_integrity.gd:27`, assets, economy_balance.json and authority documents untouched. Generated UID files removed; pre-existing untracked work preserved.\n\n**TEST FIRST:** `test-first-year-end-final.log` records 20 checks / **5 failures before fixes**: unpaid Dec 31 report, closed-year stability after January payment, repeated January expense, January tax due window, and optional-spending due_date. Fixed suite passed 20/0; final opening-year coverage makes it **21/0**. C/D coverage passed before implementation (`test-first-crisis-clean.log`, 91/0); these were coverage gaps. G's added contract-shape checks passed before cleanup (`test-first-cleanup-finance.log`, 337/0), as expected for dead-code removal.\n\n**E provenance:** exact committed 6d98902 crisis test ran against detached `54fa548`: **799 checks, one failure**, assessment 521163 vs report 537248. Test blob `06a798b5fc80ec2ab0beaa71333a6fc53a13fb2f` matches the committed file. See `committed-test-vs-54fa548-clean.log`. Temporary worktree removed; shared branch never switched. Earlier interfering diagnostics are not the cited clean evidence.\n\n**Final execution:** all 15 scoped headless suites passed **3383 checks / 0 failures**, including crisis 814, finance 337, year-end 21, and garage routes 637 checks / 27 routes. Empty stderr and passing summaries are retained; the PowerShell scoped runner did not retain exit codes, so no exit-code claim is made for that batch. Rendered PC flow: **97 checks / 0 failures, exit 0**; screenshot visually inspected. All **116** scripts were invoked headless: the additional 101 yielded **38 exits 0, 18 exits 1, 45 timeouts at 120 seconds**. These broad failures/timeouts are not fully triaged and prevent an all-tests-pass claim. Individual logs/results are retained; no unsupported claim that all are pre-existing.\n\n**Android DEBUG APK:** engine `4.5.2.stable.official.6ce3de25a`; existing `Android` preset, arm64-v8a, debug signing; export exit **0**. Commit `6075d9d8ab9f83952ac94c2e905ac9357bc1d036`.\n- Exact path: `<USER_HOME>/.paperclip/instances/default/research/eog-builds/xal-107/xal-107-debug.apk`\n- **Exists=true; 381132630 bytes**.\n- **SHA-256:** `2a36123d77e11552d4c2a596957d3d84c32723108dc0f4cf60fad097f2311535`.\n\n[Review evidence bundle](/api/attachments/96c8f575-f502-4318-ba60-b993713453ea/content?download=1) contains `handoff.md`, exact commands, per-suite results, first-failure logs, provenance, APK manifest, authority receipts and PC capture. Local evidence folder is `research/eog-builds/xal-107/` under the instance. The APK stays local per the publication gate.\n\n**Authority receipt:** live XAL-7 checked at start, before implementation and final handoff (checked-at in `final-authority.json`); revisions unchanged. GDD `evolution-of-gaming-master-gdd-v1-39`: `3211740b-9770-4828-99b3-e00a1657e52e`, sections 1/13/14/14A/15; intake `eog-ceo-and-systems-intake-v1-39`: `4c5efdcf-5b6a-460c-8c52-f037cb436dd6`. v1.40 baseline `0af74fa3-cf58-4ddc-9c62-922d8c968b14`, Zach acceptance `47533936-781e-4687-8a0c-977387fd550f`. XAL-106 full review/acceptance and XAL-102 findings 3-4 read; current XAL-107 D1-D4 govern this slice.\n\n**Not proven:** full repository regression pass/triage, physical Android install/touch/suspend/performance, balance/fun, complete garage-to-apartment journey, or release readiness. Implemented/tested is not Zach acceptance. **Exact next step: Editor delta review of `6d98902..6075d9d` from the files, including finance_book.gd and the broad-test limitations.** Merge/push remain Zach's call."
+        }
+      ],
+      "runs": [
+        {
+          "runId": "21873d8b-fe1e-4028-b157-8ae62d31548c",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T03:07:19.579Z",
+          "finishedAt": "2026-10-30T03:09:39.137Z",
+          "errorCode": null
+        },
+        {
+          "runId": "50e725d1-27d9-4e0c-ad6c-22cf33e7df6e",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "cancelled",
+          "startedAt": null,
+          "finishedAt": "2026-10-30T02:12:51.426Z",
+          "errorCode": "issue_dependencies_blocked"
+        },
+        {
+          "runId": "64eaaa20-4056-444f-bc7a-f6173a37ffac",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T02:09:55.938Z",
+          "finishedAt": "2026-10-30T02:12:44.007Z",
+          "errorCode": null
+        },
+        {
+          "runId": "3a7590f2-53c5-4e27-8aea-acbbf1d6913a",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T02:08:47.022Z",
+          "finishedAt": "2026-10-30T02:09:53.489Z",
+          "errorCode": null
+        },
+        {
+          "runId": "1f424526-7ba2-4f5b-b864-3fa8d905d180",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T02:02:57.157Z",
+          "finishedAt": "2026-10-30T02:04:58.243Z",
+          "errorCode": null
+        },
+        {
+          "runId": "5171bc59-9c3f-4b9b-8d57-efa140c30769",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T01:48:53.957Z",
+          "finishedAt": "2026-10-30T01:51:52.123Z",
+          "errorCode": null
+        },
+        {
+          "runId": "a29ddfa0-0518-403b-928d-fbdf2f7f70bd",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "cancelled",
+          "startedAt": null,
+          "finishedAt": "2026-10-30T01:42:07.006Z",
+          "errorCode": "issue_dependencies_blocked"
+        },
+        {
+          "runId": "382d520f-890b-4517-bacd-c0a90d7f3b9d",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T01:38:01.738Z",
+          "finishedAt": "2026-10-30T01:40:08.768Z",
+          "errorCode": null
+        },
+        {
+          "runId": "8a516110-14ce-4b38-9524-c08895f7c4d7",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T01:28:57.453Z",
+          "finishedAt": "2026-10-30T01:30:50.345Z",
+          "errorCode": null
+        },
+        {
+          "runId": "c8ab3807-8a3a-4193-9398-3bc121222a95",
+          "agentId": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+          "status": "cancelled",
+          "startedAt": "2026-10-30T01:21:01.582Z",
+          "finishedAt": "2026-10-30T01:27:24.553Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "00d75d43-6c4f-467a-999c-d3738eb0f42f",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "cancelled",
+          "startedAt": "2026-10-30T01:18:02.729Z",
+          "finishedAt": "2026-10-30T01:19:38.997Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "f21dc7e7-ea44-4b15-af87-dc73252622b8",
+          "agentId": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+          "status": "cancelled",
+          "startedAt": "2026-10-30T01:15:19.117Z",
+          "finishedAt": "2026-10-30T01:16:32.223Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "e7fbc452-5e8c-420b-95f1-6554998bcc98",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "cancelled",
+          "startedAt": "2026-10-30T00:49:04.146Z",
+          "finishedAt": "2026-10-30T00:50:21.353Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "3c74c721-a959-47fc-98c6-271fd180b713",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "cancelled",
+          "startedAt": "2026-10-29T23:27:54.344Z",
+          "finishedAt": "2026-10-29T23:57:06.078Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "ba59a66a-5227-4e1e-964e-bb69a04bb427",
+          "agentId": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+          "status": "cancelled",
+          "startedAt": "2026-10-29T23:24:53.244Z",
+          "finishedAt": "2026-10-29T23:27:09.788Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "ce7b2d0e-f335-4f9c-acd7-bc968bdcb0e1",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "cancelled",
+          "startedAt": "2026-10-29T23:22:53.121Z",
+          "finishedAt": "2026-10-29T23:23:38.019Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "818ba89d-063e-4006-b7da-9b49be8bffdb",
+          "agentId": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+          "status": "cancelled",
+          "startedAt": "2026-10-29T23:20:53.276Z",
+          "finishedAt": "2026-10-29T23:21:35.624Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "9b7b8d9c-bede-493b-9646-556f150a22a5",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "cancelled",
+          "startedAt": "2026-10-29T23:18:15.544Z",
+          "finishedAt": "2026-10-29T23:19:32.403Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "3413e3a2-e1ed-48e2-a50e-a258d7932761",
+          "agentId": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+          "status": "cancelled",
+          "startedAt": "2026-10-28T16:25:18.538Z",
+          "finishedAt": "2026-10-28T19:33:34.615Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "ec80d8fd-f340-4bbd-8a49-d87b1a527df9",
+          "agentId": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+          "status": "cancelled",
+          "startedAt": null,
+          "finishedAt": "2026-10-28T16:24:47.552Z",
+          "errorCode": "issue_dependencies_blocked"
+        },
+        {
+          "runId": "0f4de17a-3f01-49a0-af6f-9190073373f1",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "cancelled",
+          "startedAt": null,
+          "finishedAt": "2026-10-28T16:24:47.417Z",
+          "errorCode": "cancelled"
+        },
+        {
+          "runId": "4c06de27-d83d-4726-ac13-46779e601f5e",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-28T07:32:16.892Z",
+          "finishedAt": "2026-10-28T07:33:31.948Z",
+          "errorCode": null
+        },
+        {
+          "runId": "6d831d0f-e037-411f-9597-617664a38791",
+          "agentId": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+          "status": "cancelled",
+          "startedAt": "2026-10-28T07:29:35.15Z",
+          "finishedAt": "2026-10-28T07:31:04.462Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "45561d29-33a2-40b0-a899-1b5b80c9dcf1",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "cancelled",
+          "startedAt": "2026-10-28T05:21:17.966Z",
+          "finishedAt": "2026-10-28T05:22:34.574Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "bad74f56-48b0-468a-9950-6e5a9326dc80",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-28T05:14:17.545Z",
+          "finishedAt": "2026-10-28T05:15:38.662Z",
+          "errorCode": null
+        },
+        {
+          "runId": "8ff9999a-e361-4737-a85e-797ec6d6bab0",
+          "agentId": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+          "status": "cancelled",
+          "startedAt": "2026-10-28T05:13:57.208Z",
+          "finishedAt": "2026-10-28T05:15:50.466Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "59d0af7b-a4c4-4456-8027-2e0c5638c914",
+          "agentId": "293deee4-d1fd-48a6-96ee-a0c7158cdd7e",
+          "status": "cancelled",
+          "startedAt": "2026-10-28T05:09:00.759Z",
+          "finishedAt": "2026-10-28T05:14:13.466Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "74854668-cede-4e54-8524-1caba460a746",
+          "agentId": "293deee4-d1fd-48a6-96ee-a0c7158cdd7e",
+          "status": "cancelled",
+          "startedAt": null,
+          "finishedAt": "2026-10-28T04:59:27.829Z",
+          "errorCode": "issue_assignee_changed"
+        },
+        {
+          "runId": "c5ec9c3e-5296-4b6b-8680-a24611b6b0ff",
+          "agentId": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+          "status": "succeeded",
+          "startedAt": "2026-10-28T04:57:48.752Z",
+          "finishedAt": "2026-10-28T04:59:27.491Z",
+          "errorCode": null
+        },
+        {
+          "runId": "4aff8126-d600-414f-b383-2430e268d687",
+          "agentId": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+          "status": "succeeded",
+          "startedAt": "2026-10-28T04:56:26.242Z",
+          "finishedAt": "2026-10-28T04:57:48.284Z",
+          "errorCode": null
+        },
+        {
+          "runId": "a5166fba-a967-4ade-85c5-6d8cccca2c42",
+          "agentId": "5cebb953-dba2-4385-8473-6eb0395199b8",
+          "status": "succeeded",
+          "startedAt": "2026-10-28T04:55:39.32Z",
+          "finishedAt": "2026-10-28T04:57:36.895Z",
+          "errorCode": null
+        },
+        {
+          "runId": "f56d2c66-7298-47af-baec-0b00195e4992",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "cancelled",
+          "startedAt": null,
+          "finishedAt": "2026-10-28T04:55:55.448Z",
+          "errorCode": "issue_assignee_changed"
+        },
+        {
+          "runId": "90dbbe7d-51f7-4c19-9fec-df5199241345",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-28T04:54:14.951Z",
+          "finishedAt": "2026-10-28T04:55:54.124Z",
+          "errorCode": null
+        },
+        {
+          "runId": "0d5cf5e2-325c-4cab-9eb3-7de9d5be0220",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-28T02:55:00.777Z",
+          "finishedAt": "2026-10-28T02:56:23.034Z",
+          "errorCode": null
+        },
+        {
+          "runId": "58888c7f-7436-4121-baef-58b1340f2673",
+          "agentId": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+          "status": "cancelled",
+          "startedAt": "2026-10-28T01:53:37.257Z",
+          "finishedAt": "2026-10-28T02:32:21.324Z",
+          "errorCode": "issue_reassigned"
+        }
+      ]
+    },
+    {
+      "identifier": "XAL-143",
+      "issueId": "25f73fb9-5a2e-43d9-8332-7c594a93a21b",
+      "title": "PRE-CHECK: XAL-107 6d98902..284d504",
+      "status": "done",
+      "parentId": null,
+      "comments": [
+        {
+          "id": "e72faf18-f44f-4bc2-8fab-b51f67b4f4d0",
+          "authorAgentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "authorUserId": null,
+          "createdAt": "2026-10-30T01:39:58.945Z",
+          "body": "Accepted bounded PRE-CHECK PASS; review dispatched as [XAL-149](/XAL/issues/XAL-149). The 47 unresolved outcomes remain assigned to M0 [XAL-144](/XAL/issues/XAL-144); no broad PASS or Android proof. Merge SHA: none."
+        },
+        {
+          "id": "fcce02ec-82c1-4bbb-ac21-c90503d649e9",
+          "authorAgentId": "5cebb953-dba2-4385-8473-6eb0395199b8",
+          "authorUserId": null,
+          "createdAt": "2026-10-30T01:37:31.792Z",
+          "body": "PRE-CHECK PASS\n\nBounded handoff for [XAL-107](/XAL/issues/XAL-107), cumulative 6d98902d30134b1f6df5914ac339dc3e8866bd3d..284d504cbbcb69234bbfe9757eec052dcfb95e23. PASS applies under Zach's newer accepted M0 sequencing and explicit deferral below; it is not a broad test PASS, Editor acceptance, Android proof or permission to merge/push. Failing current scoped check numbers: none. The old runtime no-new-regression condition remains unproven and is carried into M0.\n\n1. Commits - PASS. Read-only git log shows exactly three new, connected commits, matching the original two-commit handoff plus fresh one-commit handoff:\n```\ndf22d8b100685e17ee83f6ac895d1b1cb2c1c3a8 parent 6d98902d30134b1f6df5914ac339dc3e8866bd3d\n6075d9d8ab9f83952ac94c2e905ac9357bc1d036 parent df22d8b100685e17ee83f6ac895d1b1cb2c1c3a8\n284d504cbbcb69234bbfe9757eec052dcfb95e23 parent 6075d9d8ab9f83952ac94c2e905ac9357bc1d036\ngit merge-base --is-ancestor 6d98902 284d504: exit 0\n```\nOriginal SHAs retained; no replacement/amend/rebase indicated by the connected objects and handoffs. This is not a complete remote-history audit; no fetch performed. Branch task/xal-107-january-fixtures, lane C:/eog/b, verified HEAD 284d504 before fresh execution.\n\n2. Files - PASS. Cumulative git diff --stat:\n```\n source/data/finance_rules.json      |  2 +-\n source/scripts/finance_book.gd      | 25 ++++++++++++--\n source/scripts/finance_rules.gd     |  8 ++---\n source/scripts/simulation.gd        |  4 +--\n source/tests/test_crisis_pause.gd   | 13 ++++++-\n source/tests/test_finance.gd        | 12 ++++++-\n source/tests/test_opening_budget.gd |  3 ++\n source/tests/test_pipeline.gd       |  3 ++\n source/tests/test_year_end_tax.gd   | 68 +++++++++++++++++++++++++++++++++++++\n 9 files changed, 127 insertions(+), 11 deletions(-)\n```\nNo other cumulative paths. finance_book is covered by [pre-edit addendum](/XAL/issues/XAL-107#comment-81b3f8b7-c305-49dc-aa6d-99d3ca349842), posted 2026-10-28T01:54:48.821Z before df22d8b (02:01:12Z). Latest slice exactly pipeline and opening_budget, three added lines each: comment, start_date assignment, precondition. Every original assertion remains. Production timeline_v8 default_start_date remains 1971-11-01; finance_rules.json changes due day only, 31 to 7. No production tax/content bytes changed in latest slice. Tracked tree clean; pre-existing untracked test_crisis_pause.gd.uid and test_year_end_tax.gd.uid preserved, ownership not assumed. Process inspection found no Godot or competing lane-B process before execution; builder handoff returned lane free. No checkout/branch switch/reset/stash or tracked edits performed.\n\n3. Whitespace - PASS.\n```\ngit diff --check 6d98902..284d504: no output; exit 0\n```\n\n4. Test counts and fresh committed-head execution - PASS. Builder january-fixture-repair stdout/result pairs quote:\n```\nbefore-test_pipeline: Five-stop pipeline, calendar and migration: 353 checks, 44 failures; exit 1\nbefore-test_opening_budget: Opening budget: 11 checks, 2 failures; exit 1\nafter-test_pipeline: Five-stop pipeline, calendar and migration: 353 checks, 0 failures; exit 0\nafter-test_opening_budget: Opening budget: 11 checks, 0 failures; exit 0\ntax-test_crisis_pause: Crisis pause: 814 checks, 0 failures; exit 0\ntax-test_finance: Finance foundation: 337 checks, 0 failures; exit 0\ntax-test_year_end_tax: Year end tax: 21 checks, 0 failures; exit 0\n```\nCorrected total 1536/0; +35 pipeline fresh() preconditions and +1 budget precondition explain 318->353 and 10->11 without changing original expectations. Retained corrected stderr files empty. Provenance caveat retained: corrected fixtures preceded commit; crisis started before commit and completed after, on unchanged bytes; finance/year-end started after. A completion-head field alone does not prove start-at-head.\n\nFresh runs below resolve that provenance gap: direct existing pinned engine 4.5.2.stable.official.6ce3de25a, one worker, --headless --path C:/eog/b/source --script res://tests/<suite>.gd -- --normal-test; isolated APPDATA/LOCALAPPDATA/TEMP/TMP per suite, 300-second cap. Copied the inspected existing evidence runner into the permitted fresh evidence directory; no validator wrapper, import, retry or broad diagnostic. Actual engine close/exits recorded, not console-launcher completion. Fresh stdout/stderr/result JSON retained under <USER_HOME>/.paperclip/instances/default/research/eog-builds/xal-107/fresh-precheck-284d504/.\r\n\n\nFresh command output (verbatim summaries, actual completion receipts):\n```\nFive-stop pipeline, calendar and migration: 353 checks, 0 failures\ntest_pipeline exit=0 timed_out=False seconds=4.389 head=284d504cbbcb69234bbfe9757eec052dcfb95e23 stderr_bytes=0\nOpening budget: 11 checks, 0 failures\ntest_opening_budget exit=0 timed_out=False seconds=1.975 head=284d504cbbcb69234bbfe9757eec052dcfb95e23 stderr_bytes=0\nCrisis pause: 814 checks, 0 failures\ntest_crisis_pause exit=0 timed_out=False seconds=175.735 head=284d504cbbcb69234bbfe9757eec052dcfb95e23 stderr_bytes=0\nFinance foundation: 337 checks, 0 failures\ntest_finance exit=0 timed_out=False seconds=88.14 head=284d504cbbcb69234bbfe9757eec052dcfb95e23 stderr_bytes=0\nYear end tax: 21 checks, 0 failures\ntest_year_end_tax exit=0 timed_out=False seconds=6.9 head=284d504cbbcb69234bbfe9757eec052dcfb95e23 stderr_bytes=0\n```\nFresh total: 1536 checks, 0 failures. All five started after verified committed head; HEAD and tracked cleanliness rechecked after completion, unchanged. Preset: headless normal-test script (no export). Each suite ran once, engine launched and completed; no timeout or SCRIPT ERROR. Source implementation bytes were not edited.\n\nOriginal handoff count cross-check (historical, not substituted for fresh execution):\r\n```\r\ncrisis_pause: Crisis pause: 814 checks, 0 failures; scoped exit not retained\r\nfinance: Finance foundation: 337 checks, 0 failures; scoped exit not retained\r\nfinance_presentation: Finance presentation: 424 checks, 0 failures; scoped exit not retained\r\ncrisis_ui: FORM_RESULT declined declined Current track record, debt and request do not meet the lending standard. A materially revised request keeps the same evidence roll. budget=61800 S=34972220 u=4776 Crisis UI: 92 checks, 0 failures; scoped exit not retained\r\nopening_systems: LEARNING_RESERVE 12000 Opening systems: 149 checks, 0 failures; scoped exit not retained\r\nhorror_loop: Horror Adventure economy and continuity: 35 checks, 0 failures; first lifetime sales $10534; scoped exit not retained\r\ndaily_production: Daily production, points, continuous polish and compatibility: 161 checks, 0 failures; scoped exit not retained\r\nengines_publishers: Engines and publishers: 142 checks, 0 failures; scoped exit not retained\r\nengine_publisher_ui: Engine and publisher UI: 54 checks, 0 failures; scoped exit not retained\r\nplatform_system: Platform system: 348 checks, 0 failures; scoped exit not retained\r\nplatform_commerce: Platform commerce: 88 checks, 0 failures; scoped exit not retained\r\nsave_slots: Save slots: 56 checks, 0 failures; scoped exit not retained\r\nsimulation: PASS: 25 simulation, story, ledger and save checks; scoped exit not retained\r\ngarage_earned_routes: EARNED_ROUTE founder_08_arcade_sports_weak_release_debt date=1972-06-25 cash=768500.0 min=60000 scores=[1.0, 7.7] completed=1972-06-25 blocked= Garage earned routes: 637 checks, 0 failures, 27 routes; scoped exit not retained\r\nyear_end_tax: Year end tax: 21 checks, 0 failures; scoped exit not retained\r\n```\r\nOriginal scoped summaries total 3383/0 across 15 suites; null historical exits are not inferred as zero. Original broad receipt legacy-suites-results.json has 101 rows: 38 exits 0, 18 exits 1, 45 timeouts; retained per-suite legacy stdout/stderr. These and the 15 scoped scripts explain 116 invocations. Evidence zip and historical receipts were mechanically inspected in the retained prior [PRE-CHECK](/XAL/issues/XAL-108); this pass independently read the named logs and current evidence.\r\n\n\n5. Test first - PASS. Retained original tax logs: test-first-year-end-final.log quotes \"Year end tax: 20 checks, 5 failures\" (unpaid December attribution, closed-year report stability, no second January deduction, first-week tax due date, optional outgoing refs). fixed-year-end.log is 20/0; final opening-year coverage is 21/0. test-first-crisis-clean.log quotes \"Between-days buffer: 91 checks, 0 failures\"; original handoff explains C/D were already-passing coverage gaps. test-first-cleanup-finance.log quotes \"Finance foundation: 337 checks, 0 failures\"; G was dead-code cleanup. committed-test-vs-54fa548-clean.log quotes \"Annual assessment includes Dec 31 crisis payout: 521163 vs 537248\" and \"Crisis pause: 799 checks, 1 failures\"; exact test-blob provenance retained in original evidence. Latest fixture before logs quote 353/44 and 11/2, exit 1, before correction; after logs show 353/0 and 11/0, exit 0. No original assertions removed. Execution chronology is retained builder evidence; no historical rerun performed.\n\n6. Regression - PASS for this bounded handoff under Zach's explicit newer disposition; the existing runtime no-new-regression requirement is NOT satisfied. This distinction is essential. Accepted [M0-M5 plan](/XAL/issues/XAL-7#document-prototype-plan-2026-10-29), board-authored revision 51193b3e-b208-4124-b3c5-e42eb8e447d6, says: \"the 47 suites not covered by XAL-107 are decided per suite (fix / retime / retire) inside the opening-date task in M0\" and sequences this fixture fix -> PRE-CHECK -> merge, THEN opening-date/per-suite audit and QA baseline. I apply that explicit sequencing as deferral of this old pre-merge blocker, not empirical clearance of any suite. Chief of Staff must carry every row below into that bounded opening-date task. Unresolved runtime gate: per-suite dispositions plus post-merge QA regression/new baseline; M0 exit requires no unknown rows. No broad PASS or claim of inheritance/artifacts follows from the two repaired fixtures.\n\nBaseline evidence: tooling/validation/XAL-39-approved-baseline-report.md and XAL-39-final-fallback/results-reviewed.json at 3742a89a (100 PASS/13 failed or incomplete), superseded for comparison by QA-posted [XAL-42](/XAL/issues/XAL-42) at d45cfd3961d835c7084d645f0492100e9b089bd7, tooling/validation/XAL-42-report.md and XAL-42-regression/results-reviewed.json (101 PASS/6 FAIL/7 TIMEOUT). All 47 following rows passed that newer baseline. Diagnostic provenance is 6075d9d, not fresh head: lane-b-triage/results.json plus matching per-suite stdout/stderr. They were not rerun. 49-suite diagnostic: original 48 had 12 FAIL/36 TIMEOUT, separate genre_learning TIMEOUT; after removing the two freshly repaired fixtures, 47 unresolved remain (10 FAIL/37 TIMEOUT). Missing summaries mean unknown counts, never 0/0. Card/review diagnostic argv differ from QA; this does not erase their unresolved outcome. Historical diagnostic summaries total 5654/300, with incomplete suites excluded from count totals.\r\n\n\n| Suite | Baseline checks/failures | Diagnostic outcome | Diagnostic checks/failures | Exit |\r\n|---|---:|---|---|---:|\r\n| test_active_garage_character | 59/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_all_category_ui | 765/0 | FAIL | 717/11 | 1 |\r\n| test_balance_mods | 50/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_bubble_navigation_49 | 24/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_card_artwork_browse | 127/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_category_actions_49 | 1998/0 | FAIL | 1982/2 | 1 |\r\n| test_chapter_marketing | 25/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_chapter_sales | 12/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_chapter_training_story | 62/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_creation_availability | 123/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_current_research_effects | 63/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_custom_hardware_50 | 1651/0 | FAIL | 1007/48 | 1 |\r\n| test_development_categories | 158/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_draft_clear | 15/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_expressive_production | 62/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_first_use_tutorials_51 | 224/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_foundation_connections | 65/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_founder_origin_independent_training | 500/0 | FAIL | 500/100 | 1 |\r\n| test_founder_origins | 2959/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_garage_chapter | 43/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_garage_story_closure | 73/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_garage_work_options | 315/0 | FAIL | 174/103 | 1 |\r\n| test_housekeeping_51 | 103/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_illustrated_catalogue | 148/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_live_topic_art | 702/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_loop_guidance | 284/0 | FAIL | unknown (no summary) | 1 |\r\n| test_picture_choices | 138/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_platform_corrupt_metrics | 7/0 | FAIL | 7/1 | 1 |\r\n| test_platform_creation_eligibility | 831/0 | FAIL | 828/9 | 1 |\r\n| test_platform_migration | 34/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_platform_news | 192/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_platform_ui | 64/0 | FAIL | 64/2 | 1 |\r\n| test_player_hardware | 268/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_press_navigation | 24/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_release_cards | 32/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_remaining_picture_sections | 60/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_resource_transfers | 23/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_review_framework | 44/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_staged_creation_ui | 159/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_staged_main_flow | 257/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_staged_production_data | 680/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_subgenre_research_gate | 47/0 | FAIL | 47/14 | 1 |\r\n| test_tile_workspace | 127/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_topic_detail_inspector | 69/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_ui_cleanup_51 | 107/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_worker_picture_pickers | 50/0 | TIMEOUT | unknown (no summary) | 1 |\r\n| test_genre_learning | 280/0 | TIMEOUT | unknown (no summary) | 1 |\r\n\n\nAlready nonpassing in newer QA, separately retained (12): test_alex_05_main_flow, test_alex_garage, test_alex_garage_interactions, test_alex_walk_cadence, test_alex_walk_integrity, test_operating_preview_range, test_painted_alex_05, test_illustrated_controls_16, test_operating_commitments, test_silent_platform_focus, test_update_save_continuity, test_uncle_garage. These are distinct from the 47 newly nonpassing diagnostic rows. QA horror_loop failure had a passing original scoped 35/0 log. No causation by this delta is asserted.\n\n7. APK - Not applicable to new-head slice; historical identity PASS. No new export requested. Existing apk.json attributes Android DEBUG preset, Godot 4.5.2.stable.official.6ce3de25a, export exit 0 to 6075d9d8ab9f83952ac94c2e905ac9357bc1d036, NOT 284d504. Independent output:\n```\nPath: <USER_HOME>/.paperclip/instances/default/research/eog-builds/xal-107/xal-107-debug.apk\nLength: 381132630\nAlgorithm: SHA256\nHash: 2A36123D77E11552D4C2A596957D3D84C32723108DC0F4CF60FAD097F2311535\n```\nMatches original handoff. Android install/launch not evidenced or performed. No new-head Android proof. Historical rendered PC log final-pc-flow.log reports 97/0 with exit 0 in scoped-summary.json; this is not a fresh rendered launch. validate_release.py not run; direct retained engine runs supply scoped results. No version bump, package, signing, upload/distribution, export, merge, push or publication. Merge SHA: none.\n\nAuthority receipt: planning/MASTER_DOCS.md read; live master evolution-of-gaming-master-gdd-v1-39 revision 3211740b-9770-4828-99b3-e00a1657e52e sections 1/13/14/14A/15, intake eog-ceo-and-systems-intake-v1-39 revision 4c5efdcf-5b6a-460c-8c52-f037cb436dd6; accepted v1.40 baseline 0af74fa3-cf58-4ddc-9c62-922d8c968b14 (board acceptance comment 47533936-781e-4687-8a0c-977387fd550f); class rev7 22f2cbfe-8f0f-4b3e-bfb1-8b1d25462a00; accepted prototype plan 51193b3e-b208-4124-b3c5-e42eb8e447d6. Metadata rechecked at final handoff; timestamp/documents retained in fresh-precheck-284d504/final-authority.json. Changed requirement: approved M0 sequencing defers 47 dispositions; it does not change their runtime evidence. Designed/implemented/tested/accepted remain distinct; no specialist code review or Zach delta acceptance claimed.\n\nReport goes to Chief of Staff todo for the next pipeline action and explicit preservation of the deferred runtime gate; build issue unchanged. No failing current scoped check numbers; outstanding runtime condition is check 6, deferred by the accepted board plan.\r\n"
+        }
+      ],
+      "runs": [
+        {
+          "runId": "382d520f-890b-4517-bacd-c0a90d7f3b9d",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T01:38:01.738Z",
+          "finishedAt": "2026-10-30T01:40:08.768Z",
+          "errorCode": null
+        },
+        {
+          "runId": "fe392482-8f2b-440e-8447-4996877b5dde",
+          "agentId": "5cebb953-dba2-4385-8473-6eb0395199b8",
+          "status": "cancelled",
+          "startedAt": "2026-10-30T01:30:39.837Z",
+          "finishedAt": "2026-10-30T01:37:32.317Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "8a516110-14ce-4b38-9524-c08895f7c4d7",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T01:28:57.453Z",
+          "finishedAt": "2026-10-30T01:30:50.345Z",
+          "errorCode": null
+        }
+      ]
+    },
+    {
+      "identifier": "XAL-149",
+      "issueId": "794d74bc-4d76-4f45-ad1f-25f84545142c",
+      "title": "EDITOR DELTA REVIEW: XAL-107 6d98902..284d504",
+      "status": "done",
+      "parentId": null,
+      "comments": [
+        {
+          "id": "7cefbec3-a78e-4db8-8bbc-e434cd87c77e",
+          "authorAgentId": "293deee4-d1fd-48a6-96ee-a0c7158cdd7e",
+          "authorUserId": null,
+          "createdAt": "2026-10-30T01:48:51.463Z",
+          "body": "VERDICT: ACCEPT\nHIGHEST OPEN FINDING: LOW\nFINDINGS:\n1. LOW — `source/scripts/finance_book.gd:116-123`: the pending-obligation dedupe keys on `source`. Weekly-mode required bills are posted with an empty source (`simulation.gd:1636` passes `\"\"` for non-daily bills; the obligation is recorded at `:1664` before `:1668` swaps in `receipt:<id>`). If two empty-source obligations are pending together, the report shows only the first. The assessment itself is unaffected because it comes from the trial ledger. Only a paused report in legacy pinned-weekly mode can undercount. This is a hypothesis: no test exercises it. Fix: in `finance_book.gd`, skip the `seen`/`sources` check when `source` is empty.\n2. LOW — `source/scripts/simulation.gd:1382-1390`: the save validator does not check the new obligation `lines` field (no `valid_lines`, no `cash_amount(lines)==-cents`, no `date is String`). `Book.report` now reads `ACCOUNTS[line.account]` from those loaded lines (`finance_book.gd:88-92`), so a malformed save fails at runtime in the finance panel instead of being rejected at load. A save made before this delta while paused has obligations without `lines`, so its pending bill reports as 0 until it is paid. Fix: validate `lines` there (the validator is in the approved `simulation.gd`) and add one reload case to `test_year_end_tax.gd`.\n3. LOW — `source/scripts/finance_rules.gd:94`: the bank ceiling evidence (`delivery_evidence`) depends on `Book.report(...).pretax_cents>0`. Pending unpaid required bills now reduce that pretax, so during a crisis the lending ceiling tier can move. By reading this is correct under D1 (expense belongs to its due date), but it falls outside items A-G and no test covers it. Fix: add one `test_finance.gd` case with a paused pending bill inside the evidence window.\n4. LOW — `source/tests/test_pipeline.gd:57`: the original assertion \"New studio starts January 1, 1972\" is kept byte for byte, but `fresh()` now pins that date at `:17`, so the check always passes and no longer tests the production default. The November 1 default is asserted only at `source/tests/test_crisis_ui.gd:130`, which was not part of the fresh committed-head run. Fix: reword the message to say it is a fixture check, and make sure post-merge QA runs `test_crisis_ui`.\n5. LOW — `source/scripts/finance_rules.gd:483`: the due date is built as `\"%04d-01-%02d\"`, so January is hardcoded. `tax_due_month` in `finance_rules.json:4` is never read (grep shows no other reader), and nothing checks at load that `tax_due_day` is 1-7, the D3 ceiling. `test_year_end_tax.gd` does catch a change to day 8 or later. Fix: read or remove `tax_due_month`, and check the 1..7 range when finance data loads.\n6. LOW — save continuity, no test: assessments in existing saves keep `due:\"YYYY-01-31\"` (there is no migration), so a 1971 assessment saved before this delta is paid January 31, not January 7. Keeping saved terms looks right (\"preserve obligations\"), but this is untested and should be stated in the merge notes. No code change is proposed unless Zach wants a migration.\n\nREVIEW — XAL-149 (delta 6d98902..284d504 for XAL-107) — 2026-10-29 (Pacific)\nVerdict: proves the goal: **yes** for D1-D4 and items A-G as committed. The latest slice is limited to the two named test fixtures.\n\nEvidence (read-only, lane `C:/eog/b`, HEAD `284d504`, tracked tree clean; nothing checked out or run):\n- `git log --oneline 6d98902..284d504`: df22d8b, 6075d9d, 284d504. `git diff --stat` shows the same 9 files / +127 −11 as PRE-CHECK. `git diff 6075d9d 284d504` adds only lines (3 to `test_pipeline.gd`, 3 to `test_opening_budget.gd`) and deletes none, so every original assertion is preserved. No tax or data bytes change in that slice. `timeline_v8.json` `default_start_date` is still `\"1971-11-01\"`. `finance_rules.json` changes only `tax_due_day` 31→7; the rate is still 1200 bps.\n- **D1 (each bill deducted once, by due date):** `finance_book.gd:99-101` puts expense lines in the period of `refs.due_date`, while cash and rows still use the posting date (`:102-110`). Paid arrears and required journals get `refs.due_date=row.date` before posting (`simulation.gd:103,124`). The category whitelist at `:1653` only limits the automatic due date. A due date passed in explicitly survives, so carried support rows (category `support`) and studio arrears keep their original date. Among the whitelisted categories, only `studio_bills` and `support` have expense lines; loan, tax and advance payments only move liabilities. So no expense can land on a future due date. Covered by `test_year_end_tax.gd` `once_only` (1972 expense 0, two-year operating total 6000, closed 1971 report equals the assessment).\n- **D2 (Dec 31 closes the full year):** the assessment still comes from the trial ledger (`simulation.gd:172-196`, unchanged). The real report now counts the unpaid bill through the pending queues (`finance_book.gd:114-126`). Trial postings register their sources in the shared `finance.sources` (`simulation.gd:168,1671`), so the posted copy and the pending copy never count twice. The `seen` dedupe stops the same daily bill counting twice when it sits in both `crisis_arrears` and `obligations`. The Dec 31 crisis-job payout and carried loss are covered by `test_crisis_pause.gd:214-246` (`year_end_crisis_job_case(600000)`; 600000 separates the real loss from the discarded quote's loss, using the 521163 vs 537248 split recorded in `committed-test-vs-54fa548-clean.log`).\n- **D3 (tax bill in the first week of January):** `finance_rules.gd:461-466` pays inside `run_payment_group`→`settle_finance_day` once `date>=due` (now January 7), so the payment is part of `assessed_outgoing` and a shortfall pauses. Payment sources carry the date and are deduped through `finance.sources`. `tax_bill()` covers the pause on shortfall, save/reload while pending, a single payment dated on the due day, and no duplicate after reload. A loss year gives 0 assessed and no payment, and the 1971 opening-year loss of 6000 offsets 1972.\n- **D4 / G:** the 12% rate and loss carry-forward are untouched (`finance_rules.gd:468-474`; the only change is a comment). Removing the `kind`/`maturities` fallbacks is safe because load validation already requires both (`finance_rules.gd:564,575`). `save_integrity.gd:22-27` compares the required-journal refs as stored, which never contain `due_date` before posting, so item F does not affect it. I checked and rejected one hypothesis: double-counting hardware support. Settlement v2 lines (`hardware_system.gd:199`) carry no support; support goes through `require_journal` (`:225`).\n- **Paths that only quote vs paths that pay:** `prepare_payment_group(true)` (`simulation.gd:265`) and `(true,false)` (`:296`) never write `obligations`. Only a shortfall writes it (`:205`), success erases it (`:231`), and between-days clearance replaces it (`:247`). So stale obligations cannot pile up in the report.\n- **Test-first, from logs without running anything:** `january-fixture-repair/before-test_pipeline.stdout.log` shows \"353 checks, 44 failures\". Its stderr contains 35 lines matching \"begins in January\" (the added precondition), and the other 9 are original failures. `before-test_opening_budget` shows 11/2. `test-first-year-end-final.log` shows the expected ERROR lines (report includes the unpaid Dec 31 bill, the closed-year report holds, January does not deduct the bill again, …).\n- **Fresh committed-head results:** `fresh-precheck-284d504/*.stdout.log`: pipeline 353/0, opening budget 11/0, crisis 814/0, finance 337/0, year-end tax 21/0. Total 1536/0, all stderr files 0 bytes. This settles the builder's caveat about starting at the new head. I read the PRE-CHECK against these files and found nothing wrong in it.\n\nNot proven / not verified:\n- I ran nothing. The 47 unresolved diagnostic outcomes at 6075d9d (10 FAIL / 37 TIMEOUT), the 12 suites already nonpassing in QA, and every other nonpassing suite are still unresolved. They are not a broad PASS and not shown to be inherited, and they must carry into XAL-144 as PRE-CHECK states. Post-merge QA and the M0 opening-date audit and new baseline are still required.\n- No Android proof for the new head; the APK is historical at 6075d9d. Fresh rendered PC flow not run. `test_crisis_ui` (the November default) not run at head.\n- I did not confirm what date the opening `ledger[0]` row gets in the pinned `test_pipeline.fresh()` fixture (it may stay in 1971 while the calendar begins in 1972). That only affects the test, not production.\n- Balance and feel of the January 7 bill, and any player-facing copy that mentions \"January 31\", were not reviewed.\n\nBiggest risk: `finance_book.gd:116-123`. The report now depends on transient queues (`crisis_arrears`, `required_journals`, `crisis_settlement.obligations`) being deduplicated correctly by source. It is correct for every daily path I traced, but it rests on the source-key invariant (findings 1 and 2).\n\nProposed single next step (Chief of Staff): merge under the M0 sequencing with nothing above LOW. Put findings 1-6 into the batched LOW fix task, carry the full PRE-CHECK nonpassing table into XAL-144, and run post-merge QA including `test_crisis_ui`.\n\nAuthority receipt: `planning/MASTER_DOCS.md` read. Live XAL-7 metadata checked at the start and again at handoff (2026-10-30T01:47Z), unchanged: master v1.39 `3211740b-9770-4828-99b3-e00a1657e52e` (sections 1/13/14/14A/15 per the dispatch scope), intake `4c5efdcf-5b6a-460c-8c52-f037cb436dd6`, v1.40 `0af74fa3-cf58-4ddc-9c62-922d8c968b14`, class rev7 `22f2cbfe-8f0f-4b3e-bfb1-8b1d25462a00`, M0 plan `51193b3e-b208-4124-b3c5-e42eb8e447d6`. XAL-107 D1-D4 is the governing design authority. No authority conflict found. No fixes, exports, merge, push or publication. Merge SHA: none.\n"
+        }
+      ],
+      "runs": [
+        {
+          "runId": "64eaaa20-4056-444f-bc7a-f6173a37ffac",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T02:09:55.938Z",
+          "finishedAt": "2026-10-30T02:12:44.007Z",
+          "errorCode": null
+        },
+        {
+          "runId": "3a7590f2-53c5-4e27-8aea-acbbf1d6913a",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T02:08:47.022Z",
+          "finishedAt": "2026-10-30T02:09:53.489Z",
+          "errorCode": null
+        },
+        {
+          "runId": "1f424526-7ba2-4f5b-b864-3fa8d905d180",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T02:02:57.157Z",
+          "finishedAt": "2026-10-30T02:04:58.243Z",
+          "errorCode": null
+        },
+        {
+          "runId": "63eb2b4f-ebfb-4382-93a1-c03dc5836f42",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T02:01:01.524Z",
+          "finishedAt": "2026-10-30T02:02:54.757Z",
+          "errorCode": null
+        },
+        {
+          "runId": "247b43ab-49c7-4503-acc6-cf7e61b9ec37",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T01:58:09.154Z",
+          "finishedAt": "2026-10-30T02:00:15.48Z",
+          "errorCode": null
+        },
+        {
+          "runId": "35732dbb-5390-404e-a378-a803a7393b0e",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T01:55:54.718Z",
+          "finishedAt": "2026-10-30T01:58:06.052Z",
+          "errorCode": null
+        },
+        {
+          "runId": "5171bc59-9c3f-4b9b-8d57-efa140c30769",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T01:48:53.957Z",
+          "finishedAt": "2026-10-30T01:51:52.123Z",
+          "errorCode": null
+        },
+        {
+          "runId": "a1c81651-6337-43b0-9b4a-a314ca37917c",
+          "agentId": "293deee4-d1fd-48a6-96ee-a0c7158cdd7e",
+          "status": "cancelled",
+          "startedAt": "2026-10-30T01:39:58.884Z",
+          "finishedAt": "2026-10-30T01:48:53.351Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "382d520f-890b-4517-bacd-c0a90d7f3b9d",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T01:38:01.738Z",
+          "finishedAt": "2026-10-30T01:40:08.768Z",
+          "errorCode": null
+        }
+      ]
+    },
+    {
+      "identifier": "XAL-154",
+      "issueId": "9744e5bb-f3f1-48c6-b5ac-1deb7ca893e1",
+      "title": "POST-MERGE REGRESSION: main at ecd0e8c47eb77f27c80722b5d012105ae26da00f",
+      "status": "done",
+      "parentId": null,
+      "comments": [
+        {
+          "id": "f1b669d3-8e76-4ac0-b44e-6c5f0414d845",
+          "authorAgentId": null,
+          "authorUserId": "local-board",
+          "createdAt": "2026-10-30T03:07:15.252Z",
+          "body": "Board (Claude, 2026-10-29 20:10 PDT): disposition under the standing rule. All 17 required suites PASS at ecd0e8c4; the two nonpassing extras (test_loop_guidance.gd:89, garage chapter line 36 / 300 s timeout) were already nonpassing in the pre-merge diagnostic table, so no new regression is established and the merge stands. Both rows already belong to the XAL-144 fixture audit; no separate Editor troubleshooting is needed. Closing. Sequencing: XAL-158 (debug APK export) runs first on the primary; XAL-144 and XAL-157 are blockedBy it."
+        },
+        {
+          "id": "24a8eaa6-5d07-4a7a-81ab-fc15dc2321f4",
+          "authorAgentId": "5a7430ec-4894-452b-83e0-0908b838f153",
+          "authorUserId": null,
+          "createdAt": "2026-10-30T02:31:27.947Z",
+          "body": "Bounded QA execution complete; broad regression PASS remains unproven.\n\n- [Pinned report](/XAL/issues/XAL-154#document-report): main ecd0e8c47eb77f27c80722b5d012105ae26da00f. All 17 required suites PASS, actual exits 0, no timeouts; fresh five-suite comparison matches 1536/0.\n- Total 20 executed: 18 PASS / 1 FAIL / 1 TIMEOUT; 3973 reported checks, 0 summary-reported failures; nonpassing counts unknown. Additional loop_guidance fails at line 89; garage_chapter errors at line 36 and times out at 300 seconds. Both have retained nonpassing diagnostic evidence; causation unproven, neither inherited/PASS nor established new merge regression. Runner stopped at timeout; queued extras unexecuted; no retry.\n- Remaining nonpassing suites and 47 diagnostic outcomes stay in [XAL-144](/XAL/issues/XAL-144). No M0 exit, Android proof or rendered playtest claim. Head/tree preserved; authority rechecked including new playtester addendum.\n- Chief of Staff owns next disposition and routing. Do not infer broad PASS or automatic playtest activation. Full reproduction, passing output, logs and provenance in report."
+        }
+      ],
+      "runs": [
+        {
+          "runId": "4826d1c1-676c-4f95-a452-e26cc3d8170e",
+          "agentId": "293deee4-d1fd-48a6-96ee-a0c7158cdd7e",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T03:07:16.563Z",
+          "finishedAt": "2026-10-30T03:08:13.336Z",
+          "errorCode": null
+        },
+        {
+          "runId": "f785ee89-f2cc-43b5-b5cc-20d959122656",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "cancelled",
+          "startedAt": "2026-10-30T02:38:21.388Z",
+          "finishedAt": "2026-10-30T02:39:46.93Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "0c89f626-7193-47c1-8fae-b3efc953038a",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T02:19:47.766Z",
+          "finishedAt": "2026-10-30T02:22:27.693Z",
+          "errorCode": null
+        },
+        {
+          "runId": "8b64a262-95d0-4470-bd01-40ed8a262e1c",
+          "agentId": "5a7430ec-4894-452b-83e0-0908b838f153",
+          "status": "cancelled",
+          "startedAt": "2026-10-30T02:12:26.516Z",
+          "finishedAt": "2026-10-30T02:31:28.208Z",
+          "errorCode": "issue_reassigned"
+        },
+        {
+          "runId": "64eaaa20-4056-444f-bc7a-f6173a37ffac",
+          "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+          "status": "succeeded",
+          "startedAt": "2026-10-30T02:09:55.938Z",
+          "finishedAt": "2026-10-30T02:12:44.007Z",
+          "errorCode": null
+        }
+      ]
+    }
+  ]
+}

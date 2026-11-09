@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "payment_rule": "Payment and Data are awarded once, on completion. No material charges or deadlines. Ordinary assignment work; no additional skill bonus.",
+  "briefs": [
+    {
+      "id": "contract.radio_bench_v1",
+      "title": "The Radio Hums Along",
+      "description": "Help a repair shop chase a radio hum at its equipped bench. The shop supplies tools, parts and supervision. Your first game can wait.",
+      "introduced_on": "1971-11-01",
+      "repeatable": true,
+      "art": "work",
+      "work": 8,
+      "cash_cents": 38000,
+      "data": 2
+    },
+    {
+      "id": "contract.wiring_batch_v1",
+      "title": "Wires Before Empires",
+      "description": "Wire a small batch at an electronics shop. Its bench, parts, tools and supervisor are ready. Your gaming empire needs rent first.",
+      "introduced_on": "1971-11-01",
+      "repeatable": true,
+      "art": "work",
+      "work": 10,
+      "cash_cents": 47000,
+      "data": 3
+    },
+    {
+      "id": "contract.client_report_v1",
+      "title": "Numbers Before High Scores",
+      "description": "Fix a service bureau's report program on its own machine. It supplies documentation, authorized access and machine time. High scores come later.",
+      "introduced_on": "1971-11-08",
+      "repeatable": true,
+      "art": "platforms",
+      "work": 14,
+      "cash_cents": 65000,
+      "data": 4
+    },
+    {
+      "id": "contract.switch_diagrams_v1",
+      "title": "Which Switch Is Which?",
+      "description": "Label a client's control diagram and tidy its instructions. The client supplies the equipment and reviews the copy. Someday your own machines will need clear labels too.",
+      "introduced_on": "1971-11-15",
+      "repeatable": true,
+      "art": "letters",
+      "work": 6,
+      "cash_cents": 28000,
+      "data": 1
+    },
+    {
+      "id": "contract.quiz_service_v1",
+      "title": "The Quiz Machine Objects",
+      "description": "Service an operator's existing non-video quiz machine. The operator supplies its manual, tools and parts. It has questions about your career plans.",
+      "introduced_on": "1971-12-01",
+      "repeatable": true,
+      "art": "work",
+      "work": 12,
+      "cash_cents": 56000,
+      "data": 3
+    }
+  ]
+}

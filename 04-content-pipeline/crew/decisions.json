@@ -1,0 +1,12 @@
+{
+  "overhead_cents_per_week": 12000,
+  "crisis_vs_ordinary": "amend-table-g",
+  "first_cabinet_beat": "cut",
+  "founder_openings": ["founder_01", "founder_02", "founder_03", "founder_04", "founder_05", "founder_06"],
+  "decided_by": "Zach, 2026-11-04 00:10 PT, in chat with Claude",
+  "notes": {
+    "overhead": "$120/week: between Table F4's $70 and the checkout's $420; challenging but doable. GDD Table F4 to be amended.",
+    "crisis_vs_ordinary": "Amend Table G so crisis pay is a rescue, not a career: bills covered plus a stipend that stays below ordinary pay-per-week. Ordinary briefs are tuned against the $120 overhead by this pipeline.",
+    "founder_openings": "Roster condensed to six founders for this slice; the other 19 profiles stay in the file untouched until a separate roster decision removes them."
+  }
+}

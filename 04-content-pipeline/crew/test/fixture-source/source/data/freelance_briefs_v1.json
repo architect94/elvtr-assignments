@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "payment_rule": "Payment and Data are awarded once, on completion. No material charges or deadlines. Ordinary assignment work; no additional skill bonus.",
+  "briefs": [
+    {
+      "id": "contract.intro_controls_v1",
+      "title": "Restore a venue's controls",
+      "description": "Restore the controls and check their response so a local venue can keep its cabinet in use.",
+      "introduced_on": "1972-01-01",
+      "repeatable": false,
+      "art": "work"
+    },
+    {
+      "id": "contract.maintenance_v1",
+      "title": "Maintain a cabinet",
+      "description": "Service an arcade cabinet, check its connections and controls, and return it to working order.",
+      "introduced_on": "1972-01-01",
+      "repeatable": true,
+      "art": "platforms"
+    },
+    {
+      "id": "contract.control_tuning_v1",
+      "title": "Tune a cabinet’s controls",
+      "description": "Adjust a cabinet’s dial and button response. Check that a small movement gives a predictable result, then run through the controls with the operator.",
+      "introduced_on": "1972-01-01",
+      "repeatable": true,
+      "art": "work",
+      "work": 10,
+      "cash_cents": 45000,
+      "data": 3
+    },
+    {
+      "id": "contract.display_calibration_v1",
+      "title": "Calibrate a cabinet display",
+      "description": "Adjust the cabinet’s picture so its moving shapes and score are easy to follow. Check brightness, alignment and the view from the player’s position.",
+      "introduced_on": "1972-01-01",
+      "repeatable": true,
+      "art": "platforms",
+      "work": 12,
+      "cash_cents": 54000,
+      "data": 4
+    },
+    {
+      "id": "contract.operator_guide_v1",
+      "title": "Write an operator guide",
+      "description": "Prepare a short printed guide covering how to start a cabinet, explain the controls and check it at closing time. Try the instructions with someone who has not used the machine.",
+      "introduced_on": "1972-01-01",
+      "repeatable": true,
+      "art": "letters",
+      "work": 8,
+      "cash_cents": 36000,
+      "data": 2
+    }
+  ]
+}

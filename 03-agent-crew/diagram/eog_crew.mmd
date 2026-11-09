@@ -1,0 +1,23 @@
+flowchart LR
+    Z([Zach runs: node eog_crew.mjs])
+    G[("EOG game data<br/>freelance_briefs_v1.json format<br/>economy_balance.json: 14 work/week,<br/>$330/week rent, $300 & $650 contracts")]
+    O{{"eog_crew.mjs — orchestrator<br/>creates stage issues, passes outputs forward,<br/>polls, validates, re-arms dropped wakes, resumes"}}
+
+    subgraph PC["Paperclip server (localhost:3100) — every hand-off is an issue + a crew-output document"]
+        H["1 · Historical Researcher<br/>(Codex)<br/>sourced paid tech work<br/>available from Nov 1971"]
+        E["2 · Economy & Balance Analyst<br/>(Codex)<br/>contract briefs on EOG's scale<br/>+ affordability note"]
+        R["3 · Editor (Content & UI)<br/>(Claude)<br/>independent review,<br/>verdict + final briefs"]
+    end
+
+    OUT[/"ACCEPT / ACCEPT_WITH_CHANGES: candidate briefs (+ unresolved findings)<br/>REVISE: draft kept as evidence, NOT approved (exit 3)<br/>crew_result.json · run_log.json"/]
+
+    Z --> O
+    G -. "rules & numbers" .-> O
+    O -- "① brief" --> H
+    H -- "② research JSON" --> O
+    O -- "③ brief + research" --> E
+    E -- "④ briefs JSON" --> O
+    O -- "⑤ brief + research + briefs" --> R
+    R -- "⑥ verdict, findings, final briefs" --> O
+    O -- "⑦ verdict gate + field/shape check<br/>+ illustrative economy scenario" --> OUT
+    OUT -. "candidate for my EOG pipeline<br/>(engine check + merge pending)" .-> G

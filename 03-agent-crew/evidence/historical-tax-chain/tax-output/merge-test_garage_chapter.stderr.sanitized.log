@@ -1,0 +1,66 @@
+ERROR: Earned RP pays for first discovery
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_garage_chapter.gd:7)
+       [1] _initialize (res://tests/test_garage_chapter.gd:24)
+ERROR: First week uses earned cash and work
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_garage_chapter.gd:7)
+       [1] _initialize (res://tests/test_garage_chapter.gd:25)
+ERROR: Greenlight the first game
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_garage_chapter.gd:7)
+       [1] _initialize (res://tests/test_garage_chapter.gd:26)
+ERROR: Project must finish within bound
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_garage_chapter.gd:7)
+       [1] finish (res://tests/test_garage_chapter.gd:16)
+       [2] _initialize (res://tests/test_garage_chapter.gd:26)
+ERROR: First release alone does not complete garage
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_garage_chapter.gd:7)
+       [1] _initialize (res://tests/test_garage_chapter.gd:27)
+ERROR: Royalties begin while studio remains solvent
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_garage_chapter.gd:7)
+       [1] _initialize (res://tests/test_garage_chapter.gd:29)
+ERROR: Repeatable freelance work supports next step
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_garage_chapter.gd:7)
+       [1] _initialize (res://tests/test_garage_chapter.gd:30)
+ERROR: Reinvest earned money in founder training
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_garage_chapter.gd:7)
+       [1] _initialize (res://tests/test_garage_chapter.gd:31)
+ERROR: Seven-day course completed
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_garage_chapter.gd:7)
+       [1] _initialize (res://tests/test_garage_chapter.gd:32)
+ERROR: Repair the bicycle with earned cash
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_garage_chapter.gd:7)
+       [1] _initialize (res://tests/test_garage_chapter.gd:33)
+ERROR: Pay to preserve the bicycle
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_garage_chapter.gd:7)
+       [1] _initialize (res://tests/test_garage_chapter.gd:34)
+ERROR: Unlock real marketing through research
+   at: push_error (core/variant/variant_utility.cpp:1024)
+   GDScript backtrace (most recent call first):
+       [0] check (res://tests/test_garage_chapter.gd:7)
+       [1] _initialize (res://tests/test_garage_chapter.gd:35)
+SCRIPT ERROR: Invalid access of index '0' on a base object of type: 'Array'.
+   at: _initialize (res://tests/test_garage_chapter.gd:36)
+   GDScript backtrace (most recent call first):
+       [0] _initialize (res://tests/test_garage_chapter.gd:36)
+

@@ -1,0 +1,29 @@
+flowchart TD
+    Z[Zach / board: approves bounded scope and disposition]
+    P[(Paperclip issues, comments, document revisions)]
+    A[Architect: XAL-107]
+    B[Build and Release: XAL-143]
+    E[Independent Editor: XAL-149]
+    C[Chief of Staff: routes and integrates]
+    Q[Studio Loop QA: XAL-154]
+    O[Game output: year-end tax accounting and tests]
+    R[Retained receipts: 17 required suites PASS]
+    X[Additional outcomes: guidance FAIL, garage chapter TIMEOUT]
+    G[Routed by Paperclip handoff-and-assign, not by eog_crew.mjs]
+    Z -->|approved files, accounting rules, bounded gates| P
+    P -->|implementation brief| A
+    A -->|commits, file list, test logs, handoff comment| C
+    C -->|pinned 6d98902 to 284d504 and evidence links| B
+    B -->|bounded PRE-CHECK PASS, limitations| C
+    C -->|pinned delta and review brief| E
+    E -->|ACCEPT, highest LOW, findings| C
+    C -->|clean merge ecd0e8c| O
+    C -->|merge SHA, required suites, comparison inputs| Q
+    Q -->|per-suite receipts and report| R
+    Q -->|nonpassing logs, unknown causation| X
+    R --> C
+    X --> C
+    C -->|bounded disposition request| Z
+    Z -->|merge stands; broad audit remains open| C
+    C -->|comment then supported issue assignment wakes next agent| P
+    G --- P

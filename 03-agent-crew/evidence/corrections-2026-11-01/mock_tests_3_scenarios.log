@@ -1,0 +1,42 @@
+
+> eog-opening-era-work-crew@1.0.0 test
+> node test/run_mock_test.mjs
+
+mock Paperclip on http://127.0.0.1:4100
+[03:06:05] EOG Opening-era Work Crew run 20261102T0306 against http://127.0.0.1:4100
+[03:06:05] Paperclip health: ok (mock)
+[03:06:05] Stage 1 · Research: XAL-301 assigned to Historical Researcher
+[03:06:08] Stage 1 · Research: valid output received (document), 3 sourced work types
+mock: dropping first wake for XAL-302
+[03:06:08] Stage 2 · Economy design: XAL-302 assigned to Economy & Balance Analyst
+[03:06:11] Stage 2 · Economy design: no live run; re-arming the assignment
+[03:06:13] Stage 2 · Economy design: valid output received (document), 3 contract briefs
+[03:06:13] Stage 3 · Editorial review: XAL-303 assigned to Editor (Content & UI)
+[03:06:15] Stage 3 · Editorial review: valid output received (document), verdict ACCEPT_WITH_CHANGES, 1 findings, 3 final briefs
+[03:06:15] Done. Reviewer (Editor (Content & UI)) verdict ACCEPT_WITH_CHANGES. 3 briefs written to output/freelance_briefs_opening_era.candidate.json (1 unresolved findings carried)
+[03:06:15] Field/shape check PASS; engine compatibility pending. Illustrative scenario (best pay-per-work job, whole repeats): 179% of Nov–Dec rent; not a maximum, payout timing not modelled
+PASS  ACCEPT_WITH_CHANGES with a dropped wake
+mock Paperclip on http://127.0.0.1:4100
+[03:06:15] EOG Opening-era Work Crew run 20261102T0306 against http://127.0.0.1:4100
+[03:06:15] Paperclip health: ok (mock)
+[03:06:15] Stage 1 · Research: XAL-301 assigned to Historical Researcher
+[03:06:17] Stage 1 · Research: valid output received (document), 3 sourced work types
+[03:06:17] Stage 2 · Economy design: XAL-302 assigned to Economy & Balance Analyst
+[03:06:20] Stage 2 · Economy design: valid output received (document), 3 contract briefs
+[03:06:20] Stage 3 · Editorial review: XAL-303 assigned to Editor (Content & UI)
+[03:06:22] Stage 3 · Editorial review: valid output received (document), verdict ACCEPT, 1 findings, 3 final briefs
+[03:06:22] Done. Reviewer (Editor (Content & UI)) verdict ACCEPT. 3 briefs written to output/freelance_briefs_opening_era.candidate.json (0 unresolved findings carried)
+[03:06:22] Field/shape check PASS; engine compatibility pending. Illustrative scenario (best pay-per-work job, whole repeats): 179% of Nov–Dec rent; not a maximum, payout timing not modelled
+PASS  ACCEPT
+mock Paperclip on http://127.0.0.1:4100
+[03:06:22] EOG Opening-era Work Crew run 20261102T0306 against http://127.0.0.1:4100
+[03:06:22] Paperclip health: ok (mock)
+[03:06:22] Stage 1 · Research: XAL-301 assigned to Historical Researcher
+[03:06:24] Stage 1 · Research: valid output received (document), 3 sourced work types
+[03:06:24] Stage 2 · Economy design: XAL-302 assigned to Economy & Balance Analyst
+[03:06:26] Stage 2 · Economy design: valid output received (document), 3 contract briefs
+[03:06:26] Stage 3 · Editorial review: XAL-303 assigned to Editor (Content & UI)
+[03:06:28] Stage 3 · Editorial review: valid output received (document), verdict REVISE, 1 findings, 3 final briefs
+[03:06:28] Reviewer (Editor (Content & UI)) verdict REVISE: no candidate written. Draft and findings saved as evidence in output/review_REVISE_draft_NOT_APPROVED.json
+PASS  REVISE is not approved
+MOCK TESTS PASS (3/3)

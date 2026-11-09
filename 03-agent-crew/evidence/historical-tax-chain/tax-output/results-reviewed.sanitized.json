@@ -1,0 +1,242 @@
+[
+  {
+    "suite": "test_crisis_pause",
+    "outcome": "PASS",
+    "counts": "814/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 99.878,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_crisis_ui",
+    "outcome": "PASS",
+    "counts": "92/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 24.16,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_daily_production",
+    "outcome": "PASS",
+    "counts": "161/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 2.147,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_engines_publishers",
+    "outcome": "PASS",
+    "counts": "142/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 41.332,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_engine_publisher_ui",
+    "outcome": "PASS",
+    "counts": "54/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 35.104,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_finance",
+    "outcome": "PASS",
+    "counts": "337/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 38.974,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_finance_presentation",
+    "outcome": "PASS",
+    "counts": "424/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 21.698,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_garage_chapter",
+    "outcome": "TIMEOUT",
+    "counts": "unknown",
+    "receipt": {
+      "exit": 1,
+      "signal": null,
+      "timed_out": true,
+      "seconds": 300.437,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_garage_earned_routes",
+    "outcome": "PASS",
+    "counts": "637/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 192.856,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_horror_loop",
+    "outcome": "PASS",
+    "counts": "35/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 1.475,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_loop_guidance",
+    "outcome": "FAIL",
+    "counts": "unknown",
+    "receipt": {
+      "exit": 1,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 3.109,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_opening_budget",
+    "outcome": "PASS",
+    "counts": "11/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 1.423,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_opening_systems",
+    "outcome": "PASS",
+    "counts": "149/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 3.927,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_pipeline",
+    "outcome": "PASS",
+    "counts": "353/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 1.299,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_platform_commerce",
+    "outcome": "PASS",
+    "counts": "88/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 109.162,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_platform_system",
+    "outcome": "PASS",
+    "counts": "348/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 5.198,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_player_release_gates",
+    "outcome": "PASS",
+    "counts": "226/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 10.511,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_save_slots",
+    "outcome": "PASS",
+    "counts": "56/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 22.027,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_simulation",
+    "outcome": "PASS",
+    "counts": "25/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 1.289,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  },
+  {
+    "suite": "test_year_end_tax",
+    "outcome": "PASS",
+    "counts": "21/0",
+    "receipt": {
+      "exit": 0,
+      "signal": null,
+      "timed_out": false,
+      "seconds": 3.038,
+      "head": "ecd0e8c47eb77f27c80722b5d012105ae26da00f"
+    }
+  }
+]

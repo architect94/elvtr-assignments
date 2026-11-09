@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "status": "implemented",
+  "id": "opening.uncle_workshop_computer",
+  "date": "1972-01-01",
+  "heading": "Your first studio",
+  "body": "January 1972. My parents had it all worked out: college, a sensible job, somebody else’s idea of a good life. I’ve got a different plan.\n\nMy uncle’s letting me crash in his garage. A cot in the corner. A desk made from an old door and two crates. And a computer he rebuilt at the International Circuit Works workshop.\n\nI’ve got {cash} saved and room to do my own thing. I’m going to make a game.\n\nMy uncle says I’ll get an education either way.",
+  "cash_source": "current studio starting balance, formatted by the existing money formatter",
+  "actions": [
+    "Let’s get started"
+  ],
+  "manufacturer_id": "brand_international_circuit_works",
+  "manufacturer_name": "International Circuit Works",
+  "machine_kind": "one-off rebuilt workshop development computer; fictional, not the later Office Micro consumer product",
+  "uncle_role": "repair specialist at a regional business-equipment distributor that services ICW equipment",
+  "story_flags_planned": [
+    "origin.uncle_gift",
+    "hardware.first_computer"
+  ],
+  "college_note": "Family expectations are backstory. Preserve the established founder ages of 23–45, pronouns, careers and biographies.",
+  "accounting_note": "The computer is an already-owned starting prop/gift. The narrative adds no cash grant, purchase, debt, revenue, charge or research unlock.",
+  "future_hooks": [
+    "An ordinary first follow-up from the uncle asks how the machine is holding up; it does not disclose the later reveal.",
+    "A paid repair or small software job introduces his distributor after the founder has begun working. Use ordinary job quotes and payouts.",
+    "The original service tag and a recurring colleague name connect this machine to a later ICW project. Any specific reveal remains a future story decision.",
+    "The existing 1981 Office Micro news event remains in 1981. The workshop machine does not advance hardware or research unlock dates.",
+    "Preserving the first computer as a paid memento retains its uncle/service-tag history. The gift does not make that preservation free.",
+    "Uncle callbacks must account for elapsed time and character ages; later decades can use letters, records and mementos."
+  ],
+  "historical_basis": {
+    "claim": "The real IBM PC was introduced in August 1981. The 1972 workshop computer is an authored fictional device, not a claim about a commercial IBM PC release.",
+    "url": "https://www.ibm.com/history/personal-computer"
+  },
+  "runtime_implemented": true,
+  "illustration": "res://assets/illustrated/uncle_garage_welcome.png",
+  "home": "A place to live and work in the uncle’s garage, with a folding cot in the lower-left corner.",
+  "voice": "First-person founder journal; lightly rebellious 1972 tech optimism, without exaggerated period slang."
+}

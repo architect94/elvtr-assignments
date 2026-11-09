@@ -1,0 +1,222 @@
+{
+  "checkedAtUtc": "2026-11-02T00:47:13.2314177Z",
+  "serverVersion": "2026.1012.0",
+  "healthStatus": "ok",
+  "startupPhase": "ready",
+  "companyName": "Xalorin Studios",
+  "liveRuns": 0,
+  "agents": [
+    {
+      "id": "feaa263f-8428-4d22-be66-08fa1a8c28f4",
+      "name": "Save & Simulation Engineer",
+      "status": "idle",
+      "adapterType": "codex_local",
+      "lastHeartbeatAt": "2026-10-25T22:06:52.451Z"
+    },
+    {
+      "id": "5a7430ec-4894-452b-83e0-0908b838f153",
+      "name": "Studio Loop QA",
+      "status": "idle",
+      "adapterType": "codex_local",
+      "lastHeartbeatAt": "2026-10-31T02:38:38.582Z"
+    },
+    {
+      "id": "7e7a14af-bc76-420a-a160-6997a778c60c",
+      "name": "Editor (Content & UI)",
+      "status": "idle",
+      "adapterType": "claude_local",
+      "lastHeartbeatAt": "2026-10-31T05:21:41.772Z"
+    },
+    {
+      "id": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+      "name": "Chief of Staff",
+      "status": "idle",
+      "adapterType": "codex_local",
+      "lastHeartbeatAt": "2026-10-31T05:27:09.092Z"
+    },
+    {
+      "id": "293deee4-d1fd-48a6-96ee-a0c7158cdd7e",
+      "name": "Editor",
+      "status": "idle",
+      "adapterType": "claude_local",
+      "lastHeartbeatAt": "2026-10-31T05:21:08.16Z"
+    },
+    {
+      "id": "b04e838d-7a05-488f-a868-c5ec407efd4f",
+      "name": "Character Integration Agent",
+      "status": "idle",
+      "adapterType": "codex_local",
+      "lastHeartbeatAt": "2026-10-30T06:14:46.686Z"
+    },
+    {
+      "id": "a08ec89d-0760-4880-ac52-cc700fae080e",
+      "name": "Economy & Balance Analyst",
+      "status": "idle",
+      "adapterType": "codex_local",
+      "lastHeartbeatAt": "2026-10-31T03:18:44.583Z"
+    },
+    {
+      "id": "aa583569-e44e-4f13-ae83-bc928ce87148",
+      "name": "Playtester",
+      "status": "idle",
+      "adapterType": "codex_local",
+      "lastHeartbeatAt": "2026-10-31T00:48:15.52Z"
+    },
+    {
+      "id": "be52ab25-1eb2-45ff-aca4-2789c63bb310",
+      "name": "Animation & Interaction Specialist",
+      "status": "idle",
+      "adapterType": "codex_local",
+      "lastHeartbeatAt": "2026-10-31T04:19:47.107Z"
+    },
+    {
+      "id": "8480af27-09b5-4df4-842a-9803983c946c",
+      "name": "Historical Researcher",
+      "status": "idle",
+      "adapterType": "codex_local",
+      "lastHeartbeatAt": "2026-10-31T02:42:15.564Z"
+    },
+    {
+      "id": "b66d2f58-8b62-4928-8d84-e321c48511ba",
+      "name": "UI & Accessibility Builder",
+      "status": "idle",
+      "adapterType": "codex_local",
+      "lastHeartbeatAt": "2026-10-31T05:54:32.331Z"
+    },
+    {
+      "id": "5cebb953-dba2-4385-8473-6eb0395199b8",
+      "name": "Build & Release Technician",
+      "status": "idle",
+      "adapterType": "codex_local",
+      "lastHeartbeatAt": "2026-10-31T03:40:25.307Z"
+    },
+    {
+      "id": "ef69c9c6-1b74-44a3-aa23-ad6e9c803a19",
+      "name": "Content Pipeline Builder",
+      "status": "idle",
+      "adapterType": "codex_local",
+      "lastHeartbeatAt": "2026-10-30T15:19:47.194Z"
+    },
+    {
+      "id": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+      "name": "Studio Systems Architect",
+      "status": "idle",
+      "adapterType": "codex_local",
+      "lastHeartbeatAt": "2026-10-31T05:52:52.995Z"
+    },
+    {
+      "id": "f6fc83fc-19e7-4eef-ba61-559d63901cec",
+      "name": "Industry Evolution Agent",
+      "status": "idle",
+      "adapterType": "codex_local",
+      "lastHeartbeatAt": "2026-10-31T02:02:36.83Z"
+    },
+    {
+      "id": "fd668b88-ca60-486c-9ff2-8655ee259eeb",
+      "name": "Licensed Asset Curator",
+      "status": "idle",
+      "adapterType": "codex_local",
+      "lastHeartbeatAt": "2026-10-30T22:59:24.21Z"
+    }
+  ],
+  "runStatusCounts": [
+    {
+      "Name": "cancelled",
+      "Count": 303
+    },
+    {
+      "Name": "failed",
+      "Count": 50
+    },
+    {
+      "Name": "succeeded",
+      "Count": 273
+    },
+    {
+      "Name": "timed_out",
+      "Count": 1
+    }
+  ],
+  "selectedRuns": [
+    {
+      "id": "eb239c53-7d21-4982-ab86-12c8a5a397d0",
+      "agentId": "b66d2f58-8b62-4928-8d84-e321c48511ba",
+      "status": "cancelled",
+      "startedAt": "2026-10-31T05:51:30.1Z",
+      "finishedAt": "2026-10-31T05:54:32.27Z",
+      "exitCode": null,
+      "errorCode": "issue_reassigned",
+      "error": "Cancelled before issue reassignment"
+    },
+    {
+      "id": "ea97759a-3b6d-470c-80f3-b75776e11d69",
+      "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+      "status": "cancelled",
+      "startedAt": "2026-10-31T05:25:56.08Z",
+      "finishedAt": "2026-10-31T05:27:09.02Z",
+      "exitCode": null,
+      "errorCode": "issue_reassigned",
+      "error": "Cancelled before issue reassignment"
+    },
+    {
+      "id": "6cc200f6-d92b-47b0-b0c9-9b86da69cc1b",
+      "agentId": "b2a36157-1af6-4628-9a20-a9b8b23a8f66",
+      "status": "succeeded",
+      "startedAt": "2026-10-31T05:21:09.041Z",
+      "finishedAt": "2026-10-31T05:22:49.662Z",
+      "exitCode": 0,
+      "errorCode": null,
+      "error": null
+    },
+    {
+      "id": "509b4471-1875-48ef-b3eb-41bfb601bef9",
+      "agentId": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+      "status": "cancelled",
+      "startedAt": "2026-10-31T05:15:37.384Z",
+      "finishedAt": "2026-10-31T05:25:33.625Z",
+      "exitCode": null,
+      "errorCode": "issue_reassigned",
+      "error": "Cancelled before issue reassignment"
+    },
+    {
+      "id": "a4ab3f25-689d-47e8-9728-849554b2f519",
+      "agentId": "5cebb953-dba2-4385-8473-6eb0395199b8",
+      "status": "succeeded",
+      "startedAt": "2026-10-31T03:39:15.605Z",
+      "finishedAt": "2026-10-31T03:40:22.658Z",
+      "exitCode": 0,
+      "errorCode": null,
+      "error": null
+    },
+    {
+      "id": "a9b14189-a95e-4239-8e7c-082a3d72bf62",
+      "agentId": "bd211e41-c15e-47d3-aa44-4e17ee2807ec",
+      "status": "succeeded",
+      "startedAt": "2026-10-31T02:35:47.421Z",
+      "finishedAt": "2026-10-31T02:36:47.703Z",
+      "exitCode": 0,
+      "errorCode": null,
+      "error": null
+    },
+    {
+      "id": "369e3f02-fc56-4168-8be1-6b3b2f02fb6d",
+      "agentId": "293deee4-d1fd-48a6-96ee-a0c7158cdd7e",
+      "status": "succeeded",
+      "startedAt": "2026-10-30T16:19:58.554Z",
+      "finishedAt": "2026-10-30T16:20:49.091Z",
+      "exitCode": 0,
+      "errorCode": null,
+      "error": null
+    },
+    {
+      "id": "c506e3ff-285a-42d2-ac25-1bc919b21afc",
+      "agentId": "5a7430ec-4894-452b-83e0-0908b838f153",
+      "status": "succeeded",
+      "startedAt": "2026-10-25T21:54:52.478Z",
+      "finishedAt": "2026-10-25T21:56:57.864Z",
+      "exitCode": 0,
+      "errorCode": null,
+      "error": null
+    }
+  ]
+}

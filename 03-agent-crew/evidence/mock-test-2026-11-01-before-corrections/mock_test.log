@@ -1,0 +1,18 @@
+
+> eog-opening-era-work-crew@1.0.0 test
+> node test/run_mock_test.mjs
+
+mock Paperclip on http://127.0.0.1:4100
+[01:34:08] EOG Opening-era Work Crew run 20261102T0134 against http://127.0.0.1:4100
+[01:34:09] Paperclip health: ok (mock)
+[01:34:09] Stage 1 · Research: XAL-301 assigned to Historical Researcher
+[01:34:11] Stage 1 · Research: output accepted (document), 3 sourced work types
+mock: dropping first wake for XAL-302
+[01:34:11] Stage 2 · Economy design: XAL-302 assigned to Economy & Balance Analyst
+[01:34:14] Stage 2 · Economy design: no live run; re-arming the assignment
+[01:34:16] Stage 2 · Economy design: output accepted (document), 3 contract briefs
+[01:34:16] Stage 3 · Editorial review: XAL-303 assigned to Editor (Content & UI)
+[01:34:18] Stage 3 · Editorial review: output accepted (document), verdict ACCEPT_WITH_CHANGES, 1 findings, 3 final briefs
+[01:34:18] Done. Editor verdict ACCEPT_WITH_CHANGES. 3 briefs written to output/freelance_briefs_opening_era.json
+[01:34:18] Economy check: 3 briefs open before 1972-01-01; paid work could cover up to 179% of Nov–Dec garage rent
+MOCK TEST PASS (output in <temp>/output/freelance_briefs_opening_era.json)

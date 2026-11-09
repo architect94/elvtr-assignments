@@ -1,0 +1,1466 @@
+EVOLUTION OF GAMING
+
+Final Game Design Document
+
+Zach Sutterfield | Xalorin Studio | October 25, 2026
+
+READING GUIDE
+
+1. Game overview and core loop: identity, player decisions, success and failure.
+2. Mechanics, economy and progression: production, revenue, recovery and apartment value.
+3. Design evolution and review: agent feedback, designer review and design decisions.
+4. Development agents and handoffs: named roles, deliverables and formats.
+5. Development scope and priorities: one-person constraints and delivery priorities.
+6. Development status and acceptance: recorded evidence and planned checks.
+Appendix: Tables A-H, completed inputs in Tables I-J, and worked-example data.
+Supporting design: founders, history/news, interface, QA, saves and platforms.
+
+1. GAME OVERVIEW AND CORE LOOP
+
+Evolution of Gaming is a studio-management game about starting small and seeing how far you can
+take it. You begin in a garage as the commercial video-game industry takes shape. Choose what to
+make, build it, learn from each release and grow your company as new hardware opens new
+possibilities.
+
+DECIDED: the campaign opens in November 1971. November 1 is an authored month-boundary convention.
+The project builds on the existing Godot game for PC and Android. Its visual direction is
+soft, hand-drawn anime with readable menus and warm lo-fi/anime-inspired music.
+
+You play the founder building the games. At the opening, each release is a finished arcade-game
+design and production package licensed to a manufacturing/distribution partner for the fictional
+Relay Cabinet market. Operators and distributors buy licensed units, and the studio receives its
+contracted per-unit share. You can build a catalog without putting a cabinet factory in the
+garage. Later, Parlor Play introduces the home-console market and its compatible game package.
+
+The player chooses a founder from 25 authored profiles, names the studio, then repeats this loop:
+
+  Phase               Player decision and result
+  ------------------  --------------------------------------------------------------------
+  Plan                Choose the game's name, topic, genre, platform and focus. Inspect
+                      required work, costs and dated cash coverage before committing.
+  Develop             Allocate real work, inspect progress and defects, and decide when
+                      to release or spend more time improving the build.
+  Release and learn   Freeze Launch Quality; later read independent critic scores and
+                      dated sales statements showing units, deductions and cash received.
+  Support or recover  Deliver an eligible revision, take client work, seek assessed
+                      financing, or start the next project.
+  Reinvest and grow   Build the catalog, save, improve equipment and eventually fund an
+                      apartment where the company can use an additional worker.
+
+SUCCESS AND FAILURE
+
+The garage is a substantial part of the game. The player creates and releases many successful
+games there. Or maybe not. Typically, the player releases more than five games over roughly one
+to two in-game years before a financially useful apartment expansion. There is no forced release
+count or calendar date. But if you're successful, you just might change history.
+
+The first major goal is to take that same company through the garage years, fund a usable
+apartment and complete a release there. The company and its catalog keep going afterward.
+Reaching the apartment is a milestone, not the end of the game.
+
+The failure state is an unaffordable group of required payments. Time pauses, the full shortfall is
+shown and the player chooses an available emergency offer or earned recovery work. Seven complete
+stable days close the episode. There is no permanent studio closure within the initial release scope. A weak
+release still costs development time, money and future opportunities.
+
+Status key: DECIDED = designer choice; ACCEPTED BASELINE = established design rule;
+DESIGN SPECIFICATION = specified rule or input; PROPOSED = candidate option;
+PROVISIONAL = current numerical setting. Implementation and recorded testing are identified
+separately in Section 6.
+
+2. MECHANICS, ECONOMY AND PROGRESSION
+
+CREATIVE CHOICES AND PRODUCTION
+
+The opening production model uses six work areas: design, engine, visuals, audio, controls and
+content. The player's focus allocation directs future work and must total no more than 100%;
+unassigned effort produces nothing. Changing a slider never changes completed work.
+
+Compact projects require 30,000 production work units; standard projects require 60,000. Both use
+the existing $1,800 setup cost. Compact scope has lower market potential. The opening founder
+contributes 1,000 units per productive day with Basic equipment; the first experienced employee
+contributes 4,000 when assigned and supplied with a usable workstation. Table I connects these
+inputs to Tables A-C and F.
+
+Production completes when the planned total work and the functional engine/control milestones are
+satisfied. A prelaunch review then shows strengths by area, remaining defects, projected Launch
+Quality and the time/cost of three choices: Release now, Fix bugs, or Improve the weakest area. Its
+forecasts use the same work rules as the simulation. Finishing is limited to 14 productive days. Bug
+removal remains possible afterward under the accepted clarification.
+
+You can release a weak game. Marketing may help people notice it, but it cannot raise its fixed
+Launch Quality or buy favorable reviews. The General, Technical and Play critics evaluate copies
+delivered before their respective cutoffs and publish later. Published scores never change.
+
+Your first release gives the studio something to build on. The next games let you try again with
+what you've learned and develop a studio identity. Build strengths, defects, critic responses
+and actual sales show why a game did well or struggled. No early hit or flop is scripted, and
+the third release doesn't automatically end the garage phase.
+
+MONEY COMING IN
+
+The studio begins with $5,400 and the owned Basic starting kit from Table H. The $1,800 setup is
+paid when a game starts; the Basic unit is not charged again. Sales potential in Table C becomes
+actual licensed units limited by audience and available stock. Whole units sold are recorded daily,
+and the corresponding receipts settle every seven days after release.
+
+The opening contract pays $40 per licensed unit before a 20% distribution deduction, leaving $32 to
+the studio. The partner handles physical manufacture; its available allocation is the game's stock
+limit. A compact release starts with 120 allocated units and a standard release with 200. Future
+batches use the relevant delivery rules. Table I supplies the demand, rounding and settlement
+calculations.
+
+An ordinary client job pays $130 on completion, takes one founder workday and uses the client's
+tools. One new ordinary offer appears each seven-day week; up to five unused offers can be held. A
+five-job week uses saved offers and pays $650. The $140 deficit in Table H is that specific five-job
+apartment-and-employee example: $650 - $240 - $550. It is not a guaranteed weekly supply of work.
+
+A promising forecast won't pay a bill. The shared dated ledger records the bills and actual
+receipts; money from a release arrives only when sold units settle. Support, research, upgrades
+and financing compete with starting the next game for the studio's resources.
+
+EARNING YOUR WAY BACK
+
+When the bills outrun the cash, there is a way back. The first two crisis episodes can offer
+emergency loans. Accepting posts cash and debt once; declining posts neither. Later crises still
+leave the paid-work route open, without another emergency offer.
+
+The recovery job keeps Table G's budget P = B + $100 and its $100-per-completed-day reduction of
+arrears. Recovery funds are restricted to settling required obligations. Surplus is held in a
+recovery reserve and returned to the client when the episode closes; it cannot become discretionary
+profit, fund a move, buy equipment or pay recruitment.
+
+A recovery-contract day commits the studio's available labor to that client, including the employee
+if hired. The studio cannot also develop, research or support its own games that day. Existing
+catalog receipts still arrive and are settled first. During the open episode, new discretionary
+purchases, hiring and moves are disabled. Bank financing during recovery must address existing
+obligations rather than a new expansion. Existing debt and required bills remain real, and the
+current episode's emergency offer remains available under Table G.
+
+The aim is to give you a way to earn your footing again. The seven stability days must not
+become a $700 spending reward or subsidize employee development during recovery-contract work.
+Table G gives the full settlement rules and examples.
+
+MAKING THE APARTMENT WORTH THE MOVE
+
+The apartment should feel worth working toward. In the garage, the founder works alone. The
+apartment supports the founder plus one optional employee and initially one game at a time, with
+a second workstation purchased separately. Moving grants no free equipment or instant quality.
+The employee contributes actual work; compatible equipment improves future work only.
+
+At the opening rates, a standard project's 60,000 production units take 60 founder days or 12 days
+with the founder and employee contributing together. A 14,000-unit finishing plan brings the
+comparable cycles to 74 and 15 days. Higher wages and rent reduce profit per project, while faster
+production can increase the rate at which the catalog grows.
+
+The first-release opportunity makes the apartment visible. Funding it requires more than the $800
+retained-kit moving example. The chosen plan must cover immediate charges, the next project's setup
+and 13 weeks of the destination's fixed operating commitments, including any employee and existing
+debt. This is cash coverage, not a release-count or studio-age requirement. The operating reserve
+remains studio cash for the stated work and bills; it is not an extra moving fee.
+
+A bare founder-only plan requires $5,720 with no debt. A staffed plan with the retained founder kit,
+one additional workstation and the first hire requires $13,670. The hire remains optional. The
+preview shows both plans and their productive capacity, operating cost and dated receipts. Table J
+provides the complete breakdown and a calculated nine-release garage example.
+
+You carry the studio with you: its catalog, equipment, debts, skills, unfinished work and all
+other company state. Moving doesn't wipe the slate clean. No open crisis, including Recovering,
+may be used to fund or perform an expansion.
+
+GROWING WITH GAMING HISTORY: SEPTEMBER 1972
+
+DECIDED: September 1972 brings a choice for the next game: stay with the Relay Cabinet
+coin-operated platform or explore the newly available Parlor Play home-console counterpart.
+Compare compatibility, controls, audience and contract values before committing. An announcement
+alone grants no equipment, rights or sales access.
+
+The news should make the world feel alive while you build your place in it. Real industry events
+and their fictional counterparts stay distinct. The history plan extends through December 1975.
+News uses at most three entries and one unsolicited industry-news pop-up per seven-day week;
+quiet weeks may have zero entries. Reading spends no time or money. Excess coverage stays in
+digests and archives.
+
+Mermaid history charts are the designer's planning tools, not game features. The full-game future
+timeline, rival studios and authored world events remain outside the initial release scope.
+
+3. DESIGN EVOLUTION AND REVIEW
+
+EVOLUTION OF THE DESIGN
+
+Revision 6 superseded the October 15 draft. This revision puts more of the studio's everyday
+decisions on the page: how a game gets made, when it earns money, how to recover from trouble
+and what makes the apartment worth saving for. The feedback below led to defined production and
+receipts, earned recovery without expansion rewards, and an apartment with measurable productive
+value.
+
+AGENT STRESS-TEST AND RESPONSE
+
+The supplied Round 3 review synthesis summarizes an agent stress-test of gdd.txt. The review crew
+produced Markdown reports: Systems Designer (rules and interacting systems), Adversarial QA
+(exploits and boundaries), Player Psychologist (learning and motivation), Narrative Critic (product
+identity and meaning), Business Analyst (player value and differentiation), and Feasibility Lead
+(scope and delivery).
+
+The final document responds to that review and to Zach's own review as follows:
+
+  Feedback or earlier problem             Meaningful change in this final GDD
+  --------------------------------------  ------------------------------------------------
+  Costs were clearer than revenue and     Table I now defines opening cash, production,
+  production.                             demand, actual units and dated net receipts.
+  Recovery could pay bills and leave     P = B + $100 remains, but surplus is restricted
+  a spending surplus while staff worked  and returned; recovery work commits all studio
+  on the studio's own game.              labor and blocks discretionary expansion.
+  The apartment read mainly as a cost.   Tables I and J quantify worker output, project
+                                         duration, contribution and operating coverage.
+  The move followed too few releases.    Zach's extended garage phase is retained; the
+                                         worked staffed-move path uses nine releases.
+  The shortened draft obscured learning. The prelaunch review and next-release learning
+                                         details from Revision 6 are restored.
+  The General-critic update example      Support is checked against the selected route
+  appeared universally reachable.        and the individual critic's actual cutoff.
+  The plan spread effort across too      Initial scope remains two playable rooms, one
+  many full-game systems.                active game and one optional employee, using
+                                         the existing Godot project and shared systems.
+
+DESIGNER REVIEW - ZACH SUTTERFIELD
+
+I have been reading through and reviewing this GDD myself to make sure it describes the game I want
+to create. My most important correction was the garage progression. I do not want the player to make
+one game and then move. I want the garage to be a substantial stage where the player develops and
+releases multiple games, usually well beyond five, learns from the results, and saves toward an
+apartment over roughly one to two in-game years.
+
+I also wanted the document to explain how the studio earns money, how recovery remains useful
+without becoming an easy source of expansion money, and why the apartment is worth its higher costs.
+I asked for those details to fit the existing formulas and calculations. Tables I and J now connect
+production, sales receipts and apartment funding, while Table G keeps an earned route out of
+financial trouble.
+
+I want this to stay a game about building a lasting studio, moving through gaming history and
+keeping that original painted visual direction. I've separated the bigger vision from the
+initial release scope so development can focus on a complete, connected studio loop and keep
+building from there. Those choices come from my own review and the agent feedback.
+
+This is my review of the design and the experience I want players to have. The agent stress-test
+and my independent review informed the final choices in this revision. Recorded build evidence
+is identified in Section 6.
+
+The prelaunch feedback is restored existing design, not a claim that the game previously lacked it.
+The stress-test is a document review, not a new runtime test pass.
+
+Support timing clarification: a physical new batch adds two staff-delivery days and seven transit
+days after revision work. It cannot reach General's day-7 cutoff. If revision work takes c days,
+delivery can precede Technical's day 14 when c < 5, or Play's day 21 when c < 12. A supported
+replacement route adds four days and can reach General only when c < 3. Arrival on the cutoff is
+late. Table B's General improvement example is conditional on an eligible route.
+
+The bank equation is retained. Its uncertainty input excludes reloads, dialog opens, pitch count and
+the raw clock. The same financial evidence produces the same answer. Passage of time alone does not
+reroll uncertainty, even when the age contribution to the visible score changes.
+
+The design changes in this revision are the completed production/revenue inputs, ordinary-job
+offer cadence, funded operating-plan requirement, restricted recovery settlement and labor
+commitment, and the cent-allocation rule for loan principal. The final consistency review specifies
+partial compatibility ratings and proportional QA, variable-price net receipts, daily review/sales
+ordering, and precise bank-band boundaries. These complete the new inputs without changing Tables
+A-C or the bank, move-charge and recovery equations. The master GDD remains a separate document.
+
+4. DEVELOPMENT AGENTS AND HANDOFFS
+
+The five production agents are development collaborators directed by Zach. The game runs locally and
+does not require live language-model conversations.
+
+  Agent
+  Responsibility and concrete deliverable
+  Format
+  ----------------------------------------------------------------------------------------
+  Studio Systems Architect
+  Integrate production, the shared clock, receipts, bills, bank decisions, recovery and
+  saved state; provide bounded changes, data definitions and an integration handoff.
+  GDScript .gd; scenes .tscn; structured data .json; handoff .md.
+
+  Industry Evolution Agent - the wow agent
+  Deliver source-qualified chronology and platform records for the November 1971 opening
+  and September 1972 comparison, including fictional counterparts and date precision.
+  Event/platform .json or .csv; research/source notes .md.
+
+  Character Integration Agent
+  Deliver reusable movement, turning, seating, work, interruption and resume behavior
+  with valid room and furniture anchors.
+  Scripts/scenes .gd/.tscn; anchor data .json or .tres; acceptance checklist .md.
+
+  Licensed Asset Curator
+  Reuse approved art; deliver compatible sprites, UI and audio with source, license and
+  attribution records. Complete the character/furniture preflight before new production.
+  Images .png; audio .ogg/.wav; asset register .csv; attribution .md.
+
+  Studio Loop Quality Assurance
+  Deliver arithmetic and complete-journey checks, reproducible defects and evidence that
+  distinguishes passing, failing and untested behavior.
+  Test fixtures .gd; results/logs .txt; defect report .md; evidence screenshots .png.
+
+The Architect bounds each task with its base version, allowed files and acceptance checks.
+Specialists hand off reviewed artifacts, QA checks them, and one integration owner combines the
+work. Workers do not edit the same files simultaneously. Zach owns design decisions and final
+acceptance. Every handoff records changed files, source versions, actual checks and remaining
+issues.
+
+The existing task-planning estimate is 40,000 input tokens and 10,000 output tokens across
+participating agents, including helpers and retries. Direct API usage is recorded against approved
+budgets. Image and audio work have separate limits, and secrets remain outside the game and
+repository.
+
+5. DEVELOPMENT SCOPE AND PRIORITIES
+
+Zach owns development and design for this initial seven-week plan, which builds on the existing
+Godot project. Agents can help with the work, but integration, visual review and device checks
+still take his time.
+
+The initial release scope is one connected studio loop: company creation, repeated garage projects,
+build/release feedback, dated receipts and bills, financing and recovery, a funded apartment move,
+continued production, and the September 1972 platform comparison.
+
+Scope constraints keep that work bounded:
+- Two playable rooms: garage and apartment. A third room is a portability test fixture.
+- One active game, including a paused game; one optional employee in the apartment.
+- Twenty-five founder profiles use a shared character/interaction framework.
+- Reuse the approved prototype art, data and Godot systems.
+- Research in Table F remains an optional stretch item.
+- House/studio expansion, hardware manufacturing, outbound engine licensing, conventions,
+  aging, succession and the complete future timeline remain full-game work.
+
+Work proceeds through the economy and settlement rules, the integrated studio journey, shared
+character/room behavior, the historical comparison and acceptance checks. The historical comparison
+remains part of the initial release scope. Optional research and additional presentation variants are the first scope
+reductions; they do not remove the core studio progression.
+
+6. DEVELOPMENT STATUS AND ACCEPTANCE
+
+RECORDED BUILD EVIDENCE
+
+Code: the first build slice (receipts-first accounting, crisis pause, loans, job board and crisis
+panel) is finished on a task branch (task/xal-73-crisis-receipts, commit a12e9f40, eight commits, 28
+changed paths) and is not merged, pushed or accepted. Recorded results from the Architect: Godot
+4.5.2 ran fourteen headless suites with 3,238 checks and zero failures; a rendered PC mouse and
+keyboard flow ran 97 checks with zero failures; an Android debug export, signing and verification
+exited successfully (APK 381,128,534 bytes). The independent file review (XAL-99) and Zach's
+acceptance are pending. Not proven: actual phone touch, scrolling, safe areas and performance;
+usability; balance; client-demand plausibility; historical prices; November pacing. Installing on
+the phone needs Zach's explicit authorization. The character and room slice follows after this slice
+is reviewed. Nothing has been balance-tested or run on a phone.
+
+The pending independent review above concerns acceptance of the cited build. It is separate from
+the completed GDD stress-test and Zach's independent design review documented in Section 3.
+
+DESIGN ACCEPTANCE CHECKS
+
+A complete journey covers company creation, real work contributions, prelaunch decisions, fixed
+launch quality, dated reviews and receipts, bank outcomes, repeated inputs, same-build save/reload,
+earned recovery and seven stable days, and continuity through the apartment move.
+
+Finance checks distinguish potential, sold units, pending receipts, unrestricted cash, restricted
+recovery funds and the apartment deposit. They verify whole-unit accumulation, once-only
+settlements, full principal repayment, no crisis-funded purchases and no employee double assignment
+on recovery-contract days.
+
+Support checks use a valid platform route and delivery strictly before the applicable critic cutoff.
+Production checks compare assigned work with completed contributions; previews and animation never
+award work. Progression checks record elapsed in-game time, the garage catalog and funded operating
+capacity.
+
+Rev 6 Section 9 status: design only, no runtime touch, mouse, keyboard, accessibility or visual
+acceptance is claimed. Section 10: this section is a plan plus recorded evidence, not a fresh test
+pass. Section 11: a design plan, not implementation or test acceptance.
+
+SOURCES
+
+This GDD draws on Revision 6, the update ledger and handoff, master v1.19, Zach's October 25
+progression correction, and the supplied SYNTHESIS.md Round 3 review.
+
+Tables A-H retain the inherited numerical equations. The updated rules add funded operating
+coverage to F4, restricted settlement/labor rules to G, and principal-cent allocation to E. Tables
+I-J complete the production, revenue and apartment examples. References to original Revision 6
+section numbers within the inherited appendix refer to that source document.
+
+APPENDIX - FORMULAS, INPUTS AND WORKED EXAMPLES
+
+Accepted equations and rules: Tables A-H
+
+Tables A-H are the inherited ACCEPTED BASELINE (A-E accepted October 24, 2026; F-H accepted October
+25, 2026). PROVISIONAL marks the current numerical settings. The additional rules in Tables I-J
+supply the named production and revenue inputs. The XAL-64 clarifications (H1 to H4, M3, M6, M8,
+M10) are accepted amendments to Tables A to E, listed in the carried clarifications below. Recorded
+implementation evidence is stated in Section 6.
+
+Table A. Launch Quality (L), a percentage fixed at release
+
+  For each supported work area j (design, engine, sound, polish, and so on):
+    density_j = work_done_j / max(1000, work_required_j)
+    q_j       = 95 x (1 - e^(-1.5 x density_j))          (0 to 95)
+    W         = sum of (weight_j x q_j), weights from the genre and summing to 1
+  Adjustments:
+    F  = fit of topic, tools, mechanics, treatment and controls     (0 to 8 points)
+    D  = remaining defects = max(0, defect_budget - bugs_fixed)
+    R  = 4 x (1 - 2^(-polish_work / 14000))                         (0 to 4 points)
+    P  = 10 x presentation_penalty (for a mismatched presentation)  (points)
+  Launch Quality:
+    L = clamp( W + F - 0.8 x D + R - P , 0 , 100 )
+  Marketing, fans, cash, price and sales are not inputs. Era enters only through the
+  platform and engine capabilities available at that date.
+
+  Worked examples (computed from the formulas above)
+
+                    Weak game        Typical game     Strong game
+    W               35.0             58.0             82.0
+    F               2.0              5.0              7.0
+    D               6                3                0.5
+    polish work     3,500            14,000           28,000
+    R               0.64             2.00             3.00
+    P               25 (mismatch)    0                0
+    L               7.8%             62.6%            91.6%
+
+Table B. Independent critics (three fictional outlets; placeholders pending era research)
+
+    Critic      Bias (0 to 100 scale)       Cutoff after launch   Published after launch
+    General     0                           7 days                9 days
+    Technical   0.2 x (q_engine - W)        14 days               16 days
+    Play        0.2 x (q_design - W)        21 days               23 days
+
+  At each cutoff, recompute the build's quality Q with the Table A formula using the
+  best copy actually delivered strictly before the cutoff (launch L itself never
+  changes). Then:
+    Score = round to 0.1 of clamp( 1 + 9 x (Q/100)^0.9 + bias/10 + e , 1 , 10 )
+    e     = 0.2 x (2H/4,294,967,295 - 1), where H is a fixed number derived from the
+            world seed, the product and the critic, so reloading or patching can
+            never reroll a review. A published review never changes.
+
+  Worked example, typical game (Q = 62.6, q_engine = 70, q_design = 50, e = 0):
+    General   1 + 9 x 0.626^0.9 = 6.9
+    Technical 6.9 + 2.4/10      = 7.1
+    Play      6.9 - 1.6/10      = 6.7
+  A patch delivered before the cutoffs that removes two defects raises Q by
+  0.8 x 2 = 1.6 (62.6 to 64.2), and the General score becomes 7.0.
+  Weak game (L 7.8): General score 1.9. Strong game (L 91.6): General score 9.3.
+
+Table C. Sales, visibility and longevity (new games only)
+
+    Potential_t = B_t x E x V x T_t
+    B_t = baseline potential from scope, platform audience, price, availability,
+          awareness (marketing lives here), competition and market variation
+    E   = 0.5 + delivered_build_quality / 100          execution factor
+    C   = mean of the critic scores published so far
+    h   = 0 before the first review; afterwards clamp( (C - 5.5) / 4.5 , -1 , 1 )
+    V   = 1 + 0.25 x h                                  visibility (0.75 to 1.25)
+    d   = 0.80 + 0.10 x max(0, h)                       weekly retention (0.80 to 0.90)
+    T_0 = 1 ; T_(t+1) = T_t x d
+
+  Reviews change V and d only from the day they are published; sales already earned
+  are never recalculated. Potential is not money: actual units are limited by real
+  audience and stock, and cash arrives only on the settlement date.
+
+  Worked example, typical game (scores 6.9, 7.1, 6.7; C = 6.9):
+    h = 0.311   V = 1.078   d = 0.831   E = 1.126
+    Tail T after weeks 0 to 6: 1.000  0.831  0.691  0.574  0.477  0.397  0.330
+
+Table D. Bank pitch (track-record score S, then the decision value E)
+
+    S = clamp( 10 + 3 x min(J,5) + 4 x min(G,3) + 10 x H + 5 x A + 8 x V + 10 x P
+               + 10 x Q - 15 x D - 6 x min(C,2) - 8 x F , 0 , 100 )
+
+    J  paid jobs completed and paid in the last 180 days (counts up to 5)
+    G  distinct games with a first settled sales statement in 180 days (up to 3)
+    H  share of recent days (up to 30) with all required payments made on time
+    A  time in business, elapsed days / 180 (0 to 1)
+    V  net game sales received in 180 days / $4,000 (0 to 1)
+    P  cumulative game contribution (revenue less actual project cost) / $2,000 (0 to 1)
+    Q  share of matured loan installments paid on time (0.5 if none yet)
+    D  outstanding debt / current debt limit (0 to 1)
+    C  separate crisis episodes in the last 180 days
+    F  share of the last three settled games with negative contribution
+
+  Loan ceilings by milestone:   Foundation $2,000
+                                Proven modest delivery $4,000
+                                Proven larger delivery $8,000
+  (Requests come in $250 steps. At most two active ordinary loans.)
+
+  Decision value:  E = S - 20 x (R / ceiling) - 10 x K + (60 x u - 30)
+    R = amount requested, K = earlier accepted loans in the same crisis episode (max 3),
+    u = a fixed repeatable number from 0 to 1 derived from the studio and its evidence
+        (the same history always gives the same u).
+    Raw clock time, reloads, dialog opens and pitch count are excluded from the hash.
+    Age may change the visible score without rerolling u; completed financial events
+    supply the canonical evidence identity.
+
+    E 50 or more   Approve the amount requested
+    E 30 to 49.9   Offer a smaller loan: min(R - $250, half the ceiling, remaining room)
+    E 10 to 29.9   Request more information or experience; no money
+    E under 10     Decline, with the main reasons and what would improve the answer
+    Compare the unrounded E: >= 50, >= 30 and < 50, >= 10 and < 30, or < 10.
+    The one-decimal band labels are display shorthand. A smaller offer must be positive
+    and fit the remaining debt room; a zero or negative amount creates no loan.
+
+  Worked example (S = 44.2 from J=3, G=1, H=0.9, A=0.5, V=0.4, P=0.3, Q=0.5, D=0.1,
+  no crises, no flops; Foundation ceiling $2,000, K = 0):
+
+    Request    u      E      Result
+    $2,000     0.5    24.2   Request more information
+    $1,000     0.5    34.2   Smaller offer: $750
+    $1,000     0.9    58.2   Approved
+    $1,000     0.1    10.2   Request more information
+    $500       0.5    39.2   Smaller offer: $250
+
+Table E. Loan terms and emergency offers
+
+  Ordinary loans:  12% annual interest on the declining balance, plus 3 points for each
+    recent flop (up to 3) and 2 points for each recent crisis (up to 2), so 12% to 25%.
+    26 weekly principal installments; first due 14 days after acceptance, then every 7
+    days; accrued interest is added at each due date. Daily interest = principal x
+    annual rate / 365. No fees, no interest on interest, no penalty for early repayment.
+
+  Emergency offers (first two crises only; one offer per crisis; no third offer):
+    X = shortfall now = max(0, bills due - spendable cash)
+    W = known required payments in the 7 days after the shortfall is cleared
+    Offer = min( X + W , episode cap , remaining debt room )
+    Crisis 1: cap $4,000 at 18% annual      Crisis 2: cap $3,000 at 24% annual
+    $7,000 is the most emergency money the studio can ever receive.
+    Same 26-week schedule and interest rules as ordinary loans; no fees.
+    Missing a payment keeps the amount owed, pauses the game again, and lowers the
+    track record; it never closes the studio within the initial release scope.
+
+  Worked example: crisis 1, bills due $1,200, spendable cash $300, known payments in
+  the following 7 days $500. X = $900, W = $500, offer = min($1,400, $4,000, room) =
+  $1,400 at 18%. Interest is about $0.69 per day. The first payment, due in 14 days, is
+  $53.84 of principal plus about $9.67 of interest; the 26 principal payments total
+  exactly $1,400.
+  Principal cents: floor(original principal cents / 26) for installments 1-25; the
+  final installment pays the remainder. For $1,400 this is 25 x $53.84 plus $54.00.
+  Accrued interest is rounded to cents when each installment is posted.
+
+Table F. Release support, equipment and research, apartment move
+
+  Status: ACCEPTED BASELINE (XAL-57; accepted by the designer October 25, 2026). All
+  prices and ranges are PROVISIONAL numerical settings.
+
+  F1. Release support routes (alternative route fixtures; a route exists only if the era
+  and platform genuinely support it)
+    Route                                   Staff delivery days   Transit days   Setup   Per unit
+    Physical new batch                              2                  7          $120     $2
+    Physical replacement (if supported)             1                  3          $60      $4
+    Online update (only when era and
+      platform permit)                              1                  1          $20      $0.02
+    Rules: cost = n x m + setup + units x unit price. Materials are paid as used and
+    delivery charges at dispatch. Wages are the existing studio bills and are never charged
+    twice as a support surcharge. Fixed physical software has no customer patch; a new
+    batch improves future shipments only. Online availability needs verified technology
+    and rights, never a year-only switch.
+    Effect on sales: a revision replaces conversion E prospectively for the copies it
+    reaches: E_effective = (1 - f) x E_old + f x E_new, where f is the reached fraction.
+    There is no extra longevity multiplier. A revision counts toward a critic's score only
+    if it was both finished and delivered strictly before that critic's cutoff day.
+    Discretionary support stops when the target is met, no valid route exists, or expected
+    return is below real cost; a return warning is advice, not a forced refusal.
+
+  F2. Equipment (buys a complete compatible computer or tool unit; furnishings are separate)
+    Tier              Cost     Work multiplier   Availability proposal
+    Basic             $500        1.00           starter capability; no retroactive charge
+    Improved          $1,200      1.10           garage or apartment, once a compatible model is verified
+    Advanced compact  $2,500      1.20           apartment, verified hardware plus research
+    Rules: effective work rate = base rate x equipment multiplier x research multiplier.
+    Benefits apply to future work only and never rewrite finished work or add quality
+    points directly. One usable workstation supports one person at a time. The garage
+    allows no staff; the apartment holds the founder plus one optional employee and still
+    one game at a time. Old gear is kept in inventory with no assumed resale credit.
+
+  F3. Research (optional, stretch)
+    Node                      Cost    Work to finish   Benefit
+    Workflow methods          $300    5,000            x1.05 future production rate
+    Diagnostic methods        $450    7,000            x1.10 future QA fixes (needs Workflow)
+    Hardware familiarization  $600    10,000           unlocks one verified hardware option;
+                                                       no automatic purchase or bonus
+    Duration = ceil(remaining work / actual daily research output). Cost is paid once on
+    commitment; progress is kept if interrupted; benefits apply on completion.
+
+  F4. Apartment move
+    Readiness: the move opportunity appears after the first release; there is no hit
+    requirement, fixed release count or calendar threshold. The destination must be usable,
+    cash must cover all immediate move charges after settling what is due, and no payment
+    episode may be open, including Recovering. The selected plan also needs the next
+    project setup and 13 weeks of fixed destination commitments funded in cash (Table J).
+    These retained operating funds are not an extra fee. If the cash forecast ever goes
+    negative the player must explicitly choose to proceed at their own risk, but that never
+    waives present funding.
+    Move cash charge M = F + k x weekly_rent + X + sum(prices of missing essential items)
+      F = transport and admin $400    k = 2 (refundable deposit, in weeks of rent)
+      X = exit fee $0 (first move, proposed)    deposit is restricted, not spendable cash
+    Candidate minimum kit: usable desk, seat, rest point, and a compatible basic-or-better
+    computer, with valid routes. Compatible owned items are kept; no free apartment package.
+    Weekly overhead (rent + utilities):  garage $70 ($50 + $20);  bare apartment $240
+    ($200 + $40). Garage costs stop and apartment costs start at handover; partial weeks
+    are prorated by occupied days / 7. No overlapping full cycles.
+    Optional second station for an employee: $650 (desk $100 + seat $50 + computer $500).
+    Example: with weekly rent $200 and a kit that is missing nothing, M = $400 + 2 x $200 +
+    $0 = $800 on the day of the move, of which $400 is the restricted deposit.
+    The move takes zero simulated days. Unfinished work and all company state carry over
+    unchanged except disclosed charges: company and founder, skills, cash journal,
+    catalog and frozen release data, sales and stock, loans and all obligations, crisis
+    state, research and equipment, projects in progress, staff, and news history.
+    The pre-move forecast shows cash now, every charge, cash after the move, old and new
+    occupancy dates, all wages, loans and promises by date, the next activity's cost and
+    first receipt, and the daily minimum cash with its date.
+
+Table G. Crisis and recovery (November 1971)
+
+  Status: ACCEPTED BASELINE (XAL-72; accepted by the designer October 25, 2026). All dollar
+  values are provisional gameplay defaults. Direction from the designer: the loan clears
+  the crisis; with no loan, the player earns their way out with paid jobs; no closure.
+
+  G1. Flow
+    1. Pause. Actual receipts are settled first. Let U be every currently due unpaid
+       obligation and C the cash available for that required settlement. If C < U, time pauses before any partial
+       payment of that group and one crisis episode opens (any relapse stays in the same
+       episode).
+    2. Show the shortfall X = max(0, U - C), the due bills, and the next seven days of
+       obligations.
+    3. Offer. Crisis 1 offers emergency loan one; crisis 2 offers emergency loan two;
+       crisis 3 and later offer none.
+    4. Accept or decline, decided once. Accepting posts the cash and the debt once.
+       Declining posts neither. Closing the window does not decide.
+    5. If actual cash now covers U, the whole group is paid once and the studio enters
+       Recovering. Otherwise the paid-job board is available immediately.
+    6. Recovering. The clearance day is day zero. Work, receipts and bills use the normal
+       clock, and the job board stays available.
+    7. Seven stable days. Seven complete following days must each settle their full
+       payment group. A failure, even on day seven, reopens the same episode with no new
+       offer; clear it and the count restarts at day zero.
+    8. Resume. After day seven settles, the episode closes and the studio returns to
+       Normal. Time resumes only when the player chooses and no other pause applies.
+
+  G2. Emergency loans (unchanged from Table E)
+    Principal = min( X + W , episode cap , remaining debt room ), W = known required
+    payments in the seven days after clearance.
+    Crisis 1: cap $4,000 at 18% annual.   Crisis 2: cap $3,000 at 24% annual.
+    Declining-principal interest, no fees, 26 weekly principal installments, first due
+    14 days after acceptance. If the loan is smaller than X, the remaining gap is shown
+    and the same job board is used; the debt is real either way.
+
+  G3. The no-loan exit: the paid-job board (always available during an open crisis,
+  including Recovering)
+    One client job takes the founder's full working day, pays only on completion, needs
+    no studio cash or equipment, and blocks other founder work that day. One job per day.
+    For each working day: B = every additional required bill that comes due that day
+    (wages, occupancy, loan payments, interest), not counting old arrears.
+      Job payout    P = B + $100
+      Remaining gap X(next) = max(0, X + B - P) = max(0, X - $100)
+    Each completed job therefore reduces the shortfall by at least $100. Any starting
+    shortfall up to $1,000 clears in at most ceil(X / $100) <= 10 working days; a larger
+    shortfall simply repeats the same jobs. Old bills stay overdue with their original
+    dates; nothing is forgiven, pre-paid or deferred. When the job's payout arrives, the
+    complete old-plus-new due group is checked and paid once if affordable; otherwise
+    time pauses again. After recovery begins the same job pays B + $100 into restricted
+    recovery funds, so seven stable days remain reachable without needing sales. A willing player returns to Normal
+    within ceil(X / $100) + 7 days (at most 17 days for a $1,000 gap). After the crisis
+    the guarantee ends and ordinary job prices and smaller-project economics apply.
+    Each recovery contract consumes a real studio workday and delays the company's
+    own production. Its receipts are restricted settlement funds under G6.
+
+  G4. Worked examples ($60 of new bills per day for illustration)
+    Loan clears it: crisis 1, cash $200, due $700. X = $500; W = 7 x $60 = $420; loan =
+      min($920, $4,000, room) = $920. Cash after settlement $420; seven days of $60 close
+      at $360, $300, $240, $180, $120, $60, $0; Normal resumes.
+    Declined, then jobs: cash $0, due $250, X = $250. Each job pays $160. Day 1 closes
+      $160 (gap $150); day 2 $320 (gap $50); day 3 pays the $430 group and closes at $50
+      (clearance, day zero; the $50 remainder is restricted). Seven more jobs add $100
+      a day to the recovery reserve; Normal at the end of day 10. The unused $750
+      reserve is returned to the client, leaving no discretionary recovery surplus.
+    No loan left (crisis 3): cash $50, due $450, X = $400. Jobs on days 1 to 4 bring
+      cash to $210, $370, $530, $690 against unpaid groups of $510, $570, $630, $690, so
+      the gap falls $300, $200, $100, $0 and day 4 pays $690 once. Seven stable jobs
+      follow; Normal at the end of day 11. The unused $700 recovery reserve is returned.
+
+  G5. Notes: the crisis job is separate from ordinary job pricing and appears on the
+  crisis panel with arrears carried in, new bills, the job receipt, and the remaining
+  gap; reading the panel advances nothing. The guarantee is a deliberate gameplay
+  abstraction, not a market claim. No closure, liquidation chain or save migration is
+  part of the initial release scope.
+
+  G6. Restricted settlement and work commitment (DESIGN SPECIFICATION)
+    Ordinary receipts settle first. Unrestricted cash pays required obligations before
+    restricted recovery funds are used. A recovery receipt cannot fund discretionary
+    purchases, recruitment, a move or a new project setup.
+    Until the full old-plus-new group is affordable, the receipt remains available to
+    that group's settlement; the X(next) equation in G3 is unchanged.
+    After clearance, any unused recovery money stays in a restricted reserve. It can
+    settle the episode's existing required bills during the seven stability days.
+    At closure, unused recovery funds are returned to the client and the restriction
+    ends. Unrestricted proceeds from actual studio sales remain studio property.
+    Each recovery-contract day commits every available studio worker to the client.
+    No worker also produces the studio's own game, research or support that day.
+    On a non-contract day, already-funded studio work can resume.
+    New discretionary purchases, hiring and moves remain disabled throughout the episode.
+    Bank funding during recovery addresses existing obligations, not new expansion.
+    The reserve is neither forgiven debt nor a new emergency loan. Old debts, due dates
+    and once-only receipts remain recorded; the studio never closes.
+
+Table H. First employee, starting kit and rooms (ACCEPTED BASELINE, XAL-79; accepted by the designer
+October 25, 2026; all values PROVISIONAL)
+
+  First employee:     weekly wage $550; separate recruitment cost $150; first pay due 7 days after
+                      hiring; termination terms are disclosed to the player and tied to earned pay.
+  Extra workstation:  $650 (Table F), bought separately from recruitment.
+  Starting kit:       the garage starts with a fresh owned Basic unit alongside the approved
+                      furniture, with no cash deducted. The apartment grants no equipment; its
+                      essentials are bought one piece at a time.
+  Opportunities:      a first-confirmed-release opportunity is offered after the first confirmed
+                      release.
+  Rooms:              the third room is a test fixture only.
+  Check:              with the $550 wage a five-job week using saved ordinary offers
+                      shows a deficit of $140 ($650 - $240 - $550)
+                      (the earlier $500 illustration was a fixture, not a wage constant). The
+                      older implementation's overhead and move values are historical evidence only
+                      and are not design authority; Table F governs.
+
+CARRIED ACCEPTED CLARIFICATIONS
+
+- Opening: November 1971, authored day November 1; history first.
+- The General, Technical and Play review cutoffs and publication delays remain in Table B.
+- A game enters the bank's loss-history and ceiling tests after 60 days from launch.
+  Before that it counts only toward games shipped.
+- Score epochs occur on discrete evidence events with a seven-day minimum.
+- Any productive work after required completion counts toward the 14-day finishing allowance.
+- One shared hash helper is used. Crisis pitches may cite obligations between projects.
+- Bug removal continues after the finishing allowance; only further quality work stops.
+- The fixed workshop_2000 and release_4000 offers are retired.
+- Fresh development builds may start fresh campaigns; same-build save/reload must preserve
+  the ongoing company and must not duplicate work, transactions or rewards.
+- Fictional rivals and designer-authored world events remain outside the initial release scope.
+- Historical references and fictional counterparts remain separate.
+
+Table I. Opening production, demand and receipts (DESIGN SPECIFICATION)
+
+  I1. Production inputs
+    Input                                      Compact        Standard
+    Production work                            30,000         60,000 units
+    Setup cost                                 $1,800         $1,800
+    Scope factor in demand                     0.60           1.00
+    Initial partner stock allocation           120            200 licensed units
+    Initial defect budget                      3              6
+
+    Opening cash: $5,400. The owned Basic starting kit is not deducted again.
+    Founder base output: 1,000 work units per productive day.
+    First experienced employee: 4,000 units per productive day.
+    Actual output = base output x equipment multiplier x research multiplier.
+    Only assigned, available workers with usable workstations contribute.
+    The founder and employee may split work on the same game; there is no second project slot.
+    Fractional daily work carries forward without awarding a whole extra workday.
+
+    Opening genre weights, ordered design / engine / visuals / audio / controls / content:
+      Action:  0.25 / 0.25 / 0.10 / 0.10 / 0.20 / 0.10
+      Puzzle:  0.35 / 0.15 / 0.10 / 0.10 / 0.10 / 0.20
+      Sports:  0.20 / 0.20 / 0.15 / 0.10 / 0.25 / 0.10
+    Each row sums to 1. These are the Table A quality weights.
+    work_required_j = scope production work x genre weight_j.
+    work_done_j is actual productive work allocated to that area.
+    The release milestone needs the scope's total production work plus at least 25% of
+    each engine and controls target. Finishing begins after those requirements are met.
+
+    Fit F = 2 x the sum of four compatibility ratings:
+      topic/genre, mechanic/platform, treatment/topic, and controls/platform.
+    Each rating is 0 (mismatch), 0.5 (partial match), or 1 (match), as declared in the
+    authored compatibility data and shown before commitment. F stays within Table A's
+    0-to-8 range and permits the inherited example values 2, 5 and 7.
+    Tool/platform compatibility is a release prerequisite, not an extra fit bonus.
+    presentation_penalty = 0 for a compatible treatment, or 2.5 for a mismatch.
+    Defect budget = ceil(scope production work / 10,000).
+    QA reduction = min(remaining defect budget, QA work units / 1,000).
+    Defects are weighted defect-equivalents; partial QA can leave a fractional remainder,
+    as in Table A's strong-game example. No reduction can make the remainder negative.
+    Work assigned to QA or finishing polish is not simultaneously credited as production.
+    Finishing polish uses the existing R formula; one productive day is counted once
+    even when multiple workers contribute. The 14-day finishing allowance is unchanged.
+
+  I2. Demand inputs for Table C
+    Opening platform audience: 5,000 reachable licensed-unit buyers.
+    Weekly discovery rate: 0.0036.
+    Contract unit price p: $40 in the opening case; valid prices must be greater than zero.
+    price_factor = clamp((40 / p)^1.25, 0.5, 1.5).
+    awareness_factor = 1 + 0.25 x min(marketing spend in the previous 28 days / 400, 1).
+    competition_factor = 1 / (1 + 0.10 x competing active market titles).
+    market_factor = 0.9 + 0.2 x v, with v in [0, 1] fixed per product/world seed.
+    availability_factor = 1 when the selected platform and rights are available, else 0.
+
+    B_t = audience_t x 0.0036 x scope_factor x price_factor x awareness_factor
+          x competition_factor x market_factor x availability_factor.
+
+    The worked case uses audience 5,000, standard scope, p = $40, no marketing,
+    no competing titles, v = 0.5 and an available platform: B_t = 18 units/week.
+    Table C then supplies E, V and the tail T. Marketing remains in B_t, not quality.
+
+  I3. Actual units and dated cash
+    Each sales day adds (B_t / 7) x E x V x T to a fractional unit accumulator.
+    Units sold = min(floor(accumulator), unsold allocated stock, remaining audience).
+    Subtract the units sold from the accumulator; carry only the fractional remainder.
+    Demand blocked by exhausted stock or audience is discarded, not stored as future orders.
+    The remaining-audience cap is tracked per product; a buyer is not counted twice.
+    The audience_t input in B_t is the total platform pool, held at 5,000 in the example.
+
+    Gross receipt = units sold x p (opening contract p = $40).
+    Distribution deduction = gross receipt x 20%.
+    Net studio receipt = gross receipt - deduction = units sold x p x 0.80.
+    At the opening p = $40, this equals units sold x $32.
+    Each product settles its pending net receipts at release ages 7, 14, 21 days, and so on.
+    Receipts are processed before the day's required payments. Reloads do not duplicate them.
+    The partner's manufacturing expense is outside the studio's royalty ledger; studio setup,
+    support, occupancy and wages remain separate recorded expenses.
+
+    Each day commits due review publications before calculating that day's sales, then
+    settles due receipts before required payments. Review publications affect V immediately. At the end of each
+    seven-day sales interval, use the then-published mean critic score to calculate d for
+    the next interval. Days 1-7 use T_0 = 1; the next interval starts with T_1.
+
+    Example: B_t = 18 and Q = 62.6 give E = 1.126.
+    Before any review, first-week potential = 18 x 1.126 = 20.268.
+    Actual whole units = 20; fractional carry = 0.268.
+    Gross = $800; distribution deduction = $160; first dated studio receipt = $640.
+    The receipt arrives seven days after release, not when the release button is pressed.
+
+  I4. Ordinary jobs and support materials
+    Ordinary job payment: $130, paid once at completion.
+    One job consumes one founder day and uses client tools. One new offer per seven-day
+    week; unused offers accumulate to a maximum of five. There is no guaranteed five-job
+    week every week.
+    Table F support cost variables: n = material-consuming revision workdays;
+    m = $10 of materials per such day. Setup and per-unit delivery charges remain in F1.
+    Wages are still ordinary studio bills and are never charged again as support materials.
+
+Table J. Apartment plan, returns and garage progression (DESIGN SPECIFICATION)
+
+  J1. Funding the selected plan
+    Required funding = immediate move/equipment/recruitment charges
+                     + next project setup
+                     + next 13 weeks of destination fixed operating bills and existing debt.
+
+    Item                                      Founder only     Founder + employee
+    Retained-kit move (Table F example)        $800             $800
+    Second workstation                        $0               $650
+    Recruitment                               $0               $150
+    Next project setup                        $1,800           $1,800
+    13 weeks rent/utilities                    $3,120           $3,120
+    13 weeks employee wages                   $0               $7,150
+    Total, no existing loan installments       $5,720           $13,670
+
+    Add the actual dated debt obligations to either plan. The $400 restricted apartment
+    deposit is already inside the $800 move charge; it is not counted twice.
+    The operating reserve is not a fee or a second deposit. It stays as company cash,
+    earmarked in the forecast for the selected production plan and its required bills.
+    Expected game sales cannot substitute for cash needed to confirm the move.
+    A projected shortfall beyond this funded starting plan is displayed before commitment.
+
+  J2. Productive value of the first employee
+    Same standard production plus a 14,000-unit finishing plan:
+      Founder only:  (60,000 + 14,000) / 1,000 = 74 productive days.
+      Founder + employee: ceil(74,000 / (1,000 + 4,000)) = 15 days.
+    The comparison assumes valid assignments, completed core milestones, Basic equipment
+    and no other work. The 14,000 finishing units are an allocation budget, not 14,000
+    automatic polish units: QA, category improvements and polish remain separate.
+    The quality score is determined by Table A, not by this duration.
+
+    Holding the same product's eventual net receipts at $3,936:
+      Garage contribution = 3,936 - 1,800 - (74 / 7 x 70) = $1,396.
+      Staffed apartment contribution = 3,936 - 1,800 - (15 / 7 x 790) = $443.14.
+      Contribution per production day: $18.86 versus $29.54.
+    Here the apartment produces less contribution per project but releases projects faster.
+    Recruitment and workstation purchases are one-time expansion costs shown in J1.
+    Cash receipts still arrive on their own dates; a faster release is not instant cash.
+
+  J3. Calculated garage cash-flow example
+    Start with $5,400, pay $1,800 for each standard project and $70 every seven days.
+    Use a 74-day release cycle, Q = 62.6 and the Table B critic fixture 6.9 / 7.1 / 6.7,
+    published on days 9 / 16 / 23 after each release. Use I2's B_t = 18 and I3's
+    whole-unit and weekly-settlement rules. No loans, jobs, marketing, equipment upgrades
+    or support spending are used in this example. Each title's available stock is 200.
+
+    Company day    Garage releases    Cash before starting another project
+    74             1                  $2,900
+    148            2                  $3,658
+    222            3                  $5,030
+    296            4                  $6,396
+    370            5                  $7,832
+    444            6                  $9,198
+    518            7                  $10,564
+    592            8                  $12,000
+    666            9                  $13,366
+    673            9                  $14,032
+
+    After release nine the example waits for the next receipts instead of paying for a
+    tenth garage project. On day 673, about 22 months into the company, it can fund the
+    $13,670 staffed move plan. The minimum cash during the preceding project sequence
+    is $1,030. The first title eventually sells 123 units and receives $3,936 net.
+
+    The founder-only move remains an earlier, lower-capacity option. Choosing that plan
+    does not unlock employee output without a funded hire and workstation. The staffed
+    example illustrates the intended substantial garage phase without a forced release
+    count, fixed birthday or mandatory hit.
+
+
+WORKED EXAMPLE CHART DATA
+
+These standalone tables summarize the worked examples from Tables C and G. They are calculated
+illustrations, not observed player results or proof of balance. The sales-tail table holds the
+published-review factor constant; Table J separately calculates dated release cash flow.
+
+Sales tail from the Table C typical-game example
+
+Weeks in worked example | Remaining tail factor
+------------------------+----------------------
+0                       | 1.000
+1                       | 0.831
+2                       | 0.691
+3                       | 0.574
+4                       | 0.477
+5                       | 0.397
+6                       | 0.330
+
+The chart follows the rounded values printed in Table C. It holds the post-review retention
+value constant. Actual launches receive the three reviews on their separate publication dates;
+this is not the day-by-day launch sales curve.
+
+No-loan recovery from the Table G declined-offer example
+
+Completed crisis jobs | Remaining shortfall
+----------------------+--------------------
+0                     | $250
+1                     | $150
+2                     | $50
+3                     | $0
+
+The example uses $60 of new bills and a $160 receipt per completed founder-day. Job 3 settles
+the full $430 due group and leaves $50 in restricted recovery funds. Seven further stable days bring the studio to Normal
+at the end of day 10. Under G6, unused recovery funds are returned at closure.
+
+SUPPORTING DESIGN FROM REVISION 6
+
+The following reference sections retain their original Revision 6 numbers, status labels and
+implementation cautions. References within them to Sections 2, 3, 3A, 8 or 9-12 refer to Revision 6;
+the current design overview is Sections 1-6 above and the numerical rules are Tables A-J. This
+supporting material retains the existing design detail without expanding the initial release scope.
+
+Tables G6 and I supply the explicit design amendments to recovery labor, restricted funds,
+job settlement and review/sales ordering. They also govern the supporting UI, QA and save plan.
+
+2A. Founders, staff and rooms (ACCEPTED BASELINE from the character design review XAL-62 and the
+wage plan XAL-79, accepted October 25, 2026)
+
+The studio starts with a founder you choose from 25 authored profiles. Each has a stable
+profile, a studio name, a short biography and an authored starting strength. Appearance options
+and pronouns confer no productivity. One employee can be hired later; founder and employee use
+the same behavior rules.
+
+Location-agnostic by design. Characters are not tied to the garage. The same person profile,
+activity controller and renderer work in any room. A room is data: floor space, walkable regions,
+obstacles, furniture with approach, seat and hand anchors, and permitted facing. The garage, the
+apartment and a third test room are the same system with different data. The third room is only a
+feasibility test, not a larger house.
+
+Staffing by room. Garage: the founder works alone. Apartment: the founder plus one optional
+employee, initially working on one game at a time (a paused game counts). Staff improve only actual
+completed work; they never guarantee critic scores or change a fixed Launch Quality.
+
+Art readiness rule. No character or furniture art is generated until it passes a pre-flight
+checklist that lists every state and transition the game needs (idle, walking each direction,
+turning, standing to sitting, working, standing up, resting, entering and leaving rooms,
+interruption and resume), the transition frames between them, the contact points on each furniture
+item, and the scale and facing rules, so a character is never stretched, frozen or popping between
+poses. Finished art is checked against the same list. (Source: character completeness audit XAL-91.
+Exact frame counts and timings wait for the chosen art and are not specified here.)
+
+3. Historical Timeline and Industry News
+
+Opening date. DECIDED: the game opens in November 1971. The designer's reasoning: the start should
+be close to the true beginning of the commercial industry, and Nutting Associates' Computer Space,
+the first manufactured coin-operated video game sold to arcade operators, reached commercial
+distribution in late 1971. The exact opening day, 1971-11-01, is an authored month-boundary
+convention, not a claimed historical launch day.
+
+What the sourced research established (confidence noted; sources and exact dates are on file in the
+project's research record):
+
+  Event                                            Date and confidence
+  ------------------------------------------------ -------------------------------------------
+  Computer Space shown at an industry trade show   October 1971 (secondary sources)
+  Computer Space enters commercial distribution    November or December 1971 (sources differ)
+  Galaxy Game paid-play installation at Stanford   Fall 1971 (month disputed: Sept or Nov)
+  Magnavox Odyssey public introduction             May 1972 (sources differ on the exact day)
+  Atari founded                                    June 27, 1972 (company statement)
+  Magnavox Odyssey in US retail stores             September 1972 (museum source; one
+                                                   chronology groups sales Aug to Dec 1972)
+  Pong's commercial breakthrough                   November 1972 (month; exact day UNVERIFIED)
+
+Definitions the game respects: the first game ever made, the first commercial coin-op release, the
+first home console on sale, and the first company founded to make games are four different
+milestones with different answers. The game never uses an unqualified "first" where historians
+disagree.
+
+How the timeline works in the game:
+
+- Every notable real event in the industry becomes an in-game news item or pop-up on its real date
+  (month precision where sources give only a month). Each real event has a fictional counterpart: a
+  fictional company or product similar to the real one, never the real brand name. The existing
+  fictional catalogue already includes counterparts such as the Relay Cabinet (a coin-operated
+  cabinet) and Parlor Play (an early home console, September 1972).
+- Background history is fixed. The player cannot change when the real events happen. Historical
+  references and fictional lore stay clearly separated in the game's data.
+- History comes first: the real chronology is researched and built before anything else, and every
+  other feature is checked against it. A catalog of the games and studios that had real impact since
+  1971 (each with a fictional counterpart) is the first content priority. The designer's own
+  authored events and fictional rival studios come later, after the player's studio is woven into
+  history; they are not part of the initial release scope.
+- Pop-ups are part of the entertainment. The industry should feel alive around your studio from
+  the first weeks of play. Players can dismiss a pop-up, review past news at any time, and
+  doing so never advances time or spends money. Weeks without a real event may use an optional
+  fictional filler entry within the accepted news caps; a quiet week may have zero items.
+- As the founder ages and the studio grows, the news starts telling your studio's story too: its
+  first release, strong or weak reviews, sales milestones, and the move to an apartment. Mentions
+  are truthful: the news only credits the studio for something that the saved game can trace from
+  the studio's own release, through audience response and market change, to an actual outcome. Rival
+  studios never copy the player unless the same kind of evidence exists.
+- Platform-transition demonstration (DECIDED): the transition from the coin-operated cabinet of late 1971 to the
+  first home console of September 1972 (the Relay Cabinet to Parlor Play counterparts), letting the
+  player compare a new platform with an older option for the next game.
+
+Selected event chronology, November 1971 to November 1973 (sourced research; the real events a small
+studio would plausibly hear about). Dates are given at the precision the sources support. Headlines
+are editorial suggestions only. Confidence: PRIMARY = contemporary or company/participant account;
+SECONDARY = museum or archival compilation.
+
+  #   Date               Event                                                     Source type
+  1   1971-11 (Nov-Dec)  Nutting Associates puts Computer Space into commercial    SECONDARY
+                         distribution (opening anchor; exact day unverified)
+  2   1971-11-15         Intel announces the MCS-4 chipset with the 4004 CPU       PRIMARY
+  3   1971-12            Sega (Japan) dates its model-car arcade racer to December PRIMARY
+  4   1972-03            Magnavox shows Odyssey to dealers                         PRIMARY
+  5   1972-04            Intel introduces the 8008 microprocessor                  PRIMARY
+  6   1972-05            Magnavox publicly introduces Odyssey                      SECONDARY
+                         May 10 is the cited day; sources differ on the exact day
+  7   1972-06-27         Atari founded                                             PRIMARY
+  8   1972-09            Odyssey appears in US Magnavox retail stores              SECONDARY (platform transition)
+  9   1972-10-18         Intergalactic Spacewar Olympics at Stanford               PRIMARY
+  10  1972-11            Atari releases arcade Pong (exact day unverified)         SECONDARY
+  11  1972-12-07         Rolling Stone publishes Stewart Brand's Spacewar article  PRIMARY (issue date)
+  12  1973-04-17         US patent 3,728,480 (Ralph Baer, TV gaming) granted       PRIMARY
+  13  1973-07 (approx.)  Atari releases Space Race                                 SECONDARY
+  14  1973-07            Sega introduces Pong-Tron, its first video game          PRIMARY
+  15  1973-07            Taito announces Elepong (priority vs Pong-Tron omitted)   PRIMARY
+  16  1973-09            Don Lancaster's TV Typewriter in Radio-Electronics        PRIMARY
+  17  1973-09 (approx.)  Atari releases Pong Doubles                               SECONDARY
+  18  1973-10 (approx.)  Atari releases Gotcha                                     SECONDARY
+  19  1973-10 (approx.)  Kee Games releases Elimination                            SECONDARY
+  20  1973-11            Sega introduces Pong-Tron II                              PRIMARY
+
+First 13 weeks (November 1, 1971 to January 30, 1972): only three real events qualify (entries 1 to
+3: Computer Space, the Intel 4004 announcement on November 15, and the December Sega arcade
+release). The remaining weeks may use optional fictional filler within the accepted news caps; quiet
+weeks may have zero items, and no real event is invented to fill a week. Real events after January
+30, 1972 begin with the March 1972 dealer presentation.
+
+Source handling: where sources disagree, the competing dates are kept and shown as a window or
+month, never a silently chosen day. Entries marked approximate, and exact days marked unverified
+(for example Computer Space's launch day, the Odyssey retail day, and Pong's day), are scheduled by
+month only.
+
+Status: the channel register and weekly schedule for November 1971 to December 1975 are summarized
+in Section 3A. The full catalogue of impactful games and studios beyond 1975 (a light outline to
+1980) remains research in progress.
+
+News delivery rules (ACCEPTED BASELINE, XAL-59, accepted October 25, 2026; caps are PROVISIONAL numerical settings).
+  - Cap: at most 3 news entries per seven-day week (2 routine slots plus 1 major-event reserve).
+    Priority: verified historical milestones, then evidenced player or rival outcomes, then authored
+    filler. Excess events go into a digest with links; nothing is delayed in gameplay or discarded.
+  - At most 1 unsolicited industry-news pop-up per week, reserved for a major actionable event.
+    Everything else is passive. A monthly "Circuit Courier" digest appears with the monthly review.
+    A quiet week may have zero items; at most one filler entry per week, and filler never pretends a
+    new real event happened.
+  - One blocking screen at a time; news queues behind crisis, leadership or required decisions.
+    Reading pauses the game; closing removes only the news pause, and Resume respects all other
+    pause reasons. Dismiss only acknowledges; a searchable archive keeps every article. News costs
+    no time or money to read.
+  - Historical events are fixed: player state can change how relevant a story looks, never whether
+    history happens. Announcing a technology grants no equipment, rights or sales access by itself.
+    Every event shows its source and confidence level (primary, secondary or unverified) in the
+    data; fictional counterparts and authored stories are labeled as fiction.
+  - Rivals are deferred. The design proposes two simulated competitors (Copper Finch Works, arcade
+    action; Lantern Bench Studio, simple competitive play) as fictional lore, pending your decision.
+
+3A. News Channels and Weekly Schedule (condensed from the research sections XAL-81, XAL-89, XAL-92,
+XAL-93 and XAL-98; research and design only, nothing here is implemented or playtested)
+
+ACCEPTED BASELINE: November 1971 to November 1973 contains 109 weeks and 51 channel records
+(including candidates, not 51 verified active outlets). XAL-93 is finished: December 1973 to
+December 1975 extends coverage to 218 combined weeks and 54 channel records. DECIDED: Circuit
+Courier is the approved publication name.
+
+PROPOSED: the channel register below reads "real reference > game counterpart"; the parentheses give
+evidenced years or attestation, not guaranteed continuous availability. Counterpart names other than
+Circuit Courier await approval. Unknown endpoints are to be decided. Attestation does not prove a
+game article or US circulation.
+
+  Cash Box > Circuit Courier (1942-1996)
+  Cash Box: Round The Route > Along the Route (1972 attested)
+  Billboard > Needle & Cabinet (1971-1973 attested)
+  Vending Times > Route Ledger (1961-2019 print)
+  Amusement Business > Venue Business (1961-2006)
+  World's Fair / Coin Slot > Seaside Operator (1960s section; standalone unresolved)
+  Electronic News > Component Dispatch (1957 origin)
+  Electronics > Circuit Engineering (1930-1995 lineage)
+  Popular Electronics > Workbench Electronics (1954-1982 original)
+  Electronics World (US) > Electronics Workshop (independent through 1971; merger 1972)
+  Radio-Electronics > Bench & Screen (1948-1992)
+  Electronics Illustrated > Illustrated Circuits (1958-1972)
+  Practical Electronics > Practical Circuits (1964-1992 merger)
+  Everyday Electronics > Everyday Circuits (1971 origin)
+  Everyday Electronics: Shop Talk > Parts Counter (1971, 1974 attested)
+  Wireless World > Wireless Engineer (1913 origin)
+  Practical Wireless > Radio Workshop (1932 origin)
+  Electronics Today International (Australia) > Southern Circuits (1971 origin)
+  Popular Science > Practical Science Monthly (1872 origin)
+  Popular Mechanics > Workshop Monthly (1902 origin)
+  Scientific American: Mathematical Games > Science Review / Puzzle Desk (Gardner regular tenure 1956-1981)
+  People's Computer Company > People & Programs (1972-1977 transition)
+  EDU (DEC) > Learning Terminal Bulletin (early 1970s candidate)
+  Datamation > Data Systems Review (1957-1998 print)
+  New York Times > Metropolitan Record (1851 origin)
+  Wall Street Journal > National Business Ledger (1889 origin)
+  San Francisco Chronicle > Bay Chronicle (1865 lineage)
+  Washington Post > Capital Record (1877 origin)
+  TIME > Current Week (1972 issue claim unverified)
+  Rolling Stone > Countercurrent (1972 issue attested)
+  Parents Magazine > Family & Home (1973 issue attested)
+  Magnavox brochures / catalogs > Parlor Play dealer circular (1972-1973)
+  What's My Line? > What Do You Make? (1968-1975 syndicated)
+  Magnavox Presents Frank Sinatra > An Evening at Home (1973)
+  Tomorrow's World > Tomorrow on the Bench (1965 origin)
+  Music Operators of America exposition > Operators Equipment Fair (1971, 1972 editions)
+  Consumer Electronics Show > Consumer Devices Exhibition (1967 origin)
+  Magnavox Profit Caravan > Parlor Play dealer preview (1972)
+  Stanford Spacewar Olympics > Campus Orbital Meet (1972; day disputed)
+  Taito Group newsletter > Eastern Amusements Staff Letter (1970 origin)
+  AP / UPI > National Wire (years to be decided)
+  CBS / NBC / ABC evening news > Evening Report (years to be decided)
+  Local / campus broadcasts > Bay Evening Desk (years to be decided)
+  Electronics Australia > Australian Workshop (1965-2000 main title)
+  Computerworld / Computers and Automation / HP / DECUS candidates > Computing Bulletin (years to be decided)
+  Japanese / continental European press category > Regional Dispatch (years to be decided)
+  Radio Constructor > Constructor Desk (1947-1981)
+  Elektuur / Elektor > Continental Circuits (1961 lineage; English archive 1974)
+  Funkschau > European Service Bench (1928 named title)
+  Stanford Daily > Campus Daily (1971 advertisement attested)
+  International Association of Amusement Parks convention > Park Operators Meeting (1971 event; 1972 edition label)
+  Creative Computing > Playful Computing (1974 origin)
+  BYTE > Small System Journal (1975 issue attested)
+  Homebrew Computer Club newsletter > Bench Circle Bulletin (1975 first issue)
+
+ACCEPTED BASELINE: weekly ceilings are three entries and one major pop-up, with no minimum pop-up
+quota. The original November 1971 to November 1973 coverage contains 138 counted entries, one digest
+child, two holds, three majors, 83 optional columns and 25 monthly digests. The December 1973 to
+December 1975 extension adds 115 counted entries, 12 digest children, one suppressed column and 25
+digests. Week 109 overlaps both periods; its inherited three entries already fill the cap.
+
+PROPOSED: item types are trade news, technical features, operator columns, newsletters, show
+reports, advertisements, demonstrations, sponsored segments, workshop fiction and retrospective
+digests. Runtime reports cover releases, independent reviews, sales, moves, audience response,
+causal outcomes, ads and archive revisits. Evidenced runtime reports replace filler first, then use
+available slots or digest children. Paid campaigns await terms. Coincident period reports share one
+window while keeping completed snapshots and independent pauses.
+
+PROPOSED: people categories separate factual historical attribution from fictional editorial voices:
+editor, operator columnist, technical writer, community editor, broadcast anchor, household editor,
+puzzle columnist and show correspondent. Real people receive no invented quotations or interactions.
+Fictional voices use original prose.
+
+DECIDED: player reporting requires saved evidence. Release, review, sales and usable-move receipts
+determine what the news may truthfully say. Influence needs the full chain of release, audience,
+market or rival, and outcome; incomplete evidence cannot support causal credit. Headlines alone
+grant no effects or future technology.
+
+PROVISIONAL: example week 2 (November 8 to 14, 1971): F002 supplies one fictional workshop column
+and no pop-up. A committed player release may replace it with T01, naming the saved studio and game
+without claiming success. Historical holds (H009, H019) stay undelivered until sourced. Exact
+influence thresholds and the final varied filler copy are to be decided.
+
+Sources: XAL-81, XAL-89, XAL-92, XAL-93 (finished), XAL-98; XAL-59 caps; master GDD v1.39 on XAL-7
+(sections 1, 2B, 5A, 5B, 8A, 13, 14, 14A, 15).
+
+9. Interface and Screens (condensed from XAL-67 and XAL-94; design only, no runtime touch, mouse,
+keyboard, accessibility or visual acceptance is claimed)
+
+DECIDED - Presentation and navigation. The interface should feel at home in the painted studio:
+compact proportions, soft matte anime artwork and lively, readable windows. Android touch and PC mouse and keyboard give equivalent
+access to essential information and decisions.
+
+PROPOSED - Screen structure. Phone screens use one vertical column, wrapping labels, safe-area
+padding and reachable Back and action controls without horizontal scrolling. PC may place details
+beside a summary when the selected text size permits; otherwise the layout stacks. Extend the
+existing main scene, decision cards, sales cards and opening flow rather than introducing a
+replacement visual system.
+
+DECIDED - Accessible controls. Text scaling reflows content instead of clipping it. Visible keyboard
+focus follows a predictable reading order, stays inside an active modal and returns to the invoking
+control. Essential actions never require hover, precise dragging, sound or animation. Sliders show
+values and provide labeled step controls. Selected, warning and error states combine text, icons or
+patterns with color. Reduced Motion removes nonessential movement while keeping information. Music,
+effects and mute controls stay available throughout play. Exact scale ranges, target sizes, contrast
+thresholds, key mappings and screen-reader support are to be decided through target-device review.
+
+DECIDED - Safe decisions and pauses. Only one decision modal is active and background input is
+blocked. Back, Close and Cancel have consistent meanings and never silently commit money or resolve
+a required choice. Costly or irreversible actions get a clear review; repeated input must not
+duplicate commitments. Reading, reopening and closing views add no simulation time. Closing removes
+only that view's pause reason. Resume requires an explicit player action and stays unavailable, with
+an explanation, while another required pause persists.
+
+ACCEPTED BASELINE - Production and results. Development review separates required-work completion,
+actual category contributions and projected improvement. Launch Quality is distinct from later
+independent critic scores and neither promises profit. Results keep dated sales statements,
+deductions and received cash. PROPOSED: screens compare release, bug fixing and improvement
+alongside their time, cost and cash forecast; unsupported or unknown estimates are explained rather
+than invented.
+
+PROPOSED - Finance, people and moving. Bank screens explain the submitted evidence, the uncertain
+assessment and the result (approved, smaller offer, information requested or declined). Offer review
+itemizes actual terms and repayment dates before acceptance. Forecasts distinguish earned receipts,
+spendable cash and uncertain future sales. Founder selection keeps labeled portraits and editable
+identity; People navigation shows assignments, recorded contributions and equipment status in either
+workspace. The apartment preview shows eligibility, usable essentials, retained belongings,
+immediate costs and ongoing obligations before commitment, and preserves company identity, catalog
+and unfinished work.
+
+DECIDED - Simple crisis interaction (per Zach's XAL-72 direction, Table G). The crisis panel
+explains the payment shortfall and the available emergency offer for the first two crises. Closing
+an offer neither accepts nor declines it. If actual funds do not clear the complete due group, the
+paid-job board stays available, including after the offers are used up. The specified recovery flow uses this
+recovery route rather than the older mandatory liquidation and closure chain. Clearance is day zero;
+seven complete following days must settle successfully. A relapse keeps the episode and offer
+history; Resume still respects other pauses.
+
+PROVISIONAL - Crisis job detail. A client-tools job takes one complete working day and pays only on
+completion. DESIGN SPECIFICATION: all available studio labor is committed to that client, and the
+payout and surplus are restricted under Table G6. Existing arrears and due dates stay visible.
+Selecting a job explicitly authorizes its working day; it does not claim the crisis is already
+cleared. Smaller commercial projects keep real costs and uncertain sales.
+
+DECIDED - News and reports. Circuit Courier tells the ongoing story through readable dated
+articles and past coverage the player can return to. Routine daily and weekly updates are passive. Coincident monthly, quarterly and yearly
+reports share one review window, with separate archived periods and completed historical figures.
+Opening reports pauses reading; dismissal cannot bypass a crisis or authorize Resume. Reopening
+history reapplies no effects or payments.
+
+PROPOSED - News delivery and archive. Major industry pop-ups have a limited weekly interruption
+budget (Section 3 and 3A). Extra events are kept in digests and archives, never lost or shifted in
+simulation time. Required decisions take priority. Archive search and filters wrap, keep navigation
+context and open saved articles. Read later keeps unread status; Dismiss acknowledges without
+deleting history. Publication date stays distinct from qualified event timing. Pop-ups use approved
+fictional counterparts; reading grants no hardware access or industry-influence credit.
+
+PROVISIONAL - Original artwork evidence. XAL-90 located the original prototype painted tiles
+covering every catalog topic, genre and subgenre through shared atlas regions, plus platform and
+studio imagery. Preserve these as existing visual references rather than commissioning replacements
+through UI work. AI authorship and final art acceptance are unverified. Catalog inspection and APK
+texture findings do not establish current phone readability, working input or a tested build.
+
+Sources: XAL-67 staged screen-design comments; XAL-72 crisis design; XAL-59 news design; XAL-90
+artwork findings (source commit 3742a89a); XAL-94.
+
+10. Quality Assurance and Testing (condensed from XAL-68 and XAL-95; this section is a plan plus
+recorded evidence, not a fresh test pass)
+
+DECIDED - Evidence and scope. Quality assurance checks the agreed playable scope against approved
+design. Designed, implemented, tested and accepted are recorded separately. Historical results apply
+to their named checkpoint and do not certify later changes.
+
+ACCEPTED BASELINE - Core loop and arithmetic. The plan covers creation, development review,
+finishing, release, critics, sales and starting another game. Deterministic Godot fixtures compare
+Launch Quality components, presentation penalties, forecasts, finishing limits and sales-tail
+accounting with the accepted worked examples. Review browsing must advance no time or spending.
+Critic checks cover stable keyed outcomes, publication once only, and improved copies both completed
+and delivered strictly before the cutoff. Launch Quality stays frozen; later support changes only
+eligible future effects. Repeated confirmations must never duplicate release, money or work.
+
+ACCEPTED BASELINE - Finance and recovery. Headless fixtures check bank assessment bands,
+evidence-based repeat assessments, acceptance revalidation, borrowing limits, dated principal and
+interest, receipts before required outgoings, and atomic settlement. Crisis cases include reachable
+recovery controls, emergency decisions in eligible episodes, insufficient rescue, paid client work,
+arrears, relapse, clearance day zero and seven complete stable days. Table G governs client work and
+recovery where it supersedes the earlier plan. Current-state validation must reject forged or
+repeated receipts and inconsistent records. Legacy migration, downgrade and old-save compatibility
+are excluded: each build starts fresh. Same-build continuity and once-only accounting remain
+relevant.
+
+PROVISIONAL - Recorded execution approach. The XAL-83 handoff from XAL-88 records branch
+task/xal-73-crisis-receipts at commit a12e9f40723049f4a19756f5b8af6d8385cfe9e0 using Godot 4.5.2,
+run headless one suite at a time. Recorded outputs include "Crisis pause: 711 checks, 0 failures",
+"Finance foundation: 318 checks, 0 failures", "Finance presentation: 424 checks, 0 failures" and
+"Opening systems: 149 checks, 0 failures". The crisis UI, release-loop, production, platform, save
+and earned-route suites also appear in that handoff. These are the Architect's recorded results, not
+fresh QA passes and not Zach's acceptance. (Overall: 14 suites, 3,238 checks, 0 failures.)
+
+PROPOSED - Build acceptance gate. Before accepting a candidate, record its branch and commit, engine
+version, rules and fixture inputs, exact commands, actual output, build identity and device/OS. Run
+the applicable deterministic suites and the delivered journey, including low funds, repeated input,
+interruption and same-build reload. Compare expected and observed cash, dates, obligations and
+progress. Save corruption, duplicate committed state, blocked required progression and inaccessible
+essential controls block acceptance. Every defect needs reproducible steps, expected versus observed
+behavior, a file:line or scene where available, and logs or visual evidence; severity is blocks the
+loop, wrong result or cosmetic. Only Zach may accept a documented cosmetic exception. Missing
+delivered-scope checks remain untested; a smaller demonstration cannot stand in for the full agreed
+scope.
+
+PROPOSED - PC and Android checks. On PC, exercise mouse and keyboard, focus, scrolling, readable
+scaling, recovery navigation and explicit Resume. The handoff records a rendered crisis UI run with
+97 checks and no failures using actual viewport input; this is automated evidence, not human
+usability acceptance. Android acceptance requires the actual phone: launch, touch, scrolling, Back,
+safe areas, text, background and return, reload and a complete representative loop. Record export
+preset, output path and launch evidence when a build task authorizes production. The handoff records
+a debug Android export but no phone installation or profiling. An APK alone is not a phone pass; QA
+never publishes builds.
+
+PROPOSED - Wider journey and remaining gaps. Complete the funded garage-to-apartment journey while
+preserving company identity, unfinished work, catalog, obligations and crisis history. Verify
+purchased workstations, optional employee contributions, actual apartment work and release. Observe
+continuous character movement in the garage, the apartment and a third-room portability fixture.
+Check the November 1971 opening, the shared clock and news and report reading without time
+advancement. Verify researched historical availability and saved causal influence within the
+delivered scope. The cited evidence does not establish these complete journey, character, history,
+accessibility or human playtest gates. Actual-phone performance, balance, fun, historical prices and
+November-to-January availability pacing remain unproven. Numerical performance budgets and further
+device coverage are to be decided. Broader interruption and long-campaign testing remain later work.
+
+Sources: XAL-68 plan; XAL-83/XAL-88 handoff; XAL-95; v1.40 design baseline accepted by Zach.
+
+11. Saves and Data (condensed from XAL-65 and XAL-96; a design plan, not implementation or test
+acceptance)
+
+DECIDED - Fresh campaigns. Every build starts a fresh campaign. Existing saves do not matter for
+this development scope, so migration, backward compatibility and legacy-contract handling are
+excluded. This supersedes the old-save sections of XAL-41, XAL-55 and XAL-56 and the older
+compatibility requirements in the master GDD. It does not remove the need to save and resume a
+campaign reliably within the current build.
+
+PROPOSED - Current-schema saving. A campaign uses one save version number. Loading requires an exact
+version match; a missing or different version is refused without changing the running campaign or
+deleting files. The next version number is to be decided. Campaign data stays separate from profile
+preferences such as sound, text size and reduced motion. Loading a campaign must not reset those
+preferences.
+
+ACCEPTED BASELINE - Company, catalog and production. The saved world keeps company identity,
+campaign date, owned equipment, current room, progression and unfinished projects. Production
+records keep locked choices, completed work, actual contributions, defects, finishing allowance and
+the once-only release commitment. Launch Quality inputs and the launch result stay fixed records.
+The catalog keeps released games, dated sales and the builds supplied to critics, alongside pending
+and published reviews. Reloading must not award work again, refill the finishing allowance, reroll a
+review or recalculate settled sales.
+
+ACCEPTED BASELINE - Finances and loans. The campaign keeps cash, actual receipts, costs, obligations
+and processed settlement identities together. DESIGN SPECIFICATION: restricted recovery reserves,
+their client returns, per-product fractional units and pending settlement amounts are saved as
+distinct records under Tables G and I. Bank track record and pitch history keep the evidence,
+assessment, response and accepted terms rather than generating a new outcome when a screen reopens.
+Ordinary and emergency loans keep their principal, agreed schedules, accrued interest and payment
+history. Crisis records keep the episode, the pending rescue decision, the complete unpaid payment
+group, clearance and recovery progress. Moving rooms does not erase debts, contracts, catalog
+history or crisis history.
+
+ACCEPTED BASELINE - Characters, rooms and news. Founder and employee records keep identity, skills,
+assignments, availability and logical activity. Room, layout, equipment and workstation references
+support the same activity system across locations. Animation and visibility must not independently
+award production or experience. News and report archives keep dated facts, event identities, read or
+dismissed states and pending choices. Reopening an article or report must not repeat its effects.
+Authored catalog and timeline information stays distinct from the evolving campaign and its recorded
+outcomes.
+
+ACCEPTED BASELINE - Time, pause and the interrupted work day. One simulation clock controls dates,
+money and work. Actual due receipts are committed before the complete group of required payments is
+assessed. If funds are insufficient, that group remains wholly unpaid and time pauses for recovery.
+Clearance settles the group once without advancing work or automatically resuming play. Independent
+pause reasons survive saving; loading or returning from the background requires explicit Resume. An
+interrupted day must restore a coherent checkpoint, including any receipts already committed and
+phases still pending, so neither money nor completed work is applied twice.
+
+PROPOSED - Integrity and recovery. Validate a complete candidate before replacing live state. Reject
+corrupt structure, impossible dates, invalid values, duplicate identities, broken references and
+inconsistent financial or activity records. Write a temporary candidate, reread and validate it,
+then make it current atomically while preserving the last good copy. A recovery copy must satisfy
+the same version and integrity rules. A failed save must be reported truthfully; recovery restores
+one checkpoint and discloses lost work rather than combining different snapshots.
+
+PROVISIONAL - Remaining work. XAL-65 identified a daily full-state-copy cost and recommended
+collecting a small transaction plan instead; the performance improvement is unproven. Detailed
+character motion restoration and offscreen behavior remain to be decided. Tables G and I define the
+specified job-payment boundaries and the ordering between critic publication and sales. Exact save
+cadence, slot counts, retention, storage limits and device performance budgets are also to be
+decided. Current-build save coverage, failure recovery and Android and PC interruption safety
+require separately authorized implementation and verification; this section claims no fresh runtime
+tests.
+
+Sources: XAL-96; XAL-65 plan; XAL-41, XAL-55, XAL-56 (old-save requirements superseded); XAL-37;
+XAL-15 interaction contract; master GDD v1.39 (sections 1, 12/12A, 13, 14/14A, 15).
+
+12. Platforms and Performance (condensed from XAL-66 and XAL-97)
+
+DECIDED - Release targets. Evolution of Gaming targets Android and PC in tandem as player-facing
+versions of the same studio-management game. Windows x86_64 is the inspected PC export target; wider
+PC operating-system coverage is to be decided. Additional platforms need a separate decision. The
+project uses Godot 4.5.2 and conventional local simulation with authored data; mandatory runtime AI
+services are outside the approved design.
+
+ACCEPTED BASELINE - Technical foundation. The inspected configuration uses the Compatibility
+renderer, a 1440 by 810 logical viewport and expanding canvas scaling. Android uses an ARM64 preset;
+Windows uses an executable with a separate PCK resource file, which must stay with it. These
+settings describe the inspected foundation, not a minimum-device specification. Supported phone
+models, Android versions, memory limits, frame-rate targets, loading limits and thermal budgets are
+to be decided.
+
+PROVISIONAL - Feasibility evidence. XAL-66 inspected the engine, export templates, Java, Android
+tools and presets without building. Windows prerequisites were present, but export and launch were
+unverified there. The Android SDK lacked parts of the documented full setup, while the existing
+preset used prebuilt templates without Gradle. That inspection did not prove this export route
+impossible. Inherited release-packaging wrappers depended on missing layout and approval receipts
+and were not a ready shortcut for a local debug build.
+
+PROVISIONAL - Later build evidence. The XAL-83 handoff records XAL-88 results at commit
+a12e9f40723049f4a19756f5b8af6d8385cfe9e0 on task/xal-73-crisis-receipts. Godot 4.5.2 completed
+fourteen headless suites with 3,238 checks and zero failures. A rendered PC flow using mouse and
+keyboard reported 97 checks and zero failures. This demonstrates the exercised crisis and finance
+slice, not complete game acceptance or a packaged Windows export launch. The Android debug export
+exited successfully, including debug signing and APK verification; the recorded size is 381,128,534
+bytes. The APK was not installed or launched on a phone. These are recorded source-task results, not
+new tests.
+
+PROVISIONAL - Measured performance scope. Desktop headless assessment profiling used nine trials per
+fixture. At 5,002 ledger rows and fifty catalog entries, assessment time was 27,955 microseconds
+median and 32,480 maximum. The recorded retained-byte delta was 272 bytes, which does not measure
+all transient allocations. These figures concern one operation on the tested PC. They establish
+neither phone performance nor whole-game frame rate, and the comparison copy operation is not
+evidence of a production before-and-after speedup.
+
+PROVISIONAL - Android risks and pending phone check. Zach's actual Android phone check is pending,
+including his explicit authorization for installation and profiling. It must cover touch, scrolling,
+Back, text entry, safe areas, background return, loading, and performance during allocation, ticks
+and settlement. Mouse emulation does not establish usable touch controls. Logical control sizes do
+not guarantee readable text or comfortable physical targets. Large painted atlases, lossless
+imports, layered transparency, shadows and texture caching may increase memory use or rendering
+cost; measured phone budgets are to be decided. Location-independent room and character logic showed
+no Android-specific architecture blocker in XAL-66, but existing garage navigation and unverified
+resource inclusion prevent claiming arbitrary-room readiness.
+
+DECIDED - Build and release discipline. A separately authorized build identifies its source commit,
+target preset and output folder, uses the pinned engine, and keeps the approved version unless a
+bump is requested. Existing checkpoint and release validators are the starting point. Checkpoint
+verification checks listed hashes; headless suites check selected behavior and logs. Neither proves
+phone usability, export payload completeness or release acceptance. After an authorized export,
+inspect the artifact, verify its checksum and record launch results separately. Every build report
+records the commit, engine, preset, output path, size, SHA-256, launch status and validator output.
+Local debug preparation does not authorize release-key signing, upload or distribution. The
+technician finishes with a verified package in its output folder; Zach decides publication.
+
+Sources: XAL-66 feasibility comment; XAL-83/XAL-88 implementation handoff; XAL-97; master GDD v1.39
+(sections 1, 2, 11 to 15); v1.40 accepted design baseline.

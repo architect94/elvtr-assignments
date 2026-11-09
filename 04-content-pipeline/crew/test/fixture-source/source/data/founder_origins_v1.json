@@ -1,0 +1,1155 @@
+{
+  "version": 1,
+  "profiles": {
+    "founder_01": {
+      "origin_id": "origin.alex_radio_workbench",
+      "supporter": {
+        "id": "origin_supporter_rafael_rivera",
+        "name": "Rafael Rivera",
+        "relationship": "uncle",
+        "birth_year": 1916
+      },
+      "strength": {
+        "skill": "engineering",
+        "level": 1,
+        "label": "Radio tinkering"
+      },
+      "opening": {
+        "title": "A different sort of library",
+        "body": "January 1972. I spent years putting books back on shelves and reading the electronics magazines on my lunch break. Mending radios with a neighbor gave me somewhere to try what I’d learned. Now I want to make something of my own.\n\nMy uncle Rafael has cleared a corner of his garage for me. There’s a cot, a desk made from an old door, and a computer he rebuilt at the International Circuit Works workshop.\n\nLeaving the library still feels strange. I’ve brought a few books, my saved parts, and an idea for a game. Rafael says the books can stay as long as there’s room for me."
+      },
+      "workshop": {
+        "title": "Room on the workbench",
+        "body": "How’s the old machine treating you?\n\nThere’s a clear bit of workbench if you need to take anything apart. Put the screws in a dish this time; I’m still finding them from my last repair.\n\nYou learned those radios by being patient with them. Give yourself the same chance with this game."
+      },
+      "first_release": {
+        "title": "A game of your own",
+        "body": "So {game_title} is out. I’d like to have a go when you’ve got a moment.\n\nEveryone at the workshop wants a turn as well. I may have mentioned it once or twice."
+      },
+      "setback": {
+        "title": "One fault at a time",
+        "body": "I heard there are faults in the game. If you want another pair of eyes, bring it over.\n\nA radio came back to the workshop three times before I found the loose connection. By then I knew the customer’s knock.\n\nThe bench is clear, if you need it."
+      },
+      "move_out_plan": {
+        "title": "When you’re ready for more room",
+        "body": "It sounds as though a bigger place is becoming a real possibility.\n\nBefore you settle on anything, write down what you need: somewhere to work, somewhere to sleep, and enough left over to keep the lights on. I’ll come and look with you if you’d like.\n\nThere’s no hurry to clear the garage. I’ve only just learned which piles I’m allowed to move."
+      },
+      "archive": {
+        "title": "Rafael’s old note",
+        "body": "Among the garage papers is a note in Rafael’s handwriting, tucked inside an old repair manual.\n\n“I’ve cleared the bench. Try your idea and see what it does. If it doesn’t work yet, we’ll make a little more room and have another look.\n\nAnd keep the screws in a dish.”"
+      },
+      "copy": {
+        "garage_description": "Your uncle Rafael’s garage, with room to work and a cot in the corner.",
+        "first_computer_description": "The ICW workshop computer your uncle Rafael rebuilt for you.",
+        "bike_description": "The one-wheeled bicycle from Rafael’s garage.",
+        "help_intro": "Your uncle Rafael’s garage is home for now: a place to make games, figure things out, and get some sleep.",
+        "hospitality_line": "Rafael made room for your workbench and a cot. He told you to make yourself at home.",
+        "preview_description": "Your uncle Rafael has cleared his garage and rebuilt a workshop computer. Evenings spent mending radios give you a little experience to bring to the workbench."
+      }
+    },
+    "founder_02": {
+      "origin_id": "origin.maya_radio_stories",
+      "supporter": {
+        "id": "origin_supporter_daniel_brooks",
+        "name": "Daniel Brooks",
+        "relationship": "older brother",
+        "birth_year": 1933
+      },
+      "strength": {
+        "skill": "audio",
+        "level": 1,
+        "label": "Radio production"
+      },
+      "opening": {
+        "title": "Something people can play",
+        "body": "January 1972. At the radio station, I made room for women whose stories rarely got heard. My girlfriend, Ruth, helped sort the letters afterward. We’ve filled a notebook with a mystery about two women. One day, I’d like someone to play it.\n\nMy older brother Daniel has made space in his garage. He found a refurbished ICW workshop computer through a repair shop, and there’s an old door for a desk and a cot by the wall.\n\nI know how to put a radio programme together. Learning to make a game will take some doing. Daniel has already asked to be the first person who tries it."
+      },
+      "workshop": {
+        "title": "Your first volunteer",
+        "body": "You’re allowed to show me something before it’s finished, you know.\n\nI can sit at the desk and try it while you watch. You used to say the useful part of a radio interview was knowing when to stop talking. Let’s see whether you can manage that with your older brother.\n\nI’ll bring the tea. You can tell me what all the buttons do afterward."
+      },
+      "first_release": {
+        "title": "You’ve got an audience",
+        "body": "{game_title} is out. You’ve got an audience for something they can actually play.\n\nI’m glad you let me make room in the garage. It’s been good hearing you work things out, even from the other side of the door.\n\nRuth and I would like to mark the occasion. Take an evening away from the desk when you can; we’d like to hear how it went."
+      },
+      "setback": {
+        "title": "Listen to what went wrong",
+        "body": "I heard there are problems in the game. Do you want me to try it? I can tell you where I get stuck without talking over you for once.\n\nRuth may have a better account of it. She usually does. There’s tea in the kitchen if you’d rather leave it until tomorrow."
+      },
+      "move_out_plan": {
+        "title": "Thinking about a place of your own",
+        "body": "A bigger place is starting to sound possible. Have you written down what it would need?\n\nTake Ruth to look at it with you. I’ll come too, if you want someone to ask dull questions about sockets and heating.\n\nYour corner of the garage is still yours while you work it out. I can wait a little longer to get my shelves back."
+      },
+      "archive": {
+        "title": "A note from Daniel",
+        "body": "An old page from the garage notebook has a message from Daniel in the margin.\n\n“I’ll be your first volunteer. Give me a turn before you explain the whole thing; you might learn something useful from watching me get it wrong.\n\nTea’s in the kitchen when you want it.”"
+      },
+      "copy": {
+        "garage_description": "Your older brother Daniel’s garage, with space for a desk and a cot.",
+        "first_computer_description": "The refurbished ICW workshop computer Daniel found through a repair shop.",
+        "bike_description": "The one-wheeled bicycle from Daniel’s garage.",
+        "help_intro": "Your older brother Daniel’s garage is home for now: a place to make games, figure things out, and get some sleep.",
+        "hospitality_line": "Daniel cleared a place for the desk and a cot. Your brother wanted you to have somewhere to find your feet.",
+        "preview_description": "Your older brother Daniel has made room in his garage. Years of community radio production give you a little experience with sound as you learn to make games."
+      }
+    },
+    "founder_03": {
+      "origin_id": "origin.theo_spare_parts",
+      "supporter": {
+        "id": "origin_supporter_hannah_park",
+        "name": "Hannah Park",
+        "relationship": "older sister",
+        "birth_year": 1941
+      },
+      "strength": {
+        "skill": "engineering",
+        "level": 1,
+        "label": "Bicycle repairs"
+      },
+      "opening": {
+        "title": "A puzzle with a power switch",
+        "body": "January 1972. At the bicycle shop, repairs often arrived as a box of parts and an optimistic explanation. I liked putting them back on the road. Lately, I’ve been making puzzles as well. Daniel, my boyfriend, insists on solving every one without a hint.\n\nMy older sister Hannah has offered me her garage. We’ve put an old door across two supports for a desk, made space for a cot, and set up an ICW workshop computer she found through a customer at the shop.\n\nI know how to trace a mechanical problem. Circuits will take practice. Daniel has asked whether my first game will come with instructions. Apparently those don’t count as hints."
+      },
+      "workshop": {
+        "title": "Keep the pieces together",
+        "body": "I found a bell under the desk. Is it a spare part, or have you started furnishing the garage by sound?\n\nThere’s a tin on the shelf for anything you take apart. I remember how long you spent finding that missing bearing at the shop.\n\nBring your puzzle in when you want another pair of hands. Daniel can have the first turn; I’m quite happy to ask for instructions."
+      },
+      "first_release": {
+        "title": "Ready for someone else’s hands",
+        "body": "You’ve released {game_title}. You used to look pleased every time a bicycle left the shop. I hope this feels good too.\n\nDaniel wants a turn. I’ve told him the rest of us get one afterward."
+      },
+      "setback": {
+        "title": "Back on the stand",
+        "body": "I heard there were faults in the game when it went out. Can you show me what happens?\n\nAt the shop, you could spend ages looking for a rattle that stopped the moment someone brought the bicycle in. I hope this is easier to catch.\n\nDaniel has offered to try it too. He still won’t accept hints."
+      },
+      "move_out_plan": {
+        "title": "Measure the doorway",
+        "body": "A place of your own is starting to sound possible. I can bring the tape measure when you go looking.\n\nCheck the doorways as well as the room. We both remember the bicycle stand that fitted beautifully once we’d taken the kitchen door off.\n\nThe garage can wait while you work out the rent and the moving costs. There’s no need to do everything in one trip."
+      },
+      "archive": {
+        "title": "A note in the parts tin",
+        "body": "A folded note from Hannah lies beneath a handful of spare washers.\n\n“Keep the little pieces together. You’ll be pleased you did when you need them again. And if the bell under the desk is supposed to summon tea, it isn’t working.”"
+      },
+      "copy": {
+        "garage_description": "Your older sister Hannah’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The secondhand ICW workshop computer Hannah found through a bicycle-shop customer.",
+        "bike_description": "The one-wheeled bicycle from Hannah’s garage.",
+        "help_intro": "Your older sister Hannah’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Hannah helped set up the old-door desk and cleared enough space for your cot. Your sister kept a shelf free for the parts tins.",
+        "preview_description": "Your older sister Hannah is sharing her garage. Years of bicycle repairs give you practical engineering experience as you put your homemade puzzles on a screen."
+      }
+    },
+    "founder_04": {
+      "origin_id": "origin.samira_paper_places",
+      "supporter": {
+        "id": "origin_supporter_nadia_hassan",
+        "name": "Nadia Hassan",
+        "relationship": "cousin",
+        "birth_year": 1937
+      },
+      "strength": {
+        "skill": "art",
+        "level": 1,
+        "label": "Technical drawing"
+      },
+      "opening": {
+        "title": "A place beyond the paper",
+        "body": "January 1972. I used to draw sensible buildings at work and impossible ones on the bus home. My younger cousins added tunnels, towers, and occasionally a sea monster. I kept every version.\n\nMy cousin Nadia has offered me her garage while I try making one of those places playable. There’s a desk made from an old door, a cot along the wall, and an ICW workshop computer we found through the technical drawing office.\n\nThe machine won’t hold a whole imaginary city. I can begin with a few shapes and a way to move between them. The cousins have already asked where the sea monster goes."
+      },
+      "workshop": {
+        "title": "A very modest floor plan",
+        "body": "I put your clean drawing paper on the high shelf. The younger ones have agreed to ask before adding tunnels this time.\n\nYou don’t have to fit the whole map into the first game. Pick a corner you like and see whether someone else can find their way around it.\n\nI say this as the person who still gets lost in your perfectly sensible floor plans."
+      },
+      "first_release": {
+        "title": "Your first game is out",
+        "body": "{game_title} is out. I’d like a turn when you’re free.\n\nThe younger cousins are arguing over who gets to go first. I’ve tried explaining that you need somewhere to sit as well.\n\nIt’s good to see you making something beyond the drawing office."
+      },
+      "setback": {
+        "title": "Mark where the trouble starts",
+        "body": "I heard the game has a few faults. I’d like to try it, if another pair of eyes would help.\n\nYou may have to explain the controls. I can read your floor plans, mostly, but I’m still new to this machine.\n\nThe younger ones have offered to help. I’ve told them this doesn’t mean adding another sea monster."
+      },
+      "move_out_plan": {
+        "title": "A room that fits the work",
+        "body": "You’re ready to think seriously about a bigger place. This time you get to draw a floor plan for yourself.\n\nAllow space for the desk, somewhere to sleep, and the ordinary things you forget when you’re excited about a room. Then check what the place costs to keep running.\n\nI’ll look over the measurements with you. I promise to leave the sea monster out of the kitchen."
+      },
+      "archive": {
+        "title": "A map with additions",
+        "body": "An old floor plan has Nadia’s handwriting beside a small sea monster.\n\n“We thought this corner looked empty. Keep a copy of the sensible version too. You may want to remember what the building looked like before the family improved it.”"
+      },
+      "copy": {
+        "garage_description": "Your cousin Nadia’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The used ICW workshop computer Nadia helped you find through the drawing office.",
+        "bike_description": "The one-wheeled bicycle from Nadia’s garage.",
+        "help_intro": "Your cousin Nadia’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Nadia cleared the garage for your desk and cot, then found a dry shelf for the maps your younger cousins helped draw.",
+        "preview_description": "Your cousin Nadia has made room in her garage. Technical drawing gives you a little experience with art as you turn the family’s paper adventures into games."
+      }
+    },
+    "founder_05": {
+      "origin_id": "origin.ben_one_experiment",
+      "supporter": {
+        "id": "origin_supporter_ellen_price",
+        "name": "Ellen Price",
+        "relationship": "friend",
+        "birth_year": 1924
+      },
+      "strength": {
+        "skill": "qa",
+        "level": 1,
+        "label": "Laboratory checks"
+      },
+      "opening": {
+        "title": "An experiment of my own",
+        "body": "January 1972. I spent years getting classroom experiments to work and staying late for pupils who hadn’t finished. One of them asked why I never built anything for myself. I’ve been thinking about the answer ever since.\n\nEllen Price, a science teacher I worked with, has offered me her garage. She helped arrange a surplus ICW workshop computer. An old door makes a serviceable desk, and there’s a cot beside the workbench.\n\nI’ve brought a notebook, a few tools, and the habit of checking everything twice. This time, the unfinished project belongs to me."
+      },
+      "workshop": {
+        "title": "No bell at the end of this lesson",
+        "body": "I nearly asked whether you’d finished setting up for tomorrow’s class. Old habits.\n\nYou can take a little time to learn that machine. You’ve spent enough afternoons finding out why an experiment wouldn’t behave; the patience will still be useful here.\n\nThere’s one condition on using the garage: you’re allowed to leave an unfinished thing on the bench overnight. Nobody needs the room for chemistry at nine."
+      },
+      "first_release": {
+        "title": "You have your answer",
+        "body": "You’ve released {game_title}. If that pupil asks again why you never make anything of your own, you’ve got a proper answer now.\n\nI’d like to try it. You can watch me make all the mistakes a person makes when there isn’t a technician standing beside the apparatus.\n\nAfterward, tell me which part you most enjoyed making. I’ve heard plenty about the difficult bits."
+      },
+      "setback": {
+        "title": "Keep the observations",
+        "body": "I heard some faults made it into the game. Shall I come and try it?\n\nI still remember that classroom experiment we checked twice, only for it to refuse to work when the pupils arrived. You found the problem after everyone had gone.\n\nNo class is waiting for this bench tomorrow. We can leave things laid out."
+      },
+      "move_out_plan": {
+        "title": "Space for your own bench",
+        "body": "A larger place is becoming a sensible possibility. Before you sign anything, work out what you need for an ordinary working day.\n\nYou’re very good at finding space for everybody else’s projects. Make sure there’s enough for your own, and enough money left for the months when a project takes longer than planned.\n\nI’ll help make the list. The garage is available while you look."
+      },
+      "archive": {
+        "title": "Ellen’s spare notebook",
+        "body": "Inside an unused laboratory notebook is a message from Ellen.\n\n“For your own experiments. You don’t have to save the good paper for somebody else. Date the pages, keep the mistakes, and remember to eat something before the afternoon disappears.”"
+      },
+      "copy": {
+        "garage_description": "Your friend Ellen’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The surplus ICW workshop computer Ellen helped arrange through her science-teaching contacts.",
+        "bike_description": "The one-wheeled bicycle from Ellen’s garage.",
+        "help_intro": "Your friend Ellen’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Ellen made space for a desk and cot. Your friend said the workbench could finally hold a project with your name on it.",
+        "preview_description": "Your friend Ellen has offered her garage. Years of checking classroom experiments give you a practical start in QA, without making you an expert game tester."
+      }
+    },
+    "founder_06": {
+      "origin_id": "origin.jules_after_the_show",
+      "supporter": {
+        "id": "origin_supporter_vera_miles",
+        "name": "Vera Miles",
+        "relationship": "friend",
+        "birth_year": 1937
+      },
+      "strength": {
+        "skill": "design",
+        "level": 1,
+        "label": "Homemade card games"
+      },
+      "opening": {
+        "title": "After the last showing",
+        "body": "January 1972. I made card games between shifts at the cinema. Friends tested them after the last showing, argued over the rules, and sometimes helped sweep up. They’ve also developed very strong opinions about the nonbinary hero of the adventure I want to make.\n\nVera, the projectionist, has offered me her garage. A repair contact found a used ICW workshop computer, and we’ve set it on a desk made from an old door. There’s a cot for me by the wall.\n\nAn electronic game is a new way to try an idea. I can start smaller than the adventure. The costume committee will have to be patient."
+      },
+      "workshop": {
+        "title": "A different sort of late showing",
+        "body": "The cinema crowd asked whether there’s anything to try yet. I told them you’d only just unpacked.\n\nYou’re allowed to show them a small game. Remember the one with six cards that kept us there until the cleaner arrived? Nobody complained about the size of it.\n\nI’ve kept your old score pad. Someone has written a costume suggestion on the back. I take no responsibility."
+      },
+      "first_release": {
+        "title": "The doors are open",
+        "body": "{game_title} is out. I want a turn before the cinema crowd begins giving a running commentary.\n\nIt’s lovely to see something of yours leave the little table by the back exit."
+      },
+      "setback": {
+        "title": "Notes after the showing",
+        "body": "I heard about the faults in the game. If it would help, I can sit down and try it without the cinema crowd talking over us.\n\nI’ve had enough evenings in the projection room to know how long a small fault can keep you there.\n\nI’ll bring the score pad. There’s still some room between the costume suggestions."
+      },
+      "move_out_plan": {
+        "title": "Enough room for an audience",
+        "body": "A bigger place is within reach. Have a look at it in daylight before you fall in love with the corners where all your ideas might fit.\n\nCheck the bills, the sockets, and whether two people can sit at the desk without blocking the door. The card-game crowd will eventually invite themselves over.\n\nYou’ve got time to decide. I’m not booking another attraction into the garage."
+      },
+      "archive": {
+        "title": "The old score pad",
+        "body": "Vera has left a note inside the score pad from the cinema.\n\n“Six cards, three arguments, and nobody wanted to go home. Remember that evening if you ever think a game has to be enormous to be worth making. Also, please return my pencil.”"
+      },
+      "copy": {
+        "garage_description": "Your friend Vera’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The used ICW workshop computer Vera located through a cinema repair contact.",
+        "bike_description": "The one-wheeled bicycle from Vera’s garage.",
+        "help_intro": "Your friend Vera’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Vera cleared her garage for your desk and cot. Your friend kept the cinema score pad for when you need to try an idea on paper.",
+        "preview_description": "Your friend Vera has made room in her garage. Making and testing card games after cinema shifts gives you a little experience with game design."
+      }
+    },
+    "founder_07": {
+      "origin_id": "origin.nina_window_mysteries",
+      "supporter": {
+        "id": "origin_supporter_rosa_desalle",
+        "name": "Rosa DeSalle",
+        "relationship": "younger sister",
+        "birth_year": 1934
+      },
+      "strength": {
+        "skill": "writing",
+        "level": 1,
+        "label": "Window mysteries"
+      },
+      "opening": {
+        "title": "The next clue",
+        "body": "January 1972. I put a mystery in the bookshop window during a slow month. Customers came back for the next clue, then argued over the ending. I still think that was a good sign.\n\nIt took time to save enough to leave the shop. My younger sister Rosa has offered me her garage, with a cot and an old-door desk. We found a secondhand ICW workshop computer through a customer who used to order technical manuals.\n\nElise, my girlfriend, has brought a notebook for all the clues I forget to include. The machine will take some learning. At least I have someone willing to tell me when the mystery makes no sense."
+      },
+      "workshop": {
+        "title": "A clue in plain sight",
+        "body": "Elise left the notebook on the desk. I’ve resisted the temptation to put it somewhere mysterious.\n\nIt’s strange seeing you without a shop full of customers to look after. Give yourself time to get used to it. A small game is quite enough to begin with.\n\nIf you need someone who hasn’t read the ending, I’m available. You never trusted me with that at the bookshop."
+      },
+      "first_release": {
+        "title": "This one belongs in the window",
+        "body": "You’ve released {game_title}. I wish we still had a bookshop window to put it in.\n\nElise would like a turn, and so would I. You may have to settle the order.\n\nThe shop mystery began on a scrap of till paper, if I remember rightly. I’m glad you kept going."
+      },
+      "setback": {
+        "title": "What the player could actually see",
+        "body": "I heard there were problems in the game. Would it help if Elise and I tried it separately? She’ll notice things I miss.\n\nAt the bookshop, I used to get through half your mystery before discovering I’d overlooked the first clue. You never did let me forget that.\n\nI can come over when you’re ready."
+      },
+      "move_out_plan": {
+        "title": "A room for the next chapter",
+        "body": "You’ve got enough behind you to consider a larger place. That’s a lovely thing to be able to say after all the saving.\n\nTake Elise when you look, and make a list of the costs before imagining where every book will go. I know which part will be more enjoyable.\n\nThere’s no deadline on your corner of the garage. I’d rather you chose carefully."
+      },
+      "archive": {
+        "title": "The missing clue",
+        "body": "An envelope from Rosa contains a scrap of old bookshop paper.\n\n“You said this was too untidy to keep. It’s the first clue. Without it, nobody would have come back the next week. Even I worked that one out.”"
+      },
+      "copy": {
+        "garage_description": "Your younger sister Rosa’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The secondhand ICW workshop computer Rosa helped find through one of your old bookshop customers.",
+        "bike_description": "The one-wheeled bicycle from Rosa’s garage.",
+        "help_intro": "Your younger sister Rosa’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Rosa made space for the desk and cot. Your sister left a shelf clear for your books and Elise’s clue notebook.",
+        "preview_description": "Your younger sister Rosa is sharing her garage. Writing weekly mysteries for bookshop customers gives you a little experience to bring to game writing."
+      }
+    },
+    "founder_08": {
+      "origin_id": "origin.luis_signs_and_circuits",
+      "supporter": {
+        "id": "origin_supporter_ben_carter",
+        "name": "Ben Carter",
+        "relationship": "friend",
+        "birth_year": 1929
+      },
+      "strength": {
+        "skill": "art",
+        "level": 1,
+        "label": "Sign painting"
+      },
+      "opening": {
+        "title": "A new surface to work on",
+        "body": "January 1972. I’ve spent years painting shop signs while someone below the ladder asks for a brighter red. The fairground boards were my favorite. On those, I could make a whole little world.\n\nBen Carter, the repairman I’ve been swapping lessons with, has offered me his garage. There’s a cot, a desk made from an old door, and an ICW workshop computer he put back into working order.\n\nBen is teaching me circuits. I’m teaching him to draw a dragon. Somewhere between the two, I think there’s a game worth making. I’ve brought both spare pencils."
+      },
+      "workshop": {
+        "title": "An exchange of lessons",
+        "body": "I’ve had another go at the dragon. You can tell it’s a dragon now, which I’m counting as progress.\n\nBring your circuit notes over when you want to go through them. I can explain the bit that’s giving you trouble, and you can explain why my dragon still looks disappointed.\n\nWe’ve both got things to learn. It’s good having company for it."
+      },
+      "first_release": {
+        "title": "Something with your name on it",
+        "body": "You’ve finished {game_title}. After all those years painting other people’s names over shop doors, you’ve put yours on a game.\n\nLet me try it when you’ve got a moment. I’d like to see what all those evenings at the desk turned into.\n\nMy dragon can wait for its next lesson."
+      },
+      "setback": {
+        "title": "Keep the rough draft",
+        "body": "I heard there were problems in the game. Bring it over if you’d like me to have a look.\n\nYou were patient with my first dragon, including the fifth leg. I can spare an evening for your circuits.\n\nI’ve found both pencils, so we’re unusually well equipped."
+      },
+      "move_out_plan": {
+        "title": "Room for the next thing",
+        "body": "You’re getting to the point where a bigger place could make sense.\n\nBefore you choose one, work out what needs to fit. A desk always looks smaller until you’re trying to carry it through a doorway. I can help you measure up when you’re ready.\n\nFor now, the garage is here. I’d like another drawing lesson before you start packing pencils."
+      },
+      "archive": {
+        "title": "Ben’s first dragon",
+        "body": "Among the garage papers is Ben’s early attempt at a dragon. There’s a note on the back.\n\n“You said to keep this so I could see what changed. Fair enough. Keep your first circuit drawing too.\n\nNext lesson at the usual time. I’ve found your spare pencil.”"
+      },
+      "copy": {
+        "garage_description": "Your friend Ben’s garage, with a workbench, an old-door desk, and a cot.",
+        "first_computer_description": "The ICW workshop computer your friend Ben repaired for you.",
+        "bike_description": "The one-wheeled bicycle from Ben’s garage.",
+        "help_intro": "Your friend Ben’s garage is home for now: a place to make games, figure things out, and get some sleep.",
+        "hospitality_line": "Ben made space for your desk and a cot. Your friend offered to carry on the circuit lessons here.",
+        "preview_description": "Your friend Ben is sharing his garage while you trade drawing lessons for help with circuits. Years of sign painting give you a little experience with art."
+      }
+    },
+    "founder_09": {
+      "origin_id": "origin.harper_little_timetable",
+      "supporter": {
+        "id": "origin_supporter_leonard_finch",
+        "name": "Leonard Finch",
+        "relationship": "friend",
+        "birth_year": 1940
+      },
+      "strength": {
+        "skill": "design",
+        "level": 1,
+        "label": "Timetable puzzles"
+      },
+      "opening": {
+        "title": "One station to begin with",
+        "body": "January 1972. I made a model timetable to explain my station job to Leonard. He immediately tried running more trains than the platform could hold. I added a rule, he found another difficulty, and we lost most of an evening.\n\nNow Leonard has offered me his garage. There’s a cot, an old door for a desk, and a surplus ICW workshop computer we found in the local classifieds.\n\nI want to find out how much of that little timetable could become a game. I’ve brought the model shopfronts too. Leonard says I should make the station work before building the rest of the town."
+      },
+      "workshop": {
+        "title": "The impossible connection",
+        "body": "I’ve thought of a way to fit another train into your paper timetable. You’ll hate it.\n\nBefore you add three new rules, let somebody try the rules you’ve already got. I liked the moment when my dreadful plan almost worked. There might be enough in that to keep us busy.\n\nThe empty cartons are on the shelf. I couldn’t tell which ones were future shops."
+      },
+      "first_release": {
+        "title": "Away from the kitchen table",
+        "body": "{game_title} is out. Let me try it when you’re ready. I promise to follow the instructions for at least the first few minutes.\n\nI’m glad we spent that evening with the paper timetable. I hadn’t expected my extra train to lead to all this."
+      },
+      "setback": {
+        "title": "Follow the sequence",
+        "body": "I heard some things went wrong in the game. I can try it again and tell you exactly where I get stuck.\n\nYou may regret inviting the person who brought your paper railway to a halt. On the other hand, you already know I’m thorough.\n\nThe cardboard shops are still on the shelf."
+      },
+      "move_out_plan": {
+        "title": "A larger station",
+        "body": "A bigger place is becoming possible. Have you made a timetable for looking at rooms, or would that be taking things too far?\n\nWork out the rent, bills, and moving costs before deciding how much more space you need. You’ve got a habit of adding another platform whenever a plan gets crowded.\n\nThe garage is yours while you think it through. The cardboard shops can stay too."
+      },
+      "archive": {
+        "title": "Leonard’s impossible timetable",
+        "body": "There’s a pencilled timetable among the garage papers, with a note from Leonard.\n\n“You said this many trains would never fit. Fair enough. I still enjoyed trying. Keep this one so you remember that the person getting it wrong was having a good evening.”"
+      },
+      "copy": {
+        "garage_description": "Your friend Leonard’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The surplus ICW workshop computer you and Leonard found in the classifieds.",
+        "bike_description": "The one-wheeled bicycle from Leonard’s garage.",
+        "help_intro": "Your friend Leonard’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Leonard cleared room for the desk and cot. Your friend saved the empty cartons because some of them were apparently buildings.",
+        "preview_description": "Your friend Leonard has offered his garage. Turning a model railway timetable into a playable set of rules gives you an early start in design."
+      }
+    },
+    "founder_10": {
+      "origin_id": "origin.ada_clear_instructions",
+      "supporter": {
+        "id": "origin_supporter_marjorie_lin",
+        "name": "Marjorie Lin",
+        "relationship": "former colleague",
+        "birth_year": 1928
+      },
+      "strength": {
+        "skill": "writing",
+        "level": 1,
+        "label": "Clear instructions"
+      },
+      "opening": {
+        "title": "Finishing one puzzle",
+        "body": "January 1972. I wrote instructions for equipment that never behaved quite as simply as the brochure promised. At home, I kept adding puzzles to a folder. The folder grew more quickly than my confidence in finishing anything.\n\nThe evening programming class helped. So did Marjorie, an old colleague who offered me her garage. She found a used ICW workshop computer through an equipment supplier. We’ve made a desk from an old door, with a cot nearby.\n\nI’ve brought one puzzle to start with. The rest can stay in the folder until I know how to make this one work."
+      },
+      "workshop": {
+        "title": "One page will do",
+        "body": "I found the machine’s old manual. There are several claims in it you would have enjoyed correcting at work.\n\nHow is the first puzzle going? You don’t owe anyone a folder full of finished games. Get one clear idea onto the machine and see where somebody needs help.\n\nI’ll try it without asking questions first. After that, I reserve the right to complain about the instructions."
+      },
+      "first_release": {
+        "title": "A finished thing",
+        "body": "You’ve released {game_title}. One of your ideas has finally escaped the folder.\n\nLet me have a turn when you’re free. I’ll try to keep my comments out of the margins until I’ve finished playing."
+      },
+      "setback": {
+        "title": "A useful correction",
+        "body": "I heard some faults reached the release. Would you like me to try it without you explaining what I’m meant to do?\n\nI can mark the points where I lose my way. We used to do that with the equipment manuals, before the sales department removed all the interesting comments.\n\nI’ll keep these comments for you."
+      },
+      "move_out_plan": {
+        "title": "Read before signing",
+        "body": "You’re thinking about a larger place. I won’t remind you to read the agreement; I suspect you’ll find mistakes in it before the agent finishes speaking.\n\nDo leave enough money for the ordinary bills after the move. A bigger room won’t make an unfinished idea finish itself.\n\nI’ll help you look. The garage can stay as it is while you decide."
+      },
+      "archive": {
+        "title": "A margin note from Marjorie",
+        "body": "The old computer manual has a note tucked between two corrected pages.\n\n“You made this make sense to me. That counts for something. Now put the red pencil down for an evening and let yourself enjoy the thing you finished.”"
+      },
+      "copy": {
+        "garage_description": "Your former colleague Marjorie’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The used ICW workshop computer Marjorie found through an equipment supplier.",
+        "bike_description": "The one-wheeled bicycle from Marjorie’s garage.",
+        "help_intro": "Your former colleague Marjorie’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Marjorie cleared her garage for your desk and cot. Your former colleague left the computer manual beside your puzzle folder.",
+        "preview_description": "Your former colleague Marjorie has made room in her garage. Years of writing clear equipment instructions give you useful experience with game writing."
+      }
+    },
+    "founder_11": {
+      "origin_id": "origin.owen_small_stage",
+      "supporter": {
+        "id": "origin_supporter_peter_vale",
+        "name": "Peter Vale",
+        "relationship": "partner",
+        "birth_year": 1930
+      },
+      "strength": {
+        "skill": "engineering",
+        "level": 1,
+        "label": "Stage electrics"
+      },
+      "opening": {
+        "title": "A much smaller stage",
+        "body": "January 1972. Peter and I have turned bare stages into towns and thunderstorms for years. He likes being in front of the lights. I prefer making sure they come on at the right moment.\n\nPeter has cleared his garage so I can try an electronic game. A theatre electrician helped us find an ICW workshop computer. It sits on a desk made from an old door, with a cot beside the workbench.\n\nThere isn’t room in the machine for the whole play I imagine. A few lights, a few controls, and good timing will have to do. I’ve made do with less before."
+      },
+      "workshop": {
+        "title": "Waiting for the cue",
+        "body": "I’ve put a chair by the door for when you want someone to try the game. I can wait for a cue, as you may remember.\n\nYou don’t have to explain every wire before letting me press a button. Sometimes it helps to see what an audience notices without being told where to look.\n\nAnd please leave one of the rescued lamps alone. I’d like a working light in the house."
+      },
+      "first_release": {
+        "title": "Time for a first audience",
+        "body": "{game_title} is released. No dress rehearsal left to postpone.\n\nI’m proud of the evenings you spent at that desk, especially the ones when a very small problem seemed to fill the room. Let me see what you made when you’ve caught your breath.\n\nWe can have supper afterward without discussing wiring. For the first ten minutes, at least."
+      },
+      "setback": {
+        "title": "The cue that failed",
+        "body": "I heard there were faults in the game. Let me try it when you’re ready; I can call out what I’m doing as I go.\n\nI know you usually prefer an audience to be quiet. Consider this a rehearsal.\n\nSupper can wait a little. It can’t wait as long as that lamp you promised to fix."
+      },
+      "move_out_plan": {
+        "title": "A room with enough sockets",
+        "body": "You’re ready to consider more space. I’m looking forward to hearing what you’d put in it, once we’ve checked the heating and the cost.\n\nMake sure there are enough sockets. I refuse to spend another year stepping over your most ingenious arrangement of cables.\n\nThere’s no hurry to leave the garage. We can look at places together and choose one that works for an ordinary day."
+      },
+      "archive": {
+        "title": "Peter’s cue sheet",
+        "body": "Peter has written on the back of an old theatre cue sheet.\n\n“You always remember when the lights should come on. Occasionally remember to come and sit in them. There’s a chair here when you’ve finished making everything work.”"
+      },
+      "copy": {
+        "garage_description": "Your partner Peter’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The ICW workshop computer Peter helped you find through a theatre electrician.",
+        "bike_description": "The one-wheeled bicycle from Peter’s garage.",
+        "help_intro": "Your partner Peter’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Peter cleared the garage for a workbench, desk, and cot. Your partner promised to be available when the game needed its first audience.",
+        "preview_description": "Your partner Peter is sharing his garage. Keeping stage lights and equipment working gives you ordinary engineering experience to bring to a much smaller stage."
+      }
+    },
+    "founder_12": {
+      "origin_id": "origin.priya_small_discoveries",
+      "supporter": {
+        "id": "origin_supporter_kavita_shah",
+        "name": "Kavita Shah",
+        "relationship": "aunt",
+        "birth_year": 1919
+      },
+      "strength": {
+        "skill": "writing",
+        "level": 1,
+        "label": "Museum clue trails"
+      },
+      "opening": {
+        "title": "Something worth noticing",
+        "body": "January 1972. At the museum, a chipped cup could hold my attention longer than the grandest exhibit. I began writing clue trails for children, then found their parents following along. It was the best part of the job.\n\nMy aunt Kavita has offered me her garage. A museum maintenance contact helped us find a surplus ICW workshop computer. We’ve set it on an old-door desk, with a cot along the wall.\n\nI can begin with one small question and something worth finding. This time, nobody will ask me to move the group along before they’ve had a proper look."
+      },
+      "workshop": {
+        "title": "Visitors welcome",
+        "body": "I found one of your old clue cards while clearing the shelf. It sent me looking for a lion on the handle of an ordinary cupboard.\n\nStart with something that makes you want to look a second time. You don’t have to fit a whole museum into the machine.\n\nI’ll be a willing visitor when you need one. Give me a chance to find the answer before you tell me the history of the cupboard."
+      },
+      "first_release": {
+        "title": "May I have a turn?",
+        "body": "{game_title} is out. I’d like a turn.\n\nI may notice entirely the wrong detail, but you used to say those were your favorite questions.\n\nIt’ll be nice to sit down for this one. Your museum tours were never short."
+      },
+      "setback": {
+        "title": "Where the trail broke",
+        "body": "I heard about the problems in the game. I’d be happy to try it and tell you where I lose my way.\n\nYou’re allowed to answer without explaining the entire history of the cupboard this time.\n\nI did look at its handle again yesterday. The lion is still there."
+      },
+      "move_out_plan": {
+        "title": "Another place to look closely",
+        "body": "You’ve reached the point where a bigger room could help. I’d be happy to come and look at one with you.\n\nWe’ll inspect the windows and the heating before you photograph every interesting door knocker on the street. You know I’ll want to see the pictures afterward.\n\nWork out the bills first. Your desk can stay in the garage while you make a careful choice."
+      },
+      "archive": {
+        "title": "The cupboard lion",
+        "body": "Among the early clue cards is a note from Kavita.\n\n“There really was a lion on the handle. I had opened that cupboard for years without seeing it. Keep making things that persuade people to look again.”"
+      },
+      "copy": {
+        "garage_description": "Your aunt Kavita’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The surplus ICW workshop computer Kavita helped locate through museum maintenance.",
+        "bike_description": "The one-wheeled bicycle from Kavita’s garage.",
+        "help_intro": "Your aunt Kavita’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Kavita made room for your desk and cot. Your aunt left your clue cards on a shelf where visitors could find them.",
+        "preview_description": "Your aunt Kavita has offered her garage. Writing museum clue trails gives you experience with clear, inviting game text."
+      }
+    },
+    "founder_13": {
+      "origin_id": "origin.eli_notes_and_buttons",
+      "supporter": {
+        "id": "origin_supporter_martin_hale",
+        "name": "Martin Hale",
+        "relationship": "friend",
+        "birth_year": 1939
+      },
+      "strength": {
+        "skill": "audio",
+        "level": 1,
+        "label": "Listening for faults"
+      },
+      "opening": {
+        "title": "A tune with buttons",
+        "body": "January 1972. I repaired record players by listening for what sounded wrong. At home, the rescued speakers began to outnumber the chairs. Then I wired some buttons to play notes, and friends kept rearranging the sequence.\n\nMartin, who was usually the last to stop, has offered me his garage. We found an ICW workshop computer through a repair supplier and set it on an old-door desk. There’s a cot by the wall and room for one box of speakers.\n\nI’d like to find out why people kept coming back to those buttons. The first game may only make a few sounds. I want them to feel right."
+      },
+      "workshop": {
+        "title": "One box of speakers",
+        "body": "I said one box of speakers. Stacking two boxes inside a larger one is an interpretation I should have anticipated.\n\nThe button machine was fun before you had a whole tune in it. Try letting someone play with the little bit you’ve got working now.\n\nI’ll volunteer after supper. You can tell me afterward which note I was supposed to press."
+      },
+      "first_release": {
+        "title": "Worth turning up",
+        "body": "You’ve released {game_title}. I’d like a turn, with the speakers ready if this one uses them.\n\nIt’s good to think that the evenings at your table led somewhere, even if my contribution was repeatedly pressing the wrong button."
+      },
+      "setback": {
+        "title": "Listen, then look",
+        "body": "I heard some faults slipped through. Do you want me to try it while you watch?\n\nI remember the record player you couldn’t persuade to make the bad noise until I sat down beside it. Perhaps I have a talent.\n\nI’ll come after supper, if that suits."
+      },
+      "move_out_plan": {
+        "title": "Check the neighbours",
+        "body": "A bigger place is becoming possible. Before you arrange every speaker in your head, find out how thin the walls are.\n\nThen add up the rent, the bills, and the cost of getting everything there. You’ll want enough left to keep working once the boxes are empty.\n\nThe garage can wait. I’m curious to see whether one box of speakers survives the move as one box."
+      },
+      "archive": {
+        "title": "Martin’s listening notes",
+        "body": "A small card from Martin sits inside an empty record sleeve.\n\n“I don’t know whether I got the sequence right. I do know I wanted another turn. Keep that version, even if you eventually find a much better noise.”"
+      },
+      "copy": {
+        "garage_description": "Your friend Martin’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The used ICW workshop computer you and Martin found through an audio-repair supplier.",
+        "bike_description": "The one-wheeled bicycle from Martin’s garage.",
+        "help_intro": "Your friend Martin’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Martin made space for your desk, a cot, and a carefully negotiated box of speakers. Your friend still wants another turn on the button machine.",
+        "preview_description": "Your friend Martin has offered his garage. Repairing audio equipment and trying simple note sequences give you a little experience with sound."
+      }
+    },
+    "founder_14": {
+      "origin_id": "origin.zoe_another_round",
+      "supporter": {
+        "id": "origin_supporter_june_walker",
+        "name": "June Walker",
+        "relationship": "friend",
+        "birth_year": 1947
+      },
+      "strength": {
+        "skill": "design",
+        "level": 1,
+        "label": "Recreation games"
+      },
+      "opening": {
+        "title": "A game that keeps score",
+        "body": "January 1972. At the recreation centre, I liked making up contests more than answering the telephone. When I told my friends I was a woman, they changed the name on my team shirt and carried on arguing over the score. I still wear it to game night.\n\nJune, one of those friends, has offered me her garage. Her repair-shop contact found an ICW workshop computer. There’s an old-door desk and a cot beside the workbench.\n\nI want to make a game that keeps its own score, so everyone can concentrate on demanding another round. First, I have to learn how to make the machine listen."
+      },
+      "workshop": {
+        "title": "No appeals to the referee",
+        "body": "The others want to know whether an electronic scoreboard will stop you changing the rules halfway through a game. I said the rules were usually fine; it was their listening that needed work.\n\nTry a small contest first. We had a very good evening with six beanbags and a bucket.\n\nI’ll come and test it when you’re ready. I’m bringing the team shirt, so you can’t pretend this is a formal occasion."
+      },
+      "first_release": {
+        "title": "Another round, please",
+        "body": "{game_title} is released. That deserves one of the victory dances you claim never to do.\n\nI’d like to play before everyone starts offering rules for the next one. You’ve worked hard to get this far; let this game have its evening.\n\nI’m pleased the shirt has found another place to be worn. There’s room for a whole new sort of game night now."
+      },
+      "setback": {
+        "title": "After the disputed point",
+        "body": "I heard there were problems in the game. The others have offered to try it again. I can arrange a quieter turn first, if that would be more use.\n\nNobody has agreed on the score from our last game night yet. Your machine has some fairly forgiving competition."
+      },
+      "move_out_plan": {
+        "title": "Room for a second chair",
+        "body": "A larger place could really happen. Make sure there’s room for someone to sit beside you and try a game.\n\nCheck the rent and bills before choosing the room with the most space for a celebration. I know how your mind works.\n\nYou can stay in the garage while you look. The team isn’t evicting its most argumentative referee."
+      },
+      "archive": {
+        "title": "June’s score card",
+        "body": "A score card from June is tucked into an old notebook.\n\n“We can argue about the winning point later. I had fun, and I want another go. Also, everyone saw the dance. You may as well admit it.”"
+      },
+      "copy": {
+        "garage_description": "Your friend June’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The ICW workshop computer June found through a repair-shop contact.",
+        "bike_description": "The one-wheeled bicycle from June’s garage.",
+        "help_intro": "Your friend June’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "June cleared her garage for the workbench, desk, and cot. Your friend said game night could visit once there was something to try.",
+        "preview_description": "Your friend June has offered her garage. Making up contests at the recreation centre gives you practical experience with rules and game design."
+      }
+    },
+    "founder_15": {
+      "origin_id": "origin.amir_patient_adjustments",
+      "supporter": {
+        "id": "origin_supporter_farid_farouk",
+        "name": "Farid Farouk",
+        "relationship": "older brother",
+        "birth_year": 1929
+      },
+      "strength": {
+        "skill": "qa",
+        "level": 1,
+        "label": "Patient restoration"
+      },
+      "opening": {
+        "title": "A different kind of adjustment",
+        "body": "January 1972. I spent years freeing stuck drawers and matching the colour of old wood. In the evenings, I made tabletop games and adjusted a rule until it felt right. I’d like to try the same patience on an electronic game.\n\nMy older brother Farid has offered me his garage. A customer from the restoration workshop helped us find an ICW computer. I’ve made a desk from an old door, with a cot alongside it.\n\nThe soldering needs practice. At least I know how to stop, look closely, and try one change at a time. Farid has asked me not to restore the desk before I’ve made a game."
+      },
+      "workshop": {
+        "title": "The desk can wait",
+        "body": "The desk is already flatter than anything I’ve ever owned. Please leave the finish alone for a few days.\n\nHow is the machine treating you? You used to find a sticking drawer by testing the same movement slowly. I imagine there’s something useful in that habit here.\n\nThe good wood offcuts are on the shelf. I knew better than to throw them out."
+      },
+      "first_release": {
+        "title": "Something you can hand over",
+        "body": "You’ve finished {game_title}. I’d like to try it when you’ve got a moment.\n\nWill I need instructions, or shall I find out what the buttons do? You know what I’m like with a new piece of furniture. I open every drawer."
+      },
+      "setback": {
+        "title": "One adjustment at a time",
+        "body": "I heard the game went out with faults. Can you show me what happens?\n\nI won’t pretend to understand the circuits. I can follow your instructions and tell you when something behaves differently.\n\nThere’s room beside the finest old-door desk in the street."
+      },
+      "move_out_plan": {
+        "title": "A good working room",
+        "body": "You’re in a position to look for more space. Bring the tape measure and leave the bag of wood samples at home for the first visit.\n\nCheck the room, the bills, and what the move would leave in the bank. A place that needs weeks of repairs might be less of a bargain than it looks.\n\nThere’s no hurry here. I can live with the nicest old-door desk in the street a little longer."
+      },
+      "archive": {
+        "title": "An offcut with a note",
+        "body": "Farid has tied a note around a carefully saved piece of wood.\n\n“You’ll know what this is good for when you need it. In the meantime, please remember that things you made are allowed to be useful before they’re perfect.”"
+      },
+      "copy": {
+        "garage_description": "Your older brother Farid’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The ICW workshop computer Farid helped you find through a restoration customer.",
+        "bike_description": "The one-wheeled bicycle from Farid’s garage.",
+        "help_intro": "Your older brother Farid’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Farid cleared the garage for your desk and cot. Your brother kept a shelf for the wood offcuts you were certain would come in useful.",
+        "preview_description": "Your older brother Farid has offered his garage. Careful checks and small adjustments from furniture restoration give you an ordinary starting rank in QA."
+      }
+    },
+    "founder_16": {
+      "origin_id": "origin.rowan_kitchen_table_city",
+      "supporter": {
+        "id": "origin_supporter_ellis_webb",
+        "name": "Ellis Webb",
+        "relationship": "friend",
+        "birth_year": 1938
+      },
+      "strength": {
+        "skill": "writing",
+        "level": 1,
+        "label": "Tabletop journeys"
+      },
+      "opening": {
+        "title": "A city beyond the table",
+        "body": "January 1972. Delivering parcels taught me the streets. In the evenings, I drew maps with extra alleyways and described what my friends found when they chose a route. Eventually, the city grew beyond the kitchen table.\n\nEllis, who always took the least convenient turning, has offered me a garage. We found a used ICW workshop computer through the delivery depot. There’s an old-door desk and a cot by the wall.\n\nThe machine can’t hold all those streets yet. I can start with a small journey and see whether choosing a direction still feels like going somewhere."
+      },
+      "workshop": {
+        "title": "The turning nobody takes",
+        "body": "I found a route across your old map that avoids every street you told us about. I assume that means you’ll draw three more alleys.\n\nStart with one journey on the machine. I liked hearing what was round the corner; I didn’t need the whole city at once.\n\nThere’s a clear bit of wall if you want to pin up a map. Leave room for the door."
+      },
+      "first_release": {
+        "title": "An idea off the table",
+        "body": "{game_title} is released. I’d like a turn.\n\nI’m curious to see what you’ve made with the machine. If there’s a choice, you can probably guess which one I’ll try first.\n\nThe old map is still up. I’ve found another alley you missed."
+      },
+      "setback": {
+        "title": "A note at the wrong turning",
+        "body": "I heard there were faults in the game. I can come and try it again, if you want.\n\nOn the paper map I always chose the turning you hadn’t drawn yet. I’m willing to be equally inconvenient here.\n\nYou can tell me afterward whether that helped."
+      },
+      "move_out_plan": {
+        "title": "A new address",
+        "body": "You could start looking for a larger place now. I expect you already know three interesting routes to every possible address.\n\nCheck the everyday route too: what it costs, where you’ll work, and where you’ll sleep. Leave enough in the bank for the days when a plan takes a detour.\n\nThe garage is available while you decide. I’m not taking the map off the wall yet."
+      },
+      "archive": {
+        "title": "Ellis’s chosen route",
+        "body": "Ellis has drawn a winding line across an old map.\n\n“This was my way through. I know it wasn’t the one you expected. Thanks for telling me what was round those corners anyway. Leave an alley or two for the next visit.”"
+      },
+      "copy": {
+        "garage_description": "Your friend Ellis’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The used ICW workshop computer you and Ellis found through the delivery depot.",
+        "bike_description": "The one-wheeled bicycle from Ellis’s garage.",
+        "help_intro": "Your friend Ellis’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Ellis made room for the old-door desk and cot. Your friend cleared a patch of wall for the maps that had outgrown the kitchen table.",
+        "preview_description": "Your friend Ellis has offered a garage. Describing journeys through your homemade city gives you a little experience with game writing."
+      }
+    },
+    "founder_17": {
+      "origin_id": "origin.camila_regulars_table",
+      "supporter": {
+        "id": "origin_supporter_lucia_reyes",
+        "name": "Lucia Reyes",
+        "relationship": "friend",
+        "birth_year": 1933
+      },
+      "strength": {
+        "skill": "design",
+        "level": 1,
+        "label": "Café board games"
+      },
+      "opening": {
+        "title": "A different kind of regular",
+        "body": "January 1972. The board-game box lived beside my café counter. When a favourite lost too many pieces, I made a replacement and changed a few rules. The regulars asked me to leave it out.\n\nSelling the café was a big decision. Lucia, a friend who knew every table in the place, has offered me her garage while I try making games. We’ve found an ICW workshop computer, made a desk from an old door, and put a cot along the wall.\n\nI’ve kept the box and the names of the people who never let a doubtful rule pass. They’re already asking when they can come over."
+      },
+      "workshop": {
+        "title": "A table for the regulars",
+        "body": "Two of the café regulars asked whether the game is ready. I told them a garage does not come with the café’s opening hours.\n\nThe replacement board game worked because someone could sit down and join in. Keep that first turn in mind while you’re learning the machine.\n\nI’ll bring a pot of coffee when you want a tester. You’re allowed to sit down while somebody else makes it."
+      },
+      "first_release": {
+        "title": "A new reason to stop by",
+        "body": "{game_title} is out. The regulars have another thing of yours to form very firm opinions about.\n\nI’m glad you’ve got something to show them after all those quiet hours in the garage.\n\nShall I bring the coffee, or would you like one evening without a queue?"
+      },
+      "setback": {
+        "title": "When the rules meet people",
+        "body": "I heard there were problems in the game. Would you like me to try it before the regulars all arrive with opinions?\n\nI can follow the instructions without anyone leaning over to tell me the rule they remember differently. That alone would be a novelty.\n\nI’ll bring the coffee."
+      },
+      "move_out_plan": {
+        "title": "A place people can visit",
+        "body": "A bigger place is becoming possible. I’d like to see it with you, if only to stop you arranging imaginary tables before we’ve checked the rent.\n\nMake room in the budget for the bills after the move. You know from the café how much an ordinary month can ask of you.\n\nThere’s no need to rush out of the garage. The regulars can find you here until you’re ready."
+      },
+      "archive": {
+        "title": "A note from an old table",
+        "body": "A card from Lucia lies inside the café’s board-game box.\n\n“You changed a rule because a piece was missing, and we liked it better. Keep this box. It’s a useful reminder that people came back for something you made.”"
+      },
+      "copy": {
+        "garage_description": "Your friend Lucia’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The secondhand ICW workshop computer Lucia helped you find through a café regular.",
+        "bike_description": "The one-wheeled bicycle from Lucia’s garage.",
+        "help_intro": "Your friend Lucia’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Lucia cleared the garage for a desk and cot. Your friend made sure the old board-game box had a place beside the workbench.",
+        "preview_description": "Your friend Lucia has offered her garage. Adapting board games for café regulars gives you practical experience with game design."
+      }
+    },
+    "founder_18": {
+      "origin_id": "origin.noah_handmade_sign",
+      "supporter": {
+        "id": "origin_supporter_anika_singh",
+        "name": "Anika Singh",
+        "relationship": "aunt",
+        "birth_year": 1924
+      },
+      "strength": {
+        "skill": "art",
+        "level": 1,
+        "label": "Print layout"
+      },
+      "opening": {
+        "title": "The sign is ready",
+        "body": "January 1972. I put money aside each week at the print shop, borrowed electronics books, and asked the repair shop for unwanted parts. The equipment I put together wasn’t handsome, but it did begin to work.\n\nMy aunt Anika has offered me her garage. She helped me bring home a used ICW workshop computer, and we’ve set it on a desk made from an old door. There’s a cot tucked beside the workbench.\n\nI made the studio sign myself. The letters line up properly, the ink is dry, and now I need to make a game to go with it."
+      },
+      "workshop": {
+        "title": "A good place for the sign",
+        "body": "Your sign looks very smart. I’ve resisted putting it on the front gate until you decide whether you want visitors.\n\nHow are you getting on with the machine? The first game can be small. You learned a lot at the print shop by doing one page carefully, then trying the next.\n\nI kept the spoiled paper you brought over. There are enough sheets for quite a large flock of those little animals."
+      },
+      "first_release": {
+        "title": "A name on a finished game",
+        "body": "You’ve released {game_title}. Now the sign belongs to a studio with a game of its own.\n\nLet me see it when you have a moment. I’d like to know what you’ve been making at that desk.\n\nI’ve kept the little paper bird you left on the kitchen shelf."
+      },
+      "setback": {
+        "title": "Check the proof",
+        "body": "I heard there were faults in the release. Can you show me where it goes wrong?\n\nI’m still learning the controls, so you’ll have to be patient. At least you can be sure I won’t know the answer in advance.\n\nThe sign still looks very smart."
+      },
+      "move_out_plan": {
+        "title": "Take the sign with you",
+        "body": "A larger place is becoming a real option. Before you choose, write down the moving costs and what an ordinary month would need.\n\nYou’ve been careful with your savings. Keep that habit when an empty room makes every idea seem possible.\n\nThe sign can go wherever you go. For now, there’s still space in the garage while you look."
+      },
+      "archive": {
+        "title": "Anika’s folded note",
+        "body": "A small paper bird carries a note from Anika.\n\n“This one landed on the kitchen shelf. I’ve kept it because you made something cheerful from a spoiled sheet. There will be more good uses for the things that don’t go quite to plan.”"
+      },
+      "copy": {
+        "garage_description": "Your aunt Anika’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The used ICW workshop computer Anika helped you bring home from the repair shop.",
+        "bike_description": "The one-wheeled bicycle from Anika’s garage.",
+        "help_intro": "Your aunt Anika’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Anika cleared space for your desk and cot. Your aunt left the studio sign where you could see it from the workbench.",
+        "preview_description": "Your aunt Anika has offered her garage. Print-shop work gives you a little experience with layout and visual clarity as you learn to make games."
+      }
+    },
+    "founder_19": {
+      "origin_id": "origin.leila_one_small_scene",
+      "supporter": {
+        "id": "origin_supporter_dalia_haddad",
+        "name": "Dalia Haddad",
+        "relationship": "younger sister",
+        "birth_year": 1937
+      },
+      "strength": {
+        "skill": "writing",
+        "level": 1,
+        "label": "Film editing"
+      },
+      "opening": {
+        "title": "Let the audience choose",
+        "body": "January 1972. I spent years finding a story in boxes of documentary film. Sometimes I wondered what viewers would notice if they could decide where to look instead of following my next cut.\n\nMy younger sister Dalia has offered me her garage. A contact from the editing rooms found a used ICW workshop computer. We’ve put it on an old-door desk and made room for a cot.\n\nThe screen can barely suggest the places I have in mind. I’m willing to begin with one small scene, or one simple choice. I’d like to see what someone does when I stop deciding everything for them."
+      },
+      "workshop": {
+        "title": "Leave one choice open",
+        "body": "I put your postcards on the shelf. You can arrange the places in whatever order makes the least sense to anyone else.\n\nHow is the first idea going? You once showed me how much an audience could understand from two very ordinary shots. Perhaps the first game doesn’t need to say everything either.\n\nI’ll try it when you want someone who hasn’t seen the editing notes."
+      },
+      "first_release": {
+        "title": "Someone else has a turn",
+        "body": "{game_title} is out. I’d like to play it when you’re free.\n\nPlease don’t watch my expression quite as closely as you did at the documentary screenings. I’ll tell you what I think afterward.\n\nI’m curious about what you left out as well as what made it in."
+      },
+      "setback": {
+        "title": "Keep the rough cut",
+        "body": "I heard some problems reached the release. I can try it again while you watch, if that would help.\n\nI’ll tell you what I’m doing. You used to ask for that after the screenings, though I’m not sure my account ever matched your editing notes.\n\nWe can compare notes afterward."
+      },
+      "move_out_plan": {
+        "title": "A place with good light",
+        "body": "You’re ready to consider a bigger room. I can come and look, though I expect you’ll notice the light before the agent finishes naming the price.\n\nCheck the bills and the practical space first. Somewhere to work and somewhere to rest will matter on ordinary days as much as on inspired ones.\n\nThe garage can wait while you make up your mind. Your postcards aren’t in anybody’s way."
+      },
+      "archive": {
+        "title": "A postcard from Dalia",
+        "body": "An old postcard has a message from Dalia on the back.\n\n“You showed me the little doorway before the grand view. I’m still thinking about the doorway. Don’t assume the audience only remembers the part that took the most work.”"
+      },
+      "copy": {
+        "garage_description": "Your younger sister Dalia’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The used ICW workshop computer Dalia helped locate through an editing-room contact.",
+        "bike_description": "The one-wheeled bicycle from Dalia’s garage.",
+        "help_intro": "Your younger sister Dalia’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Dalia cleared her garage for the desk and cot. Your sister left a shelf for the postcards and notebooks that came with you.",
+        "preview_description": "Your younger sister Dalia has offered her garage. Shaping documentary stories gives you a little writing experience as you learn to leave choices to the player."
+      }
+    },
+    "founder_20": {
+      "origin_id": "origin.felix_troublesome_machines",
+      "supporter": {
+        "id": "origin_supporter_walter_pike",
+        "name": "Walter Pike",
+        "relationship": "former workmate",
+        "birth_year": 1921
+      },
+      "strength": {
+        "skill": "engineering",
+        "level": 1,
+        "label": "Toy mechanisms"
+      },
+      "opening": {
+        "title": "Trouble on purpose",
+        "body": "January 1972. I repaired wind-up trains and dolls that had stopped talking. The toys I remembered best had a contrary streak: an engine that reversed unexpectedly, or a robot determined to walk in circles.\n\nWalter, who used to work at the next bench, has offered me his garage. He helped find an ICW workshop computer through a parts supplier. We’ve made an old door into a desk, with a cot alongside it.\n\nI’d like to make a game about troublesome little machines. First I need to build one that misbehaves only when I mean it to. I’ve called the first experiment Ginger Snap."
+      },
+      "workshop": {
+        "title": "Ginger Snap’s first outing",
+        "body": "How is Ginger Snap behaving? I realise that may be the wrong question for a machine you want to cause trouble.\n\nGet one thing working before you give it six amusing ways to go wrong. We both remember the clockwork duck that needed its entire afternoon back.\n\nThere’s a spare parts tray on the shelf. Please keep the biscuits in a different tray."
+      },
+      "first_release": {
+        "title": "Out of the repair shop",
+        "body": "You’ve released {game_title}. After years of sending repaired toys back to their owners, you’ve sent out something you invented yourself.\n\nI’d like to see what happens when I press the buttons. You can trust me to press the one you weren’t expecting."
+      },
+      "setback": {
+        "title": "The wrong sort of mischief",
+        "body": "I heard there were faults in the game. Shall I come and try to make them happen again?\n\nAt the old bench, the difficult toys always behaved perfectly until their owners came back. We may have to invite an audience.\n\nI’ll bring the biscuits. They’ll stay out of the parts tray."
+      },
+      "move_out_plan": {
+        "title": "A bench of your own",
+        "body": "A bigger place is within reach. I can help you look, provided we check the bills before discussing how many little machines might fit.\n\nMake room in the plan for the things that are difficult to carry, and enough money for work after the move. An empty parts tray is no use just because it has a larger room around it.\n\nYou can take your time. Ginger Snap isn’t wearing out its welcome."
+      },
+      "archive": {
+        "title": "The parts tray note",
+        "body": "Walter has left a note under an old parts tray.\n\n“For the pieces you haven’t found a use for yet. Keep the drawing of the duck too. It was a ridiculous idea, but we learned quite a lot while it walked backward.”"
+      },
+      "copy": {
+        "garage_description": "Your former workmate Walter’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The ICW workshop computer Walter helped find through a toy-repair parts supplier.",
+        "bike_description": "The one-wheeled bicycle from Walter’s garage.",
+        "help_intro": "Your former workmate Walter’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Walter cleared the garage for your desk and cot. Your former workmate brought over a parts tray before you had unpacked the first box.",
+        "preview_description": "Your former workmate Walter has offered his garage. Repairing toy mechanisms gives you a practical engineering start for your own troublesome inventions."
+      }
+    },
+    "founder_21": {
+      "origin_id": "origin.imani_after_the_festival",
+      "supporter": {
+        "id": "origin_supporter_grace_porter",
+        "name": "Grace Porter",
+        "relationship": "friend",
+        "birth_year": 1936
+      },
+      "strength": {
+        "skill": "qa",
+        "level": 1,
+        "label": "Event run-throughs"
+      },
+      "opening": {
+        "title": "After the chairs went back",
+        "body": "January 1972. After the last festival, a few of us stayed behind talking about a game we might make. Everyone had work on Monday. I kept thinking about it long after the borrowed chairs went back.\n\nGrace, who helped with the stalls, has offered me her garage. A festival equipment contact found an ICW workshop computer. We’ve set it on an old-door desk, with a cot in the corner.\n\nI know how to check a plan before people depend on it. Learning the machine will be another matter. For now, I’ll begin with one small game and leave room for the things I haven’t thought of."
+      },
+      "workshop": {
+        "title": "No chairs to count",
+        "body": "I almost asked you to check a delivery this morning. Then I remembered you’ve finally got a project that doesn’t require feeding a band.\n\nHow is the first game going? You used to walk through the festival plan as if you’d never seen the site before. That might be a useful way to try what you’re making.\n\nI put the herb cups near the light. Only one of them has a crack that worries me."
+      },
+      "first_release": {
+        "title": "Your own name on the programme",
+        "body": "{game_title} is released. This time you weren’t just the person making sure everyone else’s work arrived on time.\n\nI hope you’re enjoying that. You’ve spent enough evenings helping other people reach their opening day.\n\nLet me try it when you’re ready. Afterward, we can sit down without having to count the chairs before we go home."
+      },
+      "setback": {
+        "title": "The part the checklist missed",
+        "body": "I heard about the faults in the game. Would an extra pair of hands help?\n\nI can try it from the beginning and tell you where I get stuck. You used to walk me through the festival site that way, before anyone arrived.\n\nNo chairs to borrow this time. That’s one thing already settled."
+      },
+      "move_out_plan": {
+        "title": "Room for the next plan",
+        "body": "You’re ready to look at a larger place. I expect you already have a list, and a second list of things the first list might have missed.\n\nMake sure the bills leave enough money for an ordinary month of work. A good studio needs time as well as floor space.\n\nThe garage is yours while you decide. I’ll help measure up, and you can keep charge of the tea."
+      },
+      "archive": {
+        "title": "The returned-chair list",
+        "body": "Grace has written on the back of an old festival checklist.\n\n“All the chairs came back. Everyone ate. You’re allowed to put the list down now. The idea we talked about afterward deserves a page of its own.”"
+      },
+      "copy": {
+        "garage_description": "Your friend Grace’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The ICW workshop computer Grace helped locate through a festival equipment contact.",
+        "bike_description": "The one-wheeled bicycle from Grace’s garage.",
+        "help_intro": "Your friend Grace’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Grace cleared room for the desk and cot, and found a bright shelf for your herbs. Your friend wanted this project to have some space of its own.",
+        "preview_description": "Your friend Grace has offered her garage. Years of checking festival plans and running through practical problems give you an ordinary starting rank in QA."
+      }
+    },
+    "founder_22": {
+      "origin_id": "origin.kit_curious_visitors",
+      "supporter": {
+        "id": "origin_supporter_nora_banks",
+        "name": "Nora Banks",
+        "relationship": "friend",
+        "birth_year": 1941
+      },
+      "strength": {
+        "skill": "design",
+        "level": 1,
+        "label": "Interactive displays"
+      },
+      "opening": {
+        "title": "A worthwhile distraction",
+        "body": "January 1972. I made an aquarium feeding display with movable fish and little doors to open. Children kept coming back. Adults did too. The director called it a distraction, which made me rather fond of it.\n\nNora, a friend from the aquarium, has offered me her garage. We found an ICW workshop computer through a maintenance contact, set up an old-door desk, and made room for a cot.\n\nJo still sends drawings of improbable fish from the other end of the country. I’ve pinned one beside the desk. I’d like to make another little world people want to poke about in, starting with what this machine can manage."
+      },
+      "workshop": {
+        "title": "One more door to open",
+        "body": "I found another visitor trying every little door on the old display. Nobody seems to have tired of the alleged distraction.\n\nHow is your first idea going? Start with one thing that answers when someone touches a control. You can add the entire improbable ocean later.\n\nJo’s latest drawing arrived. I’ve left it by the desk. I’m reasonably sure that fish couldn’t turn a corner."
+      },
+      "first_release": {
+        "title": "Visitors of your own",
+        "body": "{game_title} is out. I’d like a turn.\n\nJo will want to hear about it too. I expect there’ll be a drawing in the reply, whether or not the game has fish in it.\n\nIt’s good having something of your own to show people."
+      },
+      "setback": {
+        "title": "When a little door sticks",
+        "body": "I heard there were problems in the game. I can come and try it again, if you’d like.\n\nAt the aquarium, people always found a way to use the display that neither of us had considered. The caretaker was particularly inventive.\n\nI’ll leave Jo’s latest fish beside the desk. It may be the least plausible one yet."
+      },
+      "move_out_plan": {
+        "title": "Space for another little world",
+        "body": "You could begin looking for a larger place now. I’d like to come along, if you want company.\n\nCheck the bills, the light, and where you’d put the ordinary things before you start filling the room with imaginary creatures. Leave a place for Jo’s letters too.\n\nThere’s time to choose. The garage has room for you and at least a few more unlikely fish."
+      },
+      "archive": {
+        "title": "Nora’s visitor count",
+        "body": "A scrap of paper from Nora records visitors returning to the aquarium display.\n\n“Three children, two parents, and the caretaker had another go. That’s today alone. If this is a distraction, I think you should make another one.”"
+      },
+      "copy": {
+        "garage_description": "Your friend Nora’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The used ICW workshop computer you and Nora found through aquarium maintenance.",
+        "bike_description": "The one-wheeled bicycle from Nora’s garage.",
+        "help_intro": "Your friend Nora’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Nora made room for your desk and cot. Your friend kept a clear patch above the workbench for Jo’s fish drawings.",
+        "preview_description": "Your friend Nora has offered her garage. Making hands-on aquarium displays gives you a little design experience as you build a new sort of curious little world."
+      }
+    },
+    "founder_23": {
+      "origin_id": "origin.gabriel_begin_again",
+      "supporter": {
+        "id": "origin_supporter_helen_walsh",
+        "name": "Helen Walsh",
+        "relationship": "friend",
+        "birth_year": 1925
+      },
+      "strength": {
+        "skill": "design",
+        "level": 1,
+        "label": "Teaching new learners"
+      },
+      "opening": {
+        "title": "Homework of my own",
+        "body": "January 1972. I teach evening classes for people who worry they’ve left it too late to begin again. I know something about that worry. Living openly as a man in my thirties meant learning to introduce myself all over again.\n\nMy students have taken an interest in my unfinished game. Helen, a friend who helps run the classes, has offered me her garage. A retired ICW workshop computer sits on an old-door desk, with a cot beside the workbench.\n\nI want to make a challenge that lets people learn without feeling foolish. The students are delighted that, for once, they can ask whether I’ve done my homework."
+      },
+      "workshop": {
+        "title": "The tutor’s first exercise",
+        "body": "Your students asked whether you’ve made any progress. I suggested giving the tutor the same patience he usually gives them. They considered this for a surprisingly long time.\n\nStart with an exercise someone can understand, then watch where they get stuck. You’ve helped enough nervous beginners to know a first attempt needs room to breathe.\n\nThere’s tea in the kitchen if your own homework becomes too absorbing."
+      },
+      "first_release": {
+        "title": "Something finished to bring to class",
+        "body": "You’ve released {game_title}. The class will be pleased to hear you’ve finished your game.\n\nI’d like to try it before anyone starts setting you the next assignment. I suspect they’ve been preparing one.\n\nShall I bring it up at the next class, or would you like to tell them yourself?"
+      },
+      "setback": {
+        "title": "A difficult first attempt",
+        "body": "I heard some faults reached the release. Would it help to have someone try it from the beginning?\n\nI’ll ask when I don’t understand a control. You’ve spent enough evenings persuading the class that this is allowed.\n\nWe can stop for tea whenever you like."
+      },
+      "move_out_plan": {
+        "title": "Room to keep learning",
+        "body": "A bigger place is becoming possible. There’s a nice change in being able to ask what the next step needs rather than whether you should have started.\n\nCheck the rent and the everyday bills, and leave enough room in the plan for work that takes longer than expected.\n\nI’ll help you look. The garage isn’t going anywhere while you decide, and neither is the kettle."
+      },
+      "archive": {
+        "title": "Helen’s homework note",
+        "body": "An old class handout carries a note from Helen.\n\n“You told someone tonight that an unfinished attempt was a place to begin. I thought you might need to hear it about your own work as well. Now go and do your homework.”"
+      },
+      "copy": {
+        "garage_description": "Your friend Helen’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The retired ICW workshop computer Helen helped arrange through the evening-class equipment contacts.",
+        "bike_description": "The one-wheeled bicycle from Helen’s garage.",
+        "help_intro": "Your friend Helen’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Helen cleared the garage for your desk and cot. Your friend put the kettle within easy reach of your first homework session.",
+        "preview_description": "Your friend Helen has offered her garage. Helping adult learners tackle unfamiliar challenges gives you a little experience with clear, approachable game design."
+      }
+    },
+    "founder_24": {
+      "origin_id": "origin.tessa_rainy_expedition",
+      "supporter": {
+        "id": "origin_supporter_moira_ward",
+        "name": "Moira Ward",
+        "relationship": "cousin",
+        "birth_year": 1938
+      },
+      "strength": {
+        "skill": "qa",
+        "level": 1,
+        "label": "Field testing"
+      },
+      "opening": {
+        "title": "The expedition indoors",
+        "body": "January 1972. I tested tents and packs, then filled the margins of my field notes with journeys I hadn’t taken. During one very wet weekend, I turned a journey into a game for the friends stuck indoors with me. They wanted another before the rain stopped.\n\nMy cousin Moira has offered me her garage. We found an ICW workshop computer through an equipment designer I know. It sits on an old-door desk, with a cot by the wall.\n\nI’ve brought the notes and a smooth stone from that walk. I’d like to put one of those expeditions on the screen eventually. For now, I’ll start with a small game. I’m used to checking what the equipment can carry."
+      },
+      "workshop": {
+        "title": "A dry run",
+        "body": "I found your stone while clearing the desk. I’ve put it back; I assumed this one had a journey attached to it.\n\nHow is the machine behaving? Try the smallest version of the trip before packing every idea into it. You wouldn’t take an untested tent into bad weather just because it looked good folded up.\n\nI’ll be a willing traveller when you want somebody to try the route."
+      },
+      "first_release": {
+        "title": "A turn at the controls",
+        "body": "{game_title} is released. I’d like a turn when you’ve got a moment.\n\nYou’ll have to explain the controls; I’ve only heard about it from the other side of the garage door.\n\nAfterward, we could go for a walk. I promise you won’t have to write a report on the equipment."
+      },
+      "setback": {
+        "title": "Notes from the field",
+        "body": "I heard there were faults in the release. I can try it and tell you what happens, if that would help.\n\nYou’ll have to show me the controls first. I’m more use testing a tent, but I’m willing to learn.\n\nThere’s a walk on offer afterward. The weather looks a little better than last time."
+      },
+      "move_out_plan": {
+        "title": "The next base",
+        "body": "A larger place is within reach. Before choosing one, work out what you need to carry over and what it will cost to stay there.\n\nCheck the roof and the windows. I refuse to listen to an equipment tester complain about a leak she could have spotted on the first visit.\n\nYou have time to look. The garage can remain your base until the next place makes sense."
+      },
+      "archive": {
+        "title": "Moira’s route note",
+        "body": "A note from Moira is folded around a small route sketch.\n\n“You drew this while we waited for the rain to stop. We were still playing when the sun came out. Keep it with the stone so you remember both parts of the weekend.”"
+      },
+      "copy": {
+        "garage_description": "Your cousin Moira’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The used ICW workshop computer Moira helped you find through an equipment-design contact.",
+        "bike_description": "The one-wheeled bicycle from Moira’s garage.",
+        "help_intro": "Your cousin Moira’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Moira cleared room for the desk and cot. Your cousin left your field notes and the stone from the rainy expedition together on the shelf.",
+        "preview_description": "Your cousin Moira has offered her garage. Testing outdoor equipment gives you practical QA experience as you try putting a small expedition on a screen."
+      }
+    },
+    "founder_25": {
+      "origin_id": "origin.drew_after_closing",
+      "supporter": {
+        "id": "origin_supporter_evelyn_kim",
+        "name": "Evelyn Kim",
+        "relationship": "older sister",
+        "birth_year": 1927
+      },
+      "strength": {
+        "skill": "design",
+        "level": 1,
+        "label": "After-hours games"
+      },
+      "opening": {
+        "title": "After the supper rush",
+        "body": "January 1972. I ran restaurant shifts where something was always broken and dinner still had to reach the tables. After closing, we made up games for the staff. I also borrowed an electronics kit and stayed up later than I should have.\n\nSaving enough to leave took years. My older sister Evelyn has offered me her garage, with a cot, an old-door desk, and a used ICW workshop computer we found through a restaurant supplier.\n\nMei says I still glance at the clock when the supper rush would begin. I’m getting used to the quiet. I’d like to fill it with a small game, and eventually characters as awkward and warm as the people I worked with."
+      },
+      "workshop": {
+        "title": "There is no dinner service",
+        "body": "I heard you moving around at the old supper-rush time. You don’t have to check whether we’ve run out of clean bowls.\n\nHow is the first game going? The staff used to stay after a long shift to play the little things you made up. There’s something useful to begin with there.\n\nMei left a note about the noodles. I’m staying out of that discussion until someone offers me a taste."
+      },
+      "first_release": {
+        "title": "Something after closing",
+        "body": "You’ve released {game_title}. All those years of saving have led to something with your own name on it.\n\nI’d like to play when you’ve had a rest. You don’t have to turn the occasion into another shift looking after everyone else.\n\nMei and I can manage supper. You can tell us how the game went, provided you stay out of the kitchen long enough to finish the story."
+      },
+      "setback": {
+        "title": "After a difficult service",
+        "body": "I heard there were problems in the release. Do you want me to try it with you?\n\nI can follow the instructions, and Mei can have a turn afterward. Between us we should give you a fair account of where we get stuck.\n\nSupper is taken care of. You don’t need to come and check."
+      },
+      "move_out_plan": {
+        "title": "A quieter place of your own",
+        "body": "You’re able to think about a bigger place now. I’m glad those years of saving have given you another choice.\n\nAdd up the rent and bills before deciding how much room you need. Take Mei to look with you, and make sure there’s somewhere comfortable to stop working as well as somewhere to begin.\n\nYou can stay here while you decide. Nobody is waiting for you to clear the table."
+      },
+      "archive": {
+        "title": "Evelyn’s kitchen note",
+        "body": "A note from Evelyn has been kept with an old restaurant order pad.\n\n“Supper is ready. It has all reached the table without your supervision. Bring your notebook if you must, but leave a little room in the evening for being off duty.”"
+      },
+      "copy": {
+        "garage_description": "Your older sister Evelyn’s garage, with an old-door desk and a cot beside the workbench.",
+        "first_computer_description": "The used ICW workshop computer Evelyn helped you find through a restaurant supplier.",
+        "bike_description": "The one-wheeled bicycle from Evelyn’s garage.",
+        "help_intro": "Your older sister Evelyn’s garage is home for now. There’s room to make games, learn the equipment, and rest between working days.",
+        "hospitality_line": "Evelyn made room for a desk and cot. Your sister wanted the garage to be somewhere you could work without another supper rush beginning around you.",
+        "preview_description": "Your older sister Evelyn has offered her garage. Inventing games for restaurant staff after closing gives you a little design experience for your own first release."
+      }
+    }
+  }
+}

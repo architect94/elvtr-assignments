@@ -1,0 +1,298 @@
+[
+  {
+    "at": "2026-11-02T01:40:05.078Z",
+    "msg": "EOG Opening-era Work Crew run 20261102T0140 against http://127.0.0.1:3100"
+  },
+  {
+    "at": "2026-11-02T01:40:05.236Z",
+    "msg": "Paperclip health: ok"
+  },
+  {
+    "at": "2026-11-02T01:40:05.836Z",
+    "msg": "Stage 1 · Research: XAL-222 assigned to Historical Researcher"
+  },
+  {
+    "at": "2026-11-02T01:41:30.291Z",
+    "msg": "Stage 1 · Research: output accepted (document), 6 sourced work types"
+  },
+  {
+    "at": "2026-11-02T01:41:30.448Z",
+    "msg": "Stage 2 · Economy design: XAL-223 assigned to Economy & Balance Analyst"
+  },
+  {
+    "at": "2026-11-02T01:43:26.381Z",
+    "msg": "Stage 2 · Economy design: output accepted (document), 5 contract briefs"
+  },
+  {
+    "at": "2026-11-02T01:43:26.602Z",
+    "msg": "Stage 3 · Editorial review: XAL-224 assigned to Editor (Content & UI)"
+  },
+  {
+    "at": "2026-11-02T01:43:53.593Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (ACP agent reported a terminal access failure.\nFailed to authenticate: OAuth token revoked. Please log in again or contac)"
+  },
+  {
+    "at": "2026-11-02T01:44:20.973Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (ACP agent reported a terminal access failure.\nFailed to authenticate: OAuth token revoked. Please log in again or contac)"
+  },
+  {
+    "at": "2026-11-02T01:44:51.468Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (ACP agent reported a terminal access failure.\nFailed to authenticate: OAuth token revoked. Please log in again or contac)"
+  },
+  {
+    "at": "2026-11-02T01:45:19.540Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (ACP agent reported a terminal access failure.\nFailed to authenticate: OAuth token revoked. Please log in again or contac)"
+  },
+  {
+    "at": "2026-11-02T01:45:50.333Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (ACP agent reported a terminal access failure.\nFailed to authenticate: OAuth token revoked. Please log in again or contac)"
+  },
+  {
+    "at": "2026-11-02T01:46:17.913Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (ACP agent reported a terminal access failure.\nFailed to authenticate: OAuth token revoked. Please log in again or contac)"
+  },
+  {
+    "at": "2026-11-02T01:46:46.139Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (ACP agent reported a terminal access failure.\nFailed to authenticate: OAuth token revoked. Please log in again or contac)"
+  },
+  {
+    "at": "2026-11-02T01:47:13.526Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (ACP agent reported a terminal access failure.\nFailed to authenticate: OAuth token revoked. Please log in again or contac)"
+  },
+  {
+    "at": "2026-11-02T01:47:41.551Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (ACP agent reported a terminal access failure.\nFailed to authenticate: OAuth token revoked. Please log in again or contac)"
+  },
+  {
+    "at": "2026-11-02T01:47:41.552Z",
+    "msg": "Stage 3 · Editorial review: no live run; re-arming the assignment"
+  },
+  {
+    "at": "2026-11-02T01:48:10.096Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:48:37.345Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:49:04.015Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:49:31.447Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:49:59.730Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:50:28.916Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:50:58.955Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:51:31.679Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:51:57.894Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:51:57.895Z",
+    "msg": "Stage 3 · Editorial review: no live run; re-arming the assignment"
+  },
+  {
+    "at": "2026-11-02T01:52:24.164Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:52:53.254Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:53:22.934Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:53:49.182Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:54:17.859Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:54:45.864Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:55:16.118Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:55:44.567Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:56:14.991Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:56:14.992Z",
+    "msg": "Stage 3 · Editorial review: no live run; re-arming the assignment"
+  },
+  {
+    "at": "2026-11-02T01:56:43.693Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:57:13.856Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:57:42.382Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:58:12.910Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:58:41.218Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:59:08.093Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T01:59:37.650Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:00:03.783Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:00:34.386Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:00:34.387Z",
+    "msg": "Stage 3 · Editorial review: no live run; re-arming the assignment"
+  },
+  {
+    "at": "2026-11-02T02:01:02.005Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:01:30.113Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:01:58.289Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:02:29.353Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:02:54.788Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:03:23.309Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:03:53.816Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:04:21.172Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:04:51.236Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:04:51.238Z",
+    "msg": "Stage 3 · Editorial review: no live run; re-arming the assignment"
+  },
+  {
+    "at": "2026-11-02T02:05:21.326Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:05:47.756Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:06:16.002Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:06:44.704Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:07:13.879Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:07:42.777Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:08:11.421Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:08:37.886Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:09:09.606Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:09:09.607Z",
+    "msg": "Stage 3 · Editorial review: no live run; re-arming the assignment"
+  },
+  {
+    "at": "2026-11-02T02:09:39.435Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:10:07.707Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:10:39.657Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:11:08.937Z",
+    "msg": "Stage 3 · Editorial review: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-02T02:11:59.930Z",
+    "msg": "Stage 3 · Editorial review: output accepted (document), verdict ACCEPT_WITH_CHANGES, 7 findings, 5 final briefs"
+  },
+  {
+    "at": "2026-11-02T02:11:59.944Z",
+    "msg": "Done. Editor verdict ACCEPT_WITH_CHANGES. 5 briefs written to output/freelance_briefs_opening_era.json"
+  },
+  {
+    "at": "2026-11-02T02:11:59.950Z",
+    "msg": "Economy check: 5 briefs open before 1972-01-01; paid work could cover up to 115% of Nov–Dec garage rent"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "eog-opening-era-content-pipeline",
+  "version": "1.0.0",
+  "description": "Evolution of Gaming, ELVTR Assignment #4: retrieve the game's design docs, generate three loader-ready content files, validate, critic, load.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node eog_content_pipeline.mjs",
+    "resume": "node eog_content_pipeline.mjs --resume",
+    "mock": "node test/mock_paperclip.mjs",
+    "test": "node test/run_mock_test.mjs"
+  },
+  "dependencies": {}
+}
