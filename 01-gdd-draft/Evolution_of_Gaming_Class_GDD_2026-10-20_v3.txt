@@ -1,0 +1,105 @@
+Evolution of Gaming
+
+First Draft Game Design Document
+
+Zach Sutterfield | October 20, 2026
+
+1 Executive Summary
+
+Evolution of Gaming is a single-player studio management game about building a game company from a garage in the early 1970s. The player chooses what to make, manages the work and money needed to finish it, and learns from each release. The studio’s contribution to gaming history is the backbone of the design: influential releases can change demand and inspire rival decisions. The first release will establish this connection within a bounded early-industry slice.
+
+The player experience
+
+The game is intended for players who enjoy creative management, gradual growth, and gaming history. Its central loop is to plan a game, develop and polish it, release it, read the results, and recover or reinvest. A promising idea still needs time and enough money to reach release. A disappointing game can become a lesson rather than an immediate ending.
+
+Soft, hand-drawn anime-inspired rooms, readable menus, and calm lo-fi music will give the studio a welcoming atmosphere. Equipment, characters using their desks, and the growing catalog will make progress visible. The tone will celebrate success, explain setbacks through clear causes and available choices, and close a failed run respectfully. Accessible management will keep meaningful consequences without adding crisis complexity for its own sake. Android and PC are tandem targets, with touch and mouse controls considered together.
+
+The class release
+
+The capstone will build on an existing Godot project. The first-release target is a complete garage-to-apartment loop: game production, reviews and sales, bills and finite recovery, equipment upgrades, a usable move, one employee, saved progress, and an early-industry slice that establishes the studio’s connection to gaming history.
+
+Success in the class slice means funding and moving into a usable apartment, then releasing a game from that workspace. A short retrospective will celebrate the studio’s progress, with the option to continue the content available in the build. This milestone does not impose a hit-game quota or define the ending of the full game.
+
+The loss condition is studio closure when permitted recovery cannot cover currently due obligations. A studio summary will preserve what the player built. They can begin another run or deliberately load an earlier manual save as a separate continuation; the completed legacy remains archived. Exact prices, pacing, and economic thresholds remain balancing work.
+
+2 Game Mechanics
+
+Plan and produce
+
+The player names the company and begins with the founder and early equipment. For each game, they choose its name, topic, genre, platform, and development focus. The planning screen will show required work, expected production costs, upcoming bills, and a dated cash forecast. Forecast sales will remain separate from cash actually received.
+
+Each focus-slider group must total 100 percent before production begins. The player allocates focus manually; there is no auto-balance button. Focus directs future effort, while skills and usable equipment affect contributions. Required production work remains separate from optional emphasis, so zero focus in a category cannot prevent mandatory completion.
+
+During development, progress and quality feedback will show finished work and remaining problems. A prelaunch review will estimate the time and cost of further work. The player can polish more or release a completed game sooner to protect cash. A smaller project takes less work but offers lower sales potential. Reading or dismissing the review will not itself advance time or charge money.
+
+Release and learn
+
+At release, Launch Quality will be shown as a percentage derived from development results. Independent critics will review the game later and score it out of ten. These are different measures: releasing a completed game does not guarantee a favorable review or a profit. Sales reports will show receipts, deductions, and the resulting cash change rather than treating promised or forecast sales as earned income.
+
+Industry influence connects releases to history. Era-appropriate technology and market conditions define the opportunities. For example, an influential game may raise interest in its genre, changing later sales prospects and prompting a rival to develop a related game. That rival must still spend development time and resources. The chain is release, audience response, market influence or rival decision, then a subsequent outcome. Circuit Courier, the in-game publication, and the studio timeline will credit observed influence. Influence is bounded and not guaranteed: one hit neither dominates the market forever nor unlocks future technology early. Rival successes and broader events can also change demand. A small set of genres, rivals, and events will demonstrate this system.
+
+Recover and grow
+
+Bills and loan obligations continue when sales disappoint. A cash crisis pauses simulation for a decision. Recovery is finite, retains repayment obligations, and must cover what is currently due. The recovery screen will also forecast cash through the chosen rebuilding job’s payday, including bills due before then, and warn if another shortfall is projected. Bills will not be secretly deferred. Jobs take in-game time and pay only on completion; neither an offer nor a forecast guarantees survival.
+
+The player reinvests in equipment and prepares for the apartment move. The move must be funded and leave a usable founder setup, preserving the company, catalog, unfinished sales, and obligations. Moving cannot erase debt or bypass due bills. A first employee also needs an equipped workstation and real working capacity; hiring alone does not create productive space.
+
+Time controls and reports will use one simulation clock. Required decisions keep it paused; closing one report will not override another pause. Save/load will preserve finances, projects, location, and unresolved decisions, returning the player to a paused state. The apartment release triggers the class milestone summary, while unrecoverable obligations trigger closure.
+
+3 AI Architecture
+
+AI will assist development, not run inside the game. Six named development agents will support code, content, assets, and tests. I will retain final approval of design, scope, spending, and release decisions. Gameplay uses conventional logic and authored data; players need no AI account, API key, or paid model access.
+
+CEO Agent
+
+The CEO Agent will coordinate priorities, bounded assignments, dependencies, budgets, reviews, and escalations under my direction. It cannot independently expand scope, authorize purchases, or release the game. This is a development role, separate from the in-game CEO and succession system.
+
+Studio Systems Architect
+
+This agent will connect production, time, money, equipment, progression, and saves. It will define small implementation tasks and check that systems agree on the same state. Player benefit: a bill, game release, equipment purchase, or move will have consistent consequences instead of different menus reporting different results.
+
+Industry Evolution Agent
+
+This agent will research gaming history and prepare verified platform, event, and market data, separating historical references from fictional studio content. It will help implement the bounded influence chain through conventional game rules: a release can affect demand and rival choices, and the timeline records what followed. Player benefit: the studio can participate in and influence gaming history, not just watch dated events pass. The initial content set will be small enough to test those causes and outcomes.
+
+Character Integration Agent
+
+This agent will build reusable interaction rules for characters, furniture, and rooms, including walking, turning, sitting, and using equipment. Player benefit: the founder and first employee will occupy and use their workspace consistently, making working capacity visible and helping the apartment feel like a real progression step.
+
+Licensed Asset Curator
+
+This agent will select compatible artwork and audio, reuse approved assets first, and record sources, licenses, and required attribution. Player benefit: the rooms, hardware, characters, and music will share a coherent visual and audio direction. Assets with unresolved usage rights will not be treated as ready to ship.
+
+Studio Loop QA
+
+This agent will test the complete loop and its failure cases, including repeated button presses, due bills, project completion, moving, and saving during a paused decision. Player benefit: reliable results and preserved progress. Reports will separate passing, failing, and untested behavior, with reproducible steps for failures.
+
+Task specific subagents
+
+The five specialist leads may create temporary subagents as tasks require, coordinated by the CEO Agent: gameplay programming, systems and economy design, UI/UX, technical art and animation, audio, or QA and build validation. Each assignment specifies its objective, inputs, deliverable, acceptance checks, and budget, and ends when completed. This is an on-demand workflow, not a permanent large team.
+
+Agents receive relevant excerpts and files, not the entire master design. One integration owner combines reviewed changes; agents must not edit the same files simultaneously. Handoffs identify source versions, changes, checks, and open questions. All output requires review and testing.
+
+4 Technical Strategy
+
+Implementation and scope
+
+Godot will provide the existing project foundation for Android and PC. The first release will prioritize one playable studio loop over the complete master design. Gameplay will execute locally without runtime language-model calls, live AI conversations, or per-session token spending. Cross-platform behavior is a test requirement, not a completed certification.
+
+The main constraint is semester-sized development time combined with two control targets. Shared game rules and reusable room interactions will reduce duplicated work. Small, reviewable changes, Git version control, backups, and repeatable build checks will make integration safer. Interface checks must cover both touch and mouse input, readable text, and clear confirmation of consequential actions.
+
+Deeper research and engine development are stretch goals only after the core loop works. Manufacturing, conventions, century-scale progression, longevity, and succession belong to the wider roadmap rather than the November commitment. Family and home-life systems are outside this first release. If time is tight, optional breadth will be deferred before weakening the core production, financial, historical influence, progression, and save/load rules.
+
+AI usage and cost control
+
+The initial planning ceiling is 40,000 input tokens and 10,000 output tokens per bounded development task, across participating agents, helpers, and retries. The ceiling is shared, not multiplied per agent. These are estimates to validate against actual usage, not measured consumption, a total-project budget, a subscription allowance, or a guarantee of completion. A task that cannot fit will be narrowed or split before continuing.
+
+Direct API workflows will record usage and respect approved spending, rate, and context limits. Chat subscriptions will not be counted as API credit. Image, audio, and other media generation will have separate budgets. Credentials will remain outside the game and repository. Relevant excerpts, concise handoffs, and reuse of approved assets will limit repeated work.
+
+Acceptance checks and risks
+
+The core acceptance run will create a studio, allocate valid focus, release a game, distinguish Launch Quality from later critics, receive sales, settle bills, fund a usable apartment move, and release there. It must show the milestone summary and allow continuation. A separate hire check will require an equipped workstation.
+
+A controlled influence test will trace a qualifying release through audience response, changed demand or a rival decision, and a dated outcome with accurate attribution. It will verify that a rival cannot release instantly and an ordinary release need not cause influence. Failure tests will check finite recovery, completion-only job pay, and closure when due obligations remain uncovered. Save/reload must preserve money, projects, location, influence records, and pending decisions without duplicate effects. PC and Android results will be recorded as passed, failed, or untested.
+
+The largest risks are scope growth, an economy that traps players after moving, and inconsistent interaction or UI behavior across platforms. Playtests will check whether players understand their costs, can explain a release result, and want to make another game. Balance changes will be tested against a modest rebuilding route; unresolved failures will remain visible rather than being described as finished features.
