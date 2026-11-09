@@ -1,0 +1,90 @@
+[
+  {
+    "at": "2026-11-08T02:21:30.816Z",
+    "msg": "EOG Opening-era Content Pipeline run 20261107T0251 against http://127.0.0.1:3100 (resume)"
+  },
+  {
+    "at": "2026-11-08T02:21:30.866Z",
+    "msg": "Retrieve: 6 sources pinned with hashes; 5 existing briefs; 25 founder profiles; 3 early platforms"
+  },
+  {
+    "at": "2026-11-08T02:21:31.053Z",
+    "msg": "Paperclip health: ok"
+  },
+  {
+    "at": "2026-11-08T02:21:31.084Z",
+    "msg": "Stage 1 · Research: reusing finished output from issue XAL-227"
+  },
+  {
+    "at": "2026-11-08T02:21:31.085Z",
+    "msg": "Stage 2 · Write: reusing finished output from issue XAL-228"
+  },
+  {
+    "at": "2026-11-08T02:21:31.245Z",
+    "msg": "Stage 3 · Critic: XAL-229 assigned to Editor (Content & UI)"
+  },
+  {
+    "at": "2026-11-08T02:21:59.904Z",
+    "msg": "Stage 3 · Critic: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-08T02:22:28.621Z",
+    "msg": "Stage 3 · Critic: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-08T02:22:56.232Z",
+    "msg": "Stage 3 · Critic: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-08T02:23:25.649Z",
+    "msg": "Stage 3 · Critic: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-08T02:23:52.235Z",
+    "msg": "Stage 3 · Critic: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-08T02:24:23.143Z",
+    "msg": "Stage 3 · Critic: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-08T02:24:49.857Z",
+    "msg": "Stage 3 · Critic: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-08T02:25:16.717Z",
+    "msg": "Stage 3 · Critic: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-08T02:25:45.659Z",
+    "msg": "Stage 3 · Critic: agent run failed (Reconnect or validate the selected AI account)"
+  },
+  {
+    "at": "2026-11-08T02:25:45.660Z",
+    "msg": "Stage 3 · Critic: no live run; re-arming the assignment"
+  },
+  {
+    "at": "2026-11-08T02:28:01.434Z",
+    "msg": "Stage 3 · Critic: output read with a repair (raw line breaks or tabs inside strings were escaped)"
+  },
+  {
+    "at": "2026-11-08T02:28:01.453Z",
+    "msg": "Stage 3 · Critic: valid output received (document), verdict ACCEPT (ACCEPT/ACCEPT/ACCEPT), 7 findings"
+  },
+  {
+    "at": "2026-11-08T02:28:01.511Z",
+    "msg": "Three files assembled and hashed (output/files, SHA256SUMS.txt)"
+  },
+  {
+    "at": "2026-11-08T02:28:03.005Z",
+    "msg": "Stage 4 · Load: XAL-230 assigned to Build & Release Technician"
+  },
+  {
+    "at": "2026-11-08T02:40:58.195Z",
+    "msg": "Stage 4 · Load: valid output received (document), 6386628: test_garage_earned_routes 637/0 exit 0, test_founder_origins ?/? exit null, test_garage_story_closure ?/? exit null, audit_founder_openings 766/159 exit 1"
+  },
+  {
+    "at": "2026-11-08T02:40:58.207Z",
+    "msg": "Load check failed on test_founder_origins, test_garage_story_closure, audit_founder_openings; files kept in output/files, not approved"
+  }
+]

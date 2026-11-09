@@ -1,0 +1,269 @@
+{
+  "game": "Evolution of Gaming",
+  "assignment": 4,
+  "run_id": "20261107T0251",
+  "finished_at": "2026-11-08T02:40:58.202Z",
+  "checkout": "C:\\Users\\azsut\\.paperclip\\instances\\default\\projects\\eebc9bf8-78c6-4fcf-bf10-1ba0b3e38923\\8cb2519e-5324-45fc-b4d8-f48aac87d94d\\evolution-of-gaming",
+  "decisions": {
+    "overhead_cents_per_week": 12000,
+    "crisis_vs_ordinary": "amend-table-g",
+    "first_cabinet_beat": "cut",
+    "founder_openings": [
+      "founder_01",
+      "founder_02",
+      "founder_03",
+      "founder_04",
+      "founder_05",
+      "founder_06"
+    ],
+    "decided_by": "Zach, 2026-11-04 00:10 PT, in chat with Claude",
+    "notes": {
+      "overhead": "$120/week: between Table F4's $70 and the checkout's $420; challenging but doable. GDD Table F4 to be amended.",
+      "crisis_vs_ordinary": "Amend Table G so crisis pay is a rescue, not a career: bills covered plus a stipend that stays below ordinary pay-per-week. Ordinary briefs are tuned against the $120 overhead by this pipeline.",
+      "founder_openings": "Roster condensed to six founders for this slice; the other 19 profiles stay in the file untouched until a separate roster decision removes them."
+    }
+  },
+  "stages": {
+    "research": {
+      "agent": "Historical Researcher",
+      "issue": "XAL-227",
+      "via": "document",
+      "retries": 0,
+      "startedAt": "2026-11-07T02:51:32.920Z",
+      "finishedAt": "2026-11-07T02:53:22.196Z"
+    },
+    "write": {
+      "agent": "Content Pipeline Builder",
+      "issue": "XAL-228",
+      "via": "document",
+      "retries": 1,
+      "startedAt": "2026-11-07T02:53:22.506Z",
+      "finishedAt": "2026-11-07T16:29:04.116Z"
+    },
+    "critic": {
+      "agent": "Editor (Content & UI)",
+      "issue": "XAL-229",
+      "via": "document",
+      "retries": 0,
+      "startedAt": "2026-11-07T16:29:04.682Z",
+      "finishedAt": "2026-11-08T02:28:01.447Z"
+    }
+  },
+  "retrieval": {
+    "sources": [
+      {
+        "path": "docs/gdd/class/final/gdd.txt",
+        "from": "assignment worktree",
+        "sha256": "dbd66b1c159d5208f2da7d02061036e9d97cb71b259ec8550bf9fac6f1f1fa85",
+        "bytes": 98009
+      },
+      {
+        "path": "source/data/freelance_briefs_v1.json",
+        "from": "checkout",
+        "sha256": "5bb89028c77cf5b5059542bffc1b7d0321063870962293875bf0d06a8ff2884b",
+        "bytes": 2084
+      },
+      {
+        "path": "source/data/opening_origin.json",
+        "from": "checkout",
+        "sha256": "44273d48eaeebf610c5d301e9b4e95d7e90dbfd07e2d9f45942c9d4f246fccaa",
+        "bytes": 2926
+      },
+      {
+        "path": "source/data/founder_origins_v1.json",
+        "from": "checkout",
+        "sha256": "89ee0e2e4dc0bdfb32a9cd78fc16b766e8b3563b18b4d3cedc4c342019af3b64",
+        "bytes": 95603
+      },
+      {
+        "path": "source/data/platform_catalogue_v1.json",
+        "from": "checkout",
+        "sha256": "533cd685375d05c54df1c672b140871cb9d608f9270681ada4e2534393953c9c",
+        "bytes": 819204
+      },
+      {
+        "path": "_shared/rules.md",
+        "from": "assignment worktree",
+        "sha256": "8385a9604013c8a719bf9ff6efb6d6189e3bd66b340f9cbbbbb89133bfd4297b",
+        "bytes": 6647
+      }
+    ]
+  },
+  "research": {
+    "items": [
+      {
+        "kind": "Radio, television and audio repair or supervised shop assistance",
+        "earliest_date": "1971-11-01",
+        "prerequisites": "A customer or service shop; suitable skills, parts, service information and diagnostic/soldering tools. Client may supply the bench; novice works under supervision.",
+        "rationale": "Established occupation before opening. Gameplay inference: offer shop assistance subject to skills and a real client; no guaranteed daily demand or historical payout is established.",
+        "source": "Accepted XAL-209 paid-work-plausibility-matrix, revision b7175e7e-c224-49db-8818-9e1b95b426ca; S1: BLS Occupational Outlook Handbook 1963–64, pp. 427–429, primary: https://fraser.stlouisfed.org/title/occupational-outlook-handbook-3964/occupational-outlook-handbook-1963-64-edition-497807/content/fulltext/bls_1375_1963pt2",
+        "confidence": "high"
+      },
+      {
+        "kind": "Electronics assembly, wiring and checking",
+        "earliest_date": "1971-11-01",
+        "prerequisites": "Electronics shop or manufacturer, supplied components/instructions, tools and competent supervision; preferably client premises.",
+        "rationale": "XAL-209 cites BLS descriptions of 1970 manufacturing employment. Gameplay inference: client-supplied assembly is plausible; factory employment does not prove an unlimited casual subcontract market.",
+        "source": "Accepted XAL-209 paid-work-plausibility-matrix, revision b7175e7e-c224-49db-8818-9e1b95b426ca; S2: BLS Occupational Outlook Handbook 1972–73, Assemblers, printed p. 529, primary, relevant passage search-extracted only in accepted research: https://files.eric.ed.gov/fulltext/ED063469.pdf",
+        "confidence": "medium"
+      },
+      {
+        "kind": "Local-business contract programming",
+        "earliest_date": "1971-11-01",
+        "prerequisites": "A computing client or service bureau; defined task, compatible language/system documentation, authorized data access and scheduled client-machine access, or a client-funded time-sharing account, terminal and telephone connection.",
+        "rationale": "Commercial programming services and telephone-connected time-sharing predate opening. Gameplay inference: a conditional programming brief is plausible; a garage device does not grant business-computing access or free machine time.",
+        "source": "Accepted XAL-209 paid-work-plausibility-matrix, revision b7175e7e-c224-49db-8818-9e1b95b426ca; S3: Software Age September 1969 p. 43, primary advertisement, search-extracted only: https://bitsavers.computerhistory.org/magazines/Software_Age/Software_Age_V03_N09_196909.pdf ; S4: Forbes 1970 contemporary reprint: https://archive.computerhistory.org/resources/text/GEIS/102658919.time_sharing_forbes.1970.pdf",
+        "confidence": "medium"
+      },
+      {
+        "kind": "Commissioned electronics or hobbyist article",
+        "earliest_date": "1971-11-01",
+        "prerequisites": "Accepting editor, credible subject knowledge, manuscript/diagrams and tested project where required; payment terms agreed.",
+        "rationale": "Mims recalls a paid Popular Electronics project article in 1970. Gameplay inference: an accepted writing commission can earn income; submitting a manuscript does not guarantee acceptance or prompt payment.",
+        "source": "Accepted XAL-209 paid-work-plausibility-matrix, revision b7175e7e-c224-49db-8818-9e1b95b426ca; S5: Forrest Mims biography, primary retrospective testimony, Popular Electronics section: https://forrestmims.org/biography/",
+        "confidence": "high"
+      },
+      {
+        "kind": "Client technical instructions, diagrams or editorial service",
+        "earliest_date": "1971-11-01",
+        "prerequisites": "A named electronics client or print publisher commissioning documentation, access to the product, writing/drafting supplies and client review.",
+        "rationale": "Mims describes preparing operating instructions in 1969; BLS identifies technical writing as a servicing advancement route. Paid external commissions are an inference, not demonstrated by his own-company work. Exclude a generic video-game publisher, porting or QA job pool.",
+        "source": "Accepted XAL-209 paid-work-plausibility-matrix, revision b7175e7e-c224-49db-8818-9e1b95b426ca; S1 BLS primary occupational account: https://fraser.stlouisfed.org/title/occupational-outlook-handbook-3964/occupational-outlook-handbook-1963-64-edition-497807/content/fulltext/bls_1375_1963pt2 ; S5 primary retrospective: https://forrestmims.org/biography/",
+        "confidence": "medium"
+      },
+      {
+        "kind": "Existing non-video coin-op amusement maintenance",
+        "earliest_date": "1971-11-01",
+        "prerequisites": "Operator with installed equipment, authorization, model documentation, parts and appropriate mechanical/electrical skills; operator may provide workshop and tools.",
+        "rationale": "The Strong catalogs an approximately 1968–early-1970s Computer Quiz maintenance manual. Gameplay inference: existing amusement equipment can supply conditional service work; this is not proof of freelance hiring or opening-day video-cabinet routes.",
+        "source": "Accepted XAL-209 paid-work-plausibility-matrix, revision b7175e7e-c224-49db-8818-9e1b95b426ca; S7: The Strong finding aid, pp. 2–3, secondary archival description; underlying manual not inspected: https://museumofplay.org/app/uploads/2021/09/Finding-Aid-to-Alexander-Smiths-Nutting-Associates-collection_120817_.pdf",
+        "confidence": "medium"
+      }
+    ],
+    "period_notes": {
+      "what_the_founder_could_have_heard": "Historical evidence (secondary): The Strong places Computer Space at the October 1971 Music Operators Association show and describes mixed operator reactions. ACMI dates commercial release to November, but its IGDB-derived metadata is weaker evidence for the precise month than a contemporary shipping record. Plausible story inference: a founder with operator/trade contacts could hear about a coin-operated television space game and debate its prospects; universal public awareness or a nearby cabinet on November 1 is unverified. Video-maintenance work requires an actual local installation. These historical bounds do not change the fictional catalogue.",
+      "garage_workshop": "Plausible set dressing, not a verified inventory of this fictional garage: a workbench, soldering tools, wire, loose components, diagrams and service information; specialized diagnostic equipment can belong to the client shop. BLS supports servicing tools and Mims documents a small electronics workshop and early project bench. Add items only as authored props, not founder-owned assets established by research. No modern personal-computer setup is required.",
+      "avoid_anachronisms": [
+        "'Pong clone' — Pong is dated 1972 in The Strong's account, after this opening.",
+        "'Home Pong' as a product already for sale — The Strong dates it to 1975.",
+        "'Atari 2600 cartridge' as current equipment — The Strong dates the console to 1977. These are contextual anachronisms; no claim that ordinary words such as 'audience' were absent in 1971."
+      ],
+      "sources": [
+        "Accepted XAL-209 paid-work-plausibility-matrix, revision b7175e7e-c224-49db-8818-9e1b95b426ca (reused S1–S5 and S7–S9; occupation/access conclusions remain conditional).",
+        "https://www.museumofplay.org/games/computer-space/ — reputable secondary museum history; October show, operator reactions and later product dates.",
+        "https://www.acmi.net.au/works/118095--computer-space/ — secondary IGDB-derived museum metadata; November month confidence medium; no exact nationwide access day.",
+        "https://forrestmims.org/biography/ — primary retrospective; 1969–1970 workshop/project documentation.",
+        "https://fraser.stlouisfed.org/title/occupational-outlook-handbook-3964/occupational-outlook-handbook-1963-64-edition-497807/content/fulltext/bls_1375_1963pt2 — primary occupational description.",
+        "Task-provided platform list and design constants govern fictional products: Relay Cabinet introduced/access 1971-11-01; Parlor Play introduced/access 1972-09-01; Terminal Circle introduced/access 1973-06-01. Only Relay Cabinet exists in the supplied November list. Dates are authored data, not real-product historical claims. Earliest dates in items are campaign eligibility bounds, not occupation invention dates. No wages or repeatable job supply verified. No game/data edits.",
+        "Authority scope: this content-only task uses its retrieved excerpts and explicit constants, plus expressly permitted accepted XAL-209 revision; no independent GDD interpretation or authority amendment."
+      ]
+    },
+    "platforms_in_nov_1971": [
+      {
+        "id": "relay_cabinet",
+        "name": "Relay Cabinet",
+        "access_on_NA": "1971-11-01"
+      }
+    ]
+  },
+  "critic": {
+    "verdict": "ACCEPT",
+    "per_file": {
+      "briefs": "ACCEPT",
+      "opening": "ACCEPT",
+      "founder_openings": "ACCEPT"
+    },
+    "findings": [
+      {
+        "severity": "LOW",
+        "file": "founder_openings",
+        "text": "Hypothesis, not confirmed: each founder body is a standalone entry (own date line, own rumor sentence) but refers to 'the desk' and 'the cot' without introducing them, and none carries the {cash} / paid-jobs line that only the generic opening has. If the game shows a founder opening INSTEAD of the generic body, the player loses the early-income hook (design constant 2026-10-30: paid jobs from the opening) and the cot/desk set-up. If it is shown AFTER the generic body, the repeated date line and repeated rumor sentence will read as duplication. Which one applies cannot be judged from the retrieved excerpts; the existing shape in source/data/founder_origins_v1.json (not excerpted in the brief) would settle it.",
+        "source": "_shared/rules.md design constants (early income; opening story); source/data/opening_origin.json and founder_origins_v1.json (shape not excerpted, not judged)"
+      },
+      {
+        "severity": "LOW",
+        "file": "founder_openings",
+        "text": "Near-verbatim repetition: all six bodies carry the same 'repair-shop rumors of a coin-operated computer game on a television screen' sentence, and five of six end with '<supporter> says/suggests ... cot/desk/garage door'. It is consistent with the humorous direction but reads as a template when the six are read together. Left unchanged: a rewrite is a content decision, not a wording fix.",
+        "source": "_shared/rules.md opening voice (humorous, concrete)"
+      },
+      {
+        "severity": "LOW",
+        "file": "founder_openings",
+        "text": "Supporter names, relationships and strengths (Rafael Rivera uncle; Daniel Brooks brother; Hannah Park sister; Nadia Hassan cousin; Ellen Price friend; Vera Miles friend) could not be checked against source/data/founder_origins_v1.json because no excerpt of it was supplied. The draft's sources_used asserts they are unchanged; that is the drafter's claim, not verified here. Internally consistent: founder_01's supporter is the uncle, so 'the garage' is his; the other five say 'my uncle's garage', matching the generic opening.",
+        "source": "source/data/founder_origins_v1.json (not excerpted)"
+      },
+      {
+        "severity": "LOW",
+        "file": "opening",
+        "text": "'Video gaming, they're calling this new idea' (and 'video gaming' in all six founder openings) asserts a period naming that the stage-1 research neither supports nor lists as an anachronism. It follows the decided wording in the design constants ('rumors of coin-op video games'), so it is kept, but the research does not verify that the term was in use in Nov 1971. No Pong, Home Pong, Atari 2600 or other listed anachronism appears anywhere in the three files.",
+        "source": "stage-1 period_notes.avoid_anachronisms; _shared/rules.md design constants"
+      },
+      {
+        "severity": "LOW",
+        "file": "opening",
+        "text": "Voice metadata changed from the source line ('...1972 tech optimism, without exaggerated period slang') to '...November 1971 tech optimism, concrete humor, ...'. The change corrects the year to match the 1971-11-01 opening and describes the humor actually in the text; accepted as a requested replacement field. Noted only so the diff is not a surprise.",
+        "source": "rules / opening_voice excerpt"
+      },
+      {
+        "severity": "LOW",
+        "file": "briefs",
+        "text": "Pay tuning is arithmetic only and unverified. Every brief pays 3000 cents per work (14 work = 42000 cents). Against the decided 12000-cent weekly overhead, one 14-work brief pays 3.5 weeks of overhead. Whether that is 'challenging but doable' depends on how many work units a founder can complete per week and on costs not in the brief (first platform kit, tax, skill rates). The drafter's '14-work week' assumption is not in any retrieved excerpt. This is Zach's tuning call; nothing in the files contradicts the decision. Crisis (Table G) pay was not supplied and is not amended or checked here, so the 'crisis stipend below ordinary pay-per-week' decision is NOT judged.",
+        "source": "Zach's decisions (overhead_cents_per_week 12000; crisis_vs_ordinary amend-table-g); gdd_table_g_paid_work excerpt (does not contain the stipend rule)"
+      },
+      {
+        "severity": "LOW",
+        "file": "briefs",
+        "text": "Historical grounding is thin but honestly labelled: wiring batch (S2) and stock report (S3) rest on search-extracted-only passages at medium confidence, and the instrument-instructions and stock-report commissions are gameplay inference. The briefs avoid the traps the research flagged: client-supplied bench/tools/supervision, authorized records and booked computer time, accepted-editor payment terms, no generic video-game publisher/porting/QA job, no video-cabinet maintenance job. Staggered intro dates (11-01 x3, 11-08, 11-15) still leave three repeatable paid jobs open on day one, which satisfies the early-income constant.",
+        "source": "stage-1 research items (confidence fields); _shared/rules.md early income"
+      }
+    ],
+    "voice_check": {
+      "high_stakes_line": "\"I have moved into my uncle's garage, which suggests our definitions of sensible differ.\" (opening; the commitment to the garage, paired with \"I'm convinced video games will be big. My uncle says so is the heating bill.\") Founder_06's equivalent: \"I'm convinced video gaming has a future. Vera says my first rule here should be to keep the garage door clear.\"",
+      "ambient_line": "\"Cedar Electronics commissions a wiring batch at its shop, supplying parts, instructions, tools and a supervisor. Make every connection earn its place.\" (contract.wiring_batch_v1 description)",
+      "verdict": "Consistent with the opening's voice: dry, concrete, lightly rebellious, one joke per paragraph, no exaggerated slang. The garage commitment is deadpan rather than grand, which fits 'concrete humor'. The brief descriptions are second-person/third-person job copy rather than first-person journal, which is the right register for a brief and does not drift: each ends on one small wry line in the same register. No drift found. No 'library' anywhere in the three files. The first-cabinet beat is cut as decided: every file says the founder has only heard rumors and 'I haven't seen the game myself'; no cabinet is shown or visited."
+    }
+  },
+  "load": {
+    "branch": "task/xal-225-content-pipeline",
+    "commit": "63866280c0d8f53fca216378cd936a5dacaa592c",
+    "suites": [
+      {
+        "name": "test_garage_earned_routes",
+        "checks": 637,
+        "failures": 0,
+        "exit": 0,
+        "seconds": 158.52
+      },
+      {
+        "name": "test_founder_origins",
+        "checks": null,
+        "failures": null,
+        "exit": null,
+        "seconds": 153.376
+      },
+      {
+        "name": "test_garage_story_closure",
+        "checks": null,
+        "failures": null,
+        "exit": null,
+        "seconds": 138.206
+      },
+      {
+        "name": "audit_founder_openings",
+        "checks": 766,
+        "failures": 159,
+        "exit": 1,
+        "seconds": 66.004
+      }
+    ],
+    "not_proven": [
+      "test_founder_origins: timed out after 153.376 seconds; no final count. Fatal script error at res://tests/test_founder_origins.gd:97: Invalid access to property or key 'review' on a base object of type 'Dictionary'.",
+      "test_garage_story_closure: timed out after 138.206 seconds; no final count. Fatal script error at res://tests/test_garage_story_closure.gd:71: Invalid access to property or key 'id' on a base object of type 'Dictionary'.",
+      "audit_founder_openings failed: 766 checks, 159 failures, exit 1; no overall four-suite pass.",
+      "Timeout policy: after a fatal script error and more than 120 seconds with no final totals, terminate that suite's process tree. Termination OS exit 1 is not a suite result; timeout exit/checks/failures are null.",
+      "Full regression, exported PC/APK launch, device usability, design acceptance and release acceptance were not tested or claimed.",
+      "Three pre-existing untracked test files were preserved. Test-generated source/docs/verification_founder_origins/ and source/docs/verification_garage_0_0_28/ remain untracked and are excluded from the commit."
+    ]
+  },
+  "outcome": "LOAD FAILED: test_founder_origins, test_garage_story_closure, audit_founder_openings"
+}

@@ -1,0 +1,631 @@
+{
+  "retrieved_at": "2026-11-08T02:21:30.864Z",
+  "checkout": "C:\\Users\\azsut\\.paperclip\\instances\\default\\projects\\eebc9bf8-78c6-4fcf-bf10-1ba0b3e38923\\8cb2519e-5324-45fc-b4d8-f48aac87d94d\\evolution-of-gaming",
+  "sources": [
+    {
+      "path": "docs/gdd/class/final/gdd.txt",
+      "from": "assignment worktree",
+      "sha256": "dbd66b1c159d5208f2da7d02061036e9d97cb71b259ec8550bf9fac6f1f1fa85",
+      "bytes": 98009
+    },
+    {
+      "path": "source/data/freelance_briefs_v1.json",
+      "from": "checkout",
+      "sha256": "5bb89028c77cf5b5059542bffc1b7d0321063870962293875bf0d06a8ff2884b",
+      "bytes": 2084
+    },
+    {
+      "path": "source/data/opening_origin.json",
+      "from": "checkout",
+      "sha256": "44273d48eaeebf610c5d301e9b4e95d7e90dbfd07e2d9f45942c9d4f246fccaa",
+      "bytes": 2926
+    },
+    {
+      "path": "source/data/founder_origins_v1.json",
+      "from": "checkout",
+      "sha256": "89ee0e2e4dc0bdfb32a9cd78fc16b766e8b3563b18b4d3cedc4c342019af3b64",
+      "bytes": 95603
+    },
+    {
+      "path": "source/data/platform_catalogue_v1.json",
+      "from": "checkout",
+      "sha256": "533cd685375d05c54df1c672b140871cb9d608f9270681ada4e2534393953c9c",
+      "bytes": 819204
+    },
+    {
+      "path": "_shared/rules.md",
+      "from": "assignment worktree",
+      "sha256": "8385a9604013c8a719bf9ff6efb6d6189e3bd66b340f9cbbbbb89133bfd4297b",
+      "bytes": 6647
+    }
+  ],
+  "excerpts": {
+    "gdd_section_3_history": "Section 3.\n\nDESIGN ACCEPTANCE CHECKS\n\nA complete journey covers company creation, real work contributions, prelaunch decisions, fixed\nlaunch quality, dated reviews and receipts, bank outcomes, repeated inputs, same-build save/reload,\nearned recovery and seven stable days, and continuity through the apartment move.\n\nFinance checks distinguish potential, sold units, pending receipts, unrestricted cash, restricted\nrecovery funds and the apartment deposit. They verify whole-unit accumulation, once-only\nsettlements, full principal repayment, no crisis-funded purchases and no employee double assignment\non recovery-contract days.\n\nSupport checks use a valid platform route and delivery strictly before the applicable critic cutoff.\nProduction checks compare assigned work with completed contributions; previews and animation never\naward work. Progression checks record elapsed in-game time, the garage catalog and funded operating\ncapacity.\n\nRev 6 Section 9 status: design only, no runtime touch, mouse, keyboard, accessibility or visual\nacceptance is claimed. Section 10: this section is a plan plus recorded evidence, not a fresh test\npass. Section 11: a design plan, not implementation or test acceptance.\n\nSOURCES\n\nThis GDD draws on Revision 6, the update ledger and handoff, master v1.19, Zach's October 25\nprogression correction, and the supplied SYNTHESIS.md Round 3 review.\n\nTables A-H retain the inherited numerical equations. The updated rules add funded operating\ncoverage to F4, restricted settlement/labor rules to G, and principal-cent allocation to E. Tables\nI-J complete the production, revenue and apartment examples. References to original Revision 6\nsection numbers within the inherited appendix refer to that source document.\n\nAPPENDIX - FORMULAS, INPUTS AND WORKED EXAMPLES\n\nAccepted equations and rules: Tables A-H\n\nTables A-H are the inherited ACCEPTED BASELINE (A-E accepted October 24, 2026; F-H accepted October\n25, 2026). PROVISIONAL marks the current numerical settings. The additional rules in Tables I-J\nsupply the named production and revenue inputs. The XAL-64 clarifications (H1 to H4, M3, M6, M8,\nM10) are accepted amendments to Tables A to E, listed in the carried clarifications below. Recorded\nimplementation evidence is stated in Section 6.\n\nTable A. Launch Quality (L), a percentage fixed at release\n\n  For each supported work area j (design, engine, sound, polish, and so on):\n    density_j = work_done_j / max(1000, work_required_j)\n    q_j       = 95 x (1 - e^(-1.5 x density_j))          (0 to 95)\n    W         = sum of (weight_j x q_j), weights from the genre and summing to 1\n  Adjustments:\n    F  = fit of topic, tools, mechanics, treatment and controls     (0 to 8 points)\n    D  = remaining defects = max(0, defect_budget - bugs_fixed)\n    R  = 4 x (1 - 2^(-polish_work / 14000))                         (0 to 4 points)\n    P  = 10 x presentation_penalty (for a mismatched presentation)  (points)\n  Launch Quality:\n    L = clamp( W + F - 0.8 x D + R - P , 0 , 100 )\n  Marketing, fans, cash, price and sales are not inputs. Era enters only through the\n  platform and engine capabilities available at that date.\n\n  Worked examples (computed from the formulas above)\n\n                    Weak game        Typical game     Strong game\n    W               35.0             58.0             82.0\n    F               2.0              5.0              7.0\n    D               6                3                0.5\n    polish work     3,500            14,000           28,000\n    R               0.64             2.00             3.00\n    P               25 (mismatch)    0                0\n    L               7.8%             62.6%            91.6%\n\nTable B. Independent critics (three fictional outlets; placeholders pending era research)\n\n    Critic      Bias (0 to 100 scale)       Cutoff after launch   Published after launch\n    General     0                           7 days                9 days\n    Technical   0.2 x (q_engine - W)        14 days               16 days\n    Play        0.2 x (q_design - W)        21 days               23 days\n\n  At each cutoff, recompute the build's quality Q with the Table A formula using the\n  best copy actually delivered strictly before the cutoff (launch L itself never\n  changes). Then:\n    Score = round to 0.1 of clamp( 1 + 9 x (Q/100)^0.9 + bias/10 + e , 1 , 10 )\n    e     = 0.2 x (2H/4,294,967,295 - 1), where H is a fixed number derived from the\n            world seed, the product and the critic, so reloading or patching can\n            never reroll a review. A published review never changes.\n\n  Worked example, typical game (Q = 62.6, q_engine = 70, q_design = 50, e = 0):\n    General   1 + 9 x 0.626^0.9 = 6.9\n    Technical 6.9 + 2.4/10      = 7.1\n    Play      6.9 - 1.6/10      = 6.7\n  A patch delivered before the cutoffs that removes two defects raises Q by\n  0.8 x 2 = 1.6 (62.6 to 64.2), and the General score becomes 7.0.\n  Weak game (L 7.8): General score 1.9. Strong game (L 91.6): General score 9.3.\n\nTable C. Sales, visibility and longevity (new games only)\n\n    Potential_t = B_t x E x V x T_t\n    B_t = baseline potential from scope, platform audience, price, availability,\n          awareness (marketing lives here), competition and market variation\n    E   = 0.5 + delivered_build_quality / 100          execution factor\n    C   = mean of the critic scores published so far\n    h   = 0 before the first review; afterwards clamp( (C - 5.5) / 4.5 , -1 , 1 )\n    V   = 1 + 0.25 x h                                  visibility (0.75 to 1.25)\n    d   = 0.80 + 0.10 x max(0, h)                       weekly retention (0.80 to 0.90)\n    T_0 = 1 ; T_(t+1) = T_t x d\n\n  Reviews change V and d only from the day they are published; sales already earned\n  are never recalculated. Potential is not money: actual units are limited by real\n  audience and stock, and cash arrives only on the settlement date.\n\n  Worked example, typical game (scores 6.9, 7.1, 6.7; C = 6.9):\n    h = 0.311   V = 1.0",
+    "gdd_section_2_loop": "",
+    "gdd_table_g_paid_work": "Table G's budget P = B + $100 and its $100-per-completed-day reduction of\narrears. Recovery funds are restricted to settling required obligations. Surplus is held in a\nrecovery reserve and returned to the client when the episode closes; it cannot become discretionary\nprofit, fund a move, buy equipment or pay recruitment.\n\nA recovery-contract day commits the studio's available labor to that client, including the employee\nif hired. The studio cannot also develop, research or support its own games that day. Existing\ncatalog receipts still arrive and are settled first. During the open episode, new discretionary\npurchases, hiring and moves are disabled. Bank financing during recovery must address existing\nobligations rather than a new expansion. Existing debt and required bills remain real, and the\ncurrent episode's emergency offer remains available under Table G.\n\nThe aim is to give you a way to earn your footing again. The seven stability days must not\nbecome a $700 spending reward or subsidize employee development during recovery-contract work.\nTable G gives the full settlement rules and examples.\n\nMAKING THE APARTMENT WORTH THE MOVE\n\nThe apartment should feel worth working toward. In the garage, the founder works alone. The\napartment supports the founder plus one optional employee and initially one game at a time, with\na second workstation purchased separately. Moving grants no free equipment or instant quality.\nThe employee contributes actual work; compatible equipment improves future work only.\n\nAt the opening rates, a standard project's 60,000 production units take 60 founder days or 12 days\nwith the founder and employee contributing together. A 14,000-unit finishing plan brings the\ncomparable cycles to 74 and 15 days. Higher wages and rent reduce profit per project, while faster\nproduction can increase the rate at which the catalog grows.\n\nThe first-release opportunity makes the apartment visible. Funding it requires more than the $800\nretained-kit moving example. The chosen plan must cover immediate charges, the next project's setup\nand 13 weeks of the destination's fixed operating commitments, including any employee and existing\ndebt. This is cash coverage, not a release-count or studio-age requirement. The operating reserve\nremains studio cash for the stated work and bills; it is not an extra moving fee.\n\nA bare founder-only plan requires $5,720 with no debt. A staffed plan with the retained founder kit,\none additional workstation and the first hire ",
+    "rules_design_constants": "## Design constants (decided; change only through a decision record)\n\n- Opening date 1971-11-01 (2026-10-29). Real chronology first; fictional names; embellishment layered on top. Class demo transition: coin-op cabinet to home console, September 1972.\n- Research-year rule: broad (anything 1972-or-earlier opens day one) — on the audit branch, lights when merged (2026-11-01).\n- Early income: paid jobs and publisher/contract work available from the opening so a careful founder is never cash-dead before the first platform (2026-10-30).\n- Opening story: humorous; rumors of coin-op video games; the garage move stays; no library (2026-10-30).\n- Money ledger: journal every settlement on the settled date, keep the original due date as reference. Year-end tax: every bill deducted once; tax bill due no later than Jan 7 (GDD Table I, 2026-10-27).\n- Characters: 8 facing directions; build the system with placeholder art first, draw the founder after; one system for every room and every founder/employee (2026-10-27).\n- Menus: one tap to pick, one tap to act, press-and-hold to peek, explicit Unassign; the liquid-motion pass is parked (2026-10-30).\n- Interface assets size to every phone and to PC (2026-10-27).\n- Firm deadline: first playable loop by the end of November 2026.\n",
+    "opening_voice": "First-person founder journal; lightly rebellious 1972 tech optimism, without exaggerated period slang."
+  },
+  "current": {
+    "briefs": [
+      {
+        "id": "contract.intro_controls_v1",
+        "title": "Restore a venue's controls",
+        "description": "Restore the controls and check their response so a local venue can keep its cabinet in use.",
+        "introduced_on": "1972-01-01",
+        "repeatable": false,
+        "art": "work"
+      },
+      {
+        "id": "contract.maintenance_v1",
+        "title": "Maintain a cabinet",
+        "description": "Service an arcade cabinet, check its connections and controls, and return it to working order.",
+        "introduced_on": "1972-01-01",
+        "repeatable": true,
+        "art": "platforms"
+      },
+      {
+        "id": "contract.control_tuning_v1",
+        "title": "Tune a cabinet’s controls",
+        "description": "Adjust a cabinet’s dial and button response. Check that a small movement gives a predictable result, then run through the controls with the operator.",
+        "introduced_on": "1972-01-01",
+        "repeatable": true,
+        "art": "work",
+        "work": 10,
+        "cash_cents": 45000,
+        "data": 3
+      },
+      {
+        "id": "contract.display_calibration_v1",
+        "title": "Calibrate a cabinet display",
+        "description": "Adjust the cabinet’s picture so its moving shapes and score are easy to follow. Check brightness, alignment and the view from the player’s position.",
+        "introduced_on": "1972-01-01",
+        "repeatable": true,
+        "art": "platforms",
+        "work": 12,
+        "cash_cents": 54000,
+        "data": 4
+      },
+      {
+        "id": "contract.operator_guide_v1",
+        "title": "Write an operator guide",
+        "description": "Prepare a short printed guide covering how to start a cabinet, explain the controls and check it at closing time. Try the instructions with someone who has not used the machine.",
+        "introduced_on": "1972-01-01",
+        "repeatable": true,
+        "art": "letters",
+        "work": 8,
+        "cash_cents": 36000,
+        "data": 2
+      }
+    ],
+    "opening": {
+      "schema": 1,
+      "status": "implemented",
+      "id": "opening.uncle_workshop_computer",
+      "date": "1972-01-01",
+      "heading": "Your first studio",
+      "body": "January 1972. My parents had it all worked out: college, a sensible job, somebody else’s idea of a good life. I’ve got a different plan.\n\nMy uncle’s letting me crash in his garage. A cot in the corner. A desk made from an old door and two crates. And a computer he rebuilt at the International Circuit Works workshop.\n\nI’ve got {cash} saved and room to do my own thing. I’m going to make a game.\n\nMy uncle says I’ll get an education either way.",
+      "cash_source": "current studio starting balance, formatted by the existing money formatter",
+      "actions": [
+        "Let’s get started"
+      ],
+      "manufacturer_id": "brand_international_circuit_works",
+      "manufacturer_name": "International Circuit Works",
+      "machine_kind": "one-off rebuilt workshop development computer; fictional, not the later Office Micro consumer product",
+      "uncle_role": "repair specialist at a regional business-equipment distributor that services ICW equipment",
+      "story_flags_planned": [
+        "origin.uncle_gift",
+        "hardware.first_computer"
+      ],
+      "college_note": "Family expectations are backstory. Preserve the established founder ages of 23–45, pronouns, careers and biographies.",
+      "accounting_note": "The computer is an already-owned starting prop/gift. The narrative adds no cash grant, purchase, debt, revenue, charge or research unlock.",
+      "future_hooks": [
+        "An ordinary first follow-up from the uncle asks how the machine is holding up; it does not disclose the later reveal.",
+        "A paid repair or small software job introduces his distributor after the founder has begun working. Use ordinary job quotes and payouts.",
+        "The original service tag and a recurring colleague name connect this machine to a later ICW project. Any specific reveal remains a future story decision.",
+        "The existing 1981 Office Micro news event remains in 1981. The workshop machine does not advance hardware or research unlock dates.",
+        "Preserving the first computer as a paid memento retains its uncle/service-tag history. The gift does not make that preservation free.",
+        "Uncle callbacks must account for elapsed time and character ages; later decades can use letters, records and mementos."
+      ],
+      "historical_basis": {
+        "claim": "The real IBM PC was introduced in August 1981. The 1972 workshop computer is an authored fictional device, not a claim about a commercial IBM PC release.",
+        "url": "https://www.ibm.com/history/personal-computer"
+      },
+      "runtime_implemented": true,
+      "illustration": "res://assets/illustrated/uncle_garage_welcome.png",
+      "home": "A place to live and work in the uncle’s garage, with a folding cot in the lower-left corner.",
+      "voice": "First-person founder journal; lightly rebellious 1972 tech optimism, without exaggerated period slang."
+    },
+    "founder_profiles": {
+      "founder_01": {
+        "origin_id": "origin.alex_radio_workbench",
+        "supporter": {
+          "id": "origin_supporter_rafael_rivera",
+          "name": "Rafael Rivera",
+          "relationship": "uncle",
+          "birth_year": 1916
+        },
+        "strength": {
+          "skill": "engineering",
+          "level": 1,
+          "label": "Radio tinkering"
+        },
+        "opening": {
+          "title": "A different sort of library",
+          "body": "January 1972. I spent years putting books back on shelves and reading the electronics magazines on my lunch break. Mending radios with a neighbor gave me somewhere to try what I’d learned. Now I want to make something of my own.\n\nMy uncle Rafael has cleared a corner of his garage for me. There’s a cot, a desk made from an old door, and a computer he rebuilt at the International Circuit Works workshop.\n\nLeaving the library still feels strange. I’ve brought a few books, my saved parts, and an idea for a game. Rafael says the books can stay as long as there’s room for me."
+        }
+      },
+      "founder_02": {
+        "origin_id": "origin.maya_radio_stories",
+        "supporter": {
+          "id": "origin_supporter_daniel_brooks",
+          "name": "Daniel Brooks",
+          "relationship": "older brother",
+          "birth_year": 1933
+        },
+        "strength": {
+          "skill": "audio",
+          "level": 1,
+          "label": "Radio production"
+        },
+        "opening": {
+          "title": "Something people can play",
+          "body": "January 1972. At the radio station, I made room for women whose stories rarely got heard. My girlfriend, Ruth, helped sort the letters afterward. We’ve filled a notebook with a mystery about two women. One day, I’d like someone to play it.\n\nMy older brother Daniel has made space in his garage. He found a refurbished ICW workshop computer through a repair shop, and there’s an old door for a desk and a cot by the wall.\n\nI know how to put a radio programme together. Learning to make a game will take some doing. Daniel has already asked to be the first person who tries it."
+        }
+      },
+      "founder_03": {
+        "origin_id": "origin.theo_spare_parts",
+        "supporter": {
+          "id": "origin_supporter_hannah_park",
+          "name": "Hannah Park",
+          "relationship": "older sister",
+          "birth_year": 1941
+        },
+        "strength": {
+          "skill": "engineering",
+          "level": 1,
+          "label": "Bicycle repairs"
+        },
+        "opening": {
+          "title": "A puzzle with a power switch",
+          "body": "January 1972. At the bicycle shop, repairs often arrived as a box of parts and an optimistic explanation. I liked putting them back on the road. Lately, I’ve been making puzzles as well. Daniel, my boyfriend, insists on solving every one without a hint.\n\nMy older sister Hannah has offered me her garage. We’ve put an old door across two supports for a desk, made space for a cot, and set up an ICW workshop computer she found through a customer at the shop.\n\nI know how to trace a mechanical problem. Circuits will take practice. Daniel has asked whether my first game will come with instructions. Apparently those don’t count as hints."
+        }
+      },
+      "founder_04": {
+        "origin_id": "origin.samira_paper_places",
+        "supporter": {
+          "id": "origin_supporter_nadia_hassan",
+          "name": "Nadia Hassan",
+          "relationship": "cousin",
+          "birth_year": 1937
+        },
+        "strength": {
+          "skill": "art",
+          "level": 1,
+          "label": "Technical drawing"
+        },
+        "opening": {
+          "title": "A place beyond the paper",
+          "body": "January 1972. I used to draw sensible buildings at work and impossible ones on the bus home. My younger cousins added tunnels, towers, and occasionally a sea monster. I kept every version.\n\nMy cousin Nadia has offered me her garage while I try making one of those places playable. There’s a desk made from an old door, a cot along the wall, and an ICW workshop computer we found through the technical drawing office.\n\nThe machine won’t hold a whole imaginary city. I can begin with a few shapes and a way to move between them. The cousins have already asked where the sea monster goes."
+        }
+      },
+      "founder_05": {
+        "origin_id": "origin.ben_one_experiment",
+        "supporter": {
+          "id": "origin_supporter_ellen_price",
+          "name": "Ellen Price",
+          "relationship": "friend",
+          "birth_year": 1924
+        },
+        "strength": {
+          "skill": "qa",
+          "level": 1,
+          "label": "Laboratory checks"
+        },
+        "opening": {
+          "title": "An experiment of my own",
+          "body": "January 1972. I spent years getting classroom experiments to work and staying late for pupils who hadn’t finished. One of them asked why I never built anything for myself. I’ve been thinking about the answer ever since.\n\nEllen Price, a science teacher I worked with, has offered me her garage. She helped arrange a surplus ICW workshop computer. An old door makes a serviceable desk, and there’s a cot beside the workbench.\n\nI’ve brought a notebook, a few tools, and the habit of checking everything twice. This time, the unfinished project belongs to me."
+        }
+      },
+      "founder_06": {
+        "origin_id": "origin.jules_after_the_show",
+        "supporter": {
+          "id": "origin_supporter_vera_miles",
+          "name": "Vera Miles",
+          "relationship": "friend",
+          "birth_year": 1937
+        },
+        "strength": {
+          "skill": "design",
+          "level": 1,
+          "label": "Homemade card games"
+        },
+        "opening": {
+          "title": "After the last showing",
+          "body": "January 1972. I made card games between shifts at the cinema. Friends tested them after the last showing, argued over the rules, and sometimes helped sweep up. They’ve also developed very strong opinions about the nonbinary hero of the adventure I want to make.\n\nVera, the projectionist, has offered me her garage. A repair contact found a used ICW workshop computer, and we’ve set it on a desk made from an old door. There’s a cot for me by the wall.\n\nAn electronic game is a new way to try an idea. I can start smaller than the adventure. The costume committee will have to be patient."
+        }
+      },
+      "founder_07": {
+        "origin_id": "origin.nina_window_mysteries",
+        "supporter": {
+          "id": "origin_supporter_rosa_desalle",
+          "name": "Rosa DeSalle",
+          "relationship": "younger sister",
+          "birth_year": 1934
+        },
+        "strength": {
+          "skill": "writing",
+          "level": 1,
+          "label": "Window mysteries"
+        },
+        "opening": {
+          "title": "The next clue",
+          "body": "January 1972. I put a mystery in the bookshop window during a slow month. Customers came back for the next clue, then argued over the ending. I still think that was a good sign.\n\nIt took time to save enough to leave the shop. My younger sister Rosa has offered me her garage, with a cot and an old-door desk. We found a secondhand ICW workshop computer through a customer who used to order technical manuals.\n\nElise, my girlfriend, has brought a notebook for all the clues I forget to include. The machine will take some learning. At least I have someone willing to tell me when the mystery makes no sense."
+        }
+      },
+      "founder_08": {
+        "origin_id": "origin.luis_signs_and_circuits",
+        "supporter": {
+          "id": "origin_supporter_ben_carter",
+          "name": "Ben Carter",
+          "relationship": "friend",
+          "birth_year": 1929
+        },
+        "strength": {
+          "skill": "art",
+          "level": 1,
+          "label": "Sign painting"
+        },
+        "opening": {
+          "title": "A new surface to work on",
+          "body": "January 1972. I’ve spent years painting shop signs while someone below the ladder asks for a brighter red. The fairground boards were my favorite. On those, I could make a whole little world.\n\nBen Carter, the repairman I’ve been swapping lessons with, has offered me his garage. There’s a cot, a desk made from an old door, and an ICW workshop computer he put back into working order.\n\nBen is teaching me circuits. I’m teaching him to draw a dragon. Somewhere between the two, I think there’s a game worth making. I’ve brought both spare pencils."
+        }
+      },
+      "founder_09": {
+        "origin_id": "origin.harper_little_timetable",
+        "supporter": {
+          "id": "origin_supporter_leonard_finch",
+          "name": "Leonard Finch",
+          "relationship": "friend",
+          "birth_year": 1940
+        },
+        "strength": {
+          "skill": "design",
+          "level": 1,
+          "label": "Timetable puzzles"
+        },
+        "opening": {
+          "title": "One station to begin with",
+          "body": "January 1972. I made a model timetable to explain my station job to Leonard. He immediately tried running more trains than the platform could hold. I added a rule, he found another difficulty, and we lost most of an evening.\n\nNow Leonard has offered me his garage. There’s a cot, an old door for a desk, and a surplus ICW workshop computer we found in the local classifieds.\n\nI want to find out how much of that little timetable could become a game. I’ve brought the model shopfronts too. Leonard says I should make the station work before building the rest of the town."
+        }
+      },
+      "founder_10": {
+        "origin_id": "origin.ada_clear_instructions",
+        "supporter": {
+          "id": "origin_supporter_marjorie_lin",
+          "name": "Marjorie Lin",
+          "relationship": "former colleague",
+          "birth_year": 1928
+        },
+        "strength": {
+          "skill": "writing",
+          "level": 1,
+          "label": "Clear instructions"
+        },
+        "opening": {
+          "title": "Finishing one puzzle",
+          "body": "January 1972. I wrote instructions for equipment that never behaved quite as simply as the brochure promised. At home, I kept adding puzzles to a folder. The folder grew more quickly than my confidence in finishing anything.\n\nThe evening programming class helped. So did Marjorie, an old colleague who offered me her garage. She found a used ICW workshop computer through an equipment supplier. We’ve made a desk from an old door, with a cot nearby.\n\nI’ve brought one puzzle to start with. The rest can stay in the folder until I know how to make this one work."
+        }
+      },
+      "founder_11": {
+        "origin_id": "origin.owen_small_stage",
+        "supporter": {
+          "id": "origin_supporter_peter_vale",
+          "name": "Peter Vale",
+          "relationship": "partner",
+          "birth_year": 1930
+        },
+        "strength": {
+          "skill": "engineering",
+          "level": 1,
+          "label": "Stage electrics"
+        },
+        "opening": {
+          "title": "A much smaller stage",
+          "body": "January 1972. Peter and I have turned bare stages into towns and thunderstorms for years. He likes being in front of the lights. I prefer making sure they come on at the right moment.\n\nPeter has cleared his garage so I can try an electronic game. A theatre electrician helped us find an ICW workshop computer. It sits on a desk made from an old door, with a cot beside the workbench.\n\nThere isn’t room in the machine for the whole play I imagine. A few lights, a few controls, and good timing will have to do. I’ve made do with less before."
+        }
+      },
+      "founder_12": {
+        "origin_id": "origin.priya_small_discoveries",
+        "supporter": {
+          "id": "origin_supporter_kavita_shah",
+          "name": "Kavita Shah",
+          "relationship": "aunt",
+          "birth_year": 1919
+        },
+        "strength": {
+          "skill": "writing",
+          "level": 1,
+          "label": "Museum clue trails"
+        },
+        "opening": {
+          "title": "Something worth noticing",
+          "body": "January 1972. At the museum, a chipped cup could hold my attention longer than the grandest exhibit. I began writing clue trails for children, then found their parents following along. It was the best part of the job.\n\nMy aunt Kavita has offered me her garage. A museum maintenance contact helped us find a surplus ICW workshop computer. We’ve set it on an old-door desk, with a cot along the wall.\n\nI can begin with one small question and something worth finding. This time, nobody will ask me to move the group along before they’ve had a proper look."
+        }
+      },
+      "founder_13": {
+        "origin_id": "origin.eli_notes_and_buttons",
+        "supporter": {
+          "id": "origin_supporter_martin_hale",
+          "name": "Martin Hale",
+          "relationship": "friend",
+          "birth_year": 1939
+        },
+        "strength": {
+          "skill": "audio",
+          "level": 1,
+          "label": "Listening for faults"
+        },
+        "opening": {
+          "title": "A tune with buttons",
+          "body": "January 1972. I repaired record players by listening for what sounded wrong. At home, the rescued speakers began to outnumber the chairs. Then I wired some buttons to play notes, and friends kept rearranging the sequence.\n\nMartin, who was usually the last to stop, has offered me his garage. We found an ICW workshop computer through a repair supplier and set it on an old-door desk. There’s a cot by the wall and room for one box of speakers.\n\nI’d like to find out why people kept coming back to those buttons. The first game may only make a few sounds. I want them to feel right."
+        }
+      },
+      "founder_14": {
+        "origin_id": "origin.zoe_another_round",
+        "supporter": {
+          "id": "origin_supporter_june_walker",
+          "name": "June Walker",
+          "relationship": "friend",
+          "birth_year": 1947
+        },
+        "strength": {
+          "skill": "design",
+          "level": 1,
+          "label": "Recreation games"
+        },
+        "opening": {
+          "title": "A game that keeps score",
+          "body": "January 1972. At the recreation centre, I liked making up contests more than answering the telephone. When I told my friends I was a woman, they changed the name on my team shirt and carried on arguing over the score. I still wear it to game night.\n\nJune, one of those friends, has offered me her garage. Her repair-shop contact found an ICW workshop computer. There’s an old-door desk and a cot beside the workbench.\n\nI want to make a game that keeps its own score, so everyone can concentrate on demanding another round. First, I have to learn how to make the machine listen."
+        }
+      },
+      "founder_15": {
+        "origin_id": "origin.amir_patient_adjustments",
+        "supporter": {
+          "id": "origin_supporter_farid_farouk",
+          "name": "Farid Farouk",
+          "relationship": "older brother",
+          "birth_year": 1929
+        },
+        "strength": {
+          "skill": "qa",
+          "level": 1,
+          "label": "Patient restoration"
+        },
+        "opening": {
+          "title": "A different kind of adjustment",
+          "body": "January 1972. I spent years freeing stuck drawers and matching the colour of old wood. In the evenings, I made tabletop games and adjusted a rule until it felt right. I’d like to try the same patience on an electronic game.\n\nMy older brother Farid has offered me his garage. A customer from the restoration workshop helped us find an ICW computer. I’ve made a desk from an old door, with a cot alongside it.\n\nThe soldering needs practice. At least I know how to stop, look closely, and try one change at a time. Farid has asked me not to restore the desk before I’ve made a game."
+        }
+      },
+      "founder_16": {
+        "origin_id": "origin.rowan_kitchen_table_city",
+        "supporter": {
+          "id": "origin_supporter_ellis_webb",
+          "name": "Ellis Webb",
+          "relationship": "friend",
+          "birth_year": 1938
+        },
+        "strength": {
+          "skill": "writing",
+          "level": 1,
+          "label": "Tabletop journeys"
+        },
+        "opening": {
+          "title": "A city beyond the table",
+          "body": "January 1972. Delivering parcels taught me the streets. In the evenings, I drew maps with extra alleyways and described what my friends found when they chose a route. Eventually, the city grew beyond the kitchen table.\n\nEllis, who always took the least convenient turning, has offered me a garage. We found a used ICW workshop computer through the delivery depot. There’s an old-door desk and a cot by the wall.\n\nThe machine can’t hold all those streets yet. I can start with a small journey and see whether choosing a direction still feels like going somewhere."
+        }
+      },
+      "founder_17": {
+        "origin_id": "origin.camila_regulars_table",
+        "supporter": {
+          "id": "origin_supporter_lucia_reyes",
+          "name": "Lucia Reyes",
+          "relationship": "friend",
+          "birth_year": 1933
+        },
+        "strength": {
+          "skill": "design",
+          "level": 1,
+          "label": "Café board games"
+        },
+        "opening": {
+          "title": "A different kind of regular",
+          "body": "January 1972. The board-game box lived beside my café counter. When a favourite lost too many pieces, I made a replacement and changed a few rules. The regulars asked me to leave it out.\n\nSelling the café was a big decision. Lucia, a friend who knew every table in the place, has offered me her garage while I try making games. We’ve found an ICW workshop computer, made a desk from an old door, and put a cot along the wall.\n\nI’ve kept the box and the names of the people who never let a doubtful rule pass. They’re already asking when they can come over."
+        }
+      },
+      "founder_18": {
+        "origin_id": "origin.noah_handmade_sign",
+        "supporter": {
+          "id": "origin_supporter_anika_singh",
+          "name": "Anika Singh",
+          "relationship": "aunt",
+          "birth_year": 1924
+        },
+        "strength": {
+          "skill": "art",
+          "level": 1,
+          "label": "Print layout"
+        },
+        "opening": {
+          "title": "The sign is ready",
+          "body": "January 1972. I put money aside each week at the print shop, borrowed electronics books, and asked the repair shop for unwanted parts. The equipment I put together wasn’t handsome, but it did begin to work.\n\nMy aunt Anika has offered me her garage. She helped me bring home a used ICW workshop computer, and we’ve set it on a desk made from an old door. There’s a cot tucked beside the workbench.\n\nI made the studio sign myself. The letters line up properly, the ink is dry, and now I need to make a game to go with it."
+        }
+      },
+      "founder_19": {
+        "origin_id": "origin.leila_one_small_scene",
+        "supporter": {
+          "id": "origin_supporter_dalia_haddad",
+          "name": "Dalia Haddad",
+          "relationship": "younger sister",
+          "birth_year": 1937
+        },
+        "strength": {
+          "skill": "writing",
+          "level": 1,
+          "label": "Film editing"
+        },
+        "opening": {
+          "title": "Let the audience choose",
+          "body": "January 1972. I spent years finding a story in boxes of documentary film. Sometimes I wondered what viewers would notice if they could decide where to look instead of following my next cut.\n\nMy younger sister Dalia has offered me her garage. A contact from the editing rooms found a used ICW workshop computer. We’ve put it on an old-door desk and made room for a cot.\n\nThe screen can barely suggest the places I have in mind. I’m willing to begin with one small scene, or one simple choice. I’d like to see what someone does when I stop deciding everything for them."
+        }
+      },
+      "founder_20": {
+        "origin_id": "origin.felix_troublesome_machines",
+        "supporter": {
+          "id": "origin_supporter_walter_pike",
+          "name": "Walter Pike",
+          "relationship": "former workmate",
+          "birth_year": 1921
+        },
+        "strength": {
+          "skill": "engineering",
+          "level": 1,
+          "label": "Toy mechanisms"
+        },
+        "opening": {
+          "title": "Trouble on purpose",
+          "body": "January 1972. I repaired wind-up trains and dolls that had stopped talking. The toys I remembered best had a contrary streak: an engine that reversed unexpectedly, or a robot determined to walk in circles.\n\nWalter, who used to work at the next bench, has offered me his garage. He helped find an ICW workshop computer through a parts supplier. We’ve made an old door into a desk, with a cot alongside it.\n\nI’d like to make a game about troublesome little machines. First I need to build one that misbehaves only when I mean it to. I’ve called the first experiment Ginger Snap."
+        }
+      },
+      "founder_21": {
+        "origin_id": "origin.imani_after_the_festival",
+        "supporter": {
+          "id": "origin_supporter_grace_porter",
+          "name": "Grace Porter",
+          "relationship": "friend",
+          "birth_year": 1936
+        },
+        "strength": {
+          "skill": "qa",
+          "level": 1,
+          "label": "Event run-throughs"
+        },
+        "opening": {
+          "title": "After the chairs went back",
+          "body": "January 1972. After the last festival, a few of us stayed behind talking about a game we might make. Everyone had work on Monday. I kept thinking about it long after the borrowed chairs went back.\n\nGrace, who helped with the stalls, has offered me her garage. A festival equipment contact found an ICW workshop computer. We’ve set it on an old-door desk, with a cot in the corner.\n\nI know how to check a plan before people depend on it. Learning the machine will be another matter. For now, I’ll begin with one small game and leave room for the things I haven’t thought of."
+        }
+      },
+      "founder_22": {
+        "origin_id": "origin.kit_curious_visitors",
+        "supporter": {
+          "id": "origin_supporter_nora_banks",
+          "name": "Nora Banks",
+          "relationship": "friend",
+          "birth_year": 1941
+        },
+        "strength": {
+          "skill": "design",
+          "level": 1,
+          "label": "Interactive displays"
+        },
+        "opening": {
+          "title": "A worthwhile distraction",
+          "body": "January 1972. I made an aquarium feeding display with movable fish and little doors to open. Children kept coming back. Adults did too. The director called it a distraction, which made me rather fond of it.\n\nNora, a friend from the aquarium, has offered me her garage. We found an ICW workshop computer through a maintenance contact, set up an old-door desk, and made room for a cot.\n\nJo still sends drawings of improbable fish from the other end of the country. I’ve pinned one beside the desk. I’d like to make another little world people want to poke about in, starting with what this machine can manage."
+        }
+      },
+      "founder_23": {
+        "origin_id": "origin.gabriel_begin_again",
+        "supporter": {
+          "id": "origin_supporter_helen_walsh",
+          "name": "Helen Walsh",
+          "relationship": "friend",
+          "birth_year": 1925
+        },
+        "strength": {
+          "skill": "design",
+          "level": 1,
+          "label": "Teaching new learners"
+        },
+        "opening": {
+          "title": "Homework of my own",
+          "body": "January 1972. I teach evening classes for people who worry they’ve left it too late to begin again. I know something about that worry. Living openly as a man in my thirties meant learning to introduce myself all over again.\n\nMy students have taken an interest in my unfinished game. Helen, a friend who helps run the classes, has offered me her garage. A retired ICW workshop computer sits on an old-door desk, with a cot beside the workbench.\n\nI want to make a challenge that lets people learn without feeling foolish. The students are delighted that, for once, they can ask whether I’ve done my homework."
+        }
+      },
+      "founder_24": {
+        "origin_id": "origin.tessa_rainy_expedition",
+        "supporter": {
+          "id": "origin_supporter_moira_ward",
+          "name": "Moira Ward",
+          "relationship": "cousin",
+          "birth_year": 1938
+        },
+        "strength": {
+          "skill": "qa",
+          "level": 1,
+          "label": "Field testing"
+        },
+        "opening": {
+          "title": "The expedition indoors",
+          "body": "January 1972. I tested tents and packs, then filled the margins of my field notes with journeys I hadn’t taken. During one very wet weekend, I turned a journey into a game for the friends stuck indoors with me. They wanted another before the rain stopped.\n\nMy cousin Moira has offered me her garage. We found an ICW workshop computer through an equipment designer I know. It sits on an old-door desk, with a cot by the wall.\n\nI’ve brought the notes and a smooth stone from that walk. I’d like to put one of those expeditions on the screen eventually. For now, I’ll start with a small game. I’m used to checking what the equipment can carry."
+        }
+      },
+      "founder_25": {
+        "origin_id": "origin.drew_after_closing",
+        "supporter": {
+          "id": "origin_supporter_evelyn_kim",
+          "name": "Evelyn Kim",
+          "relationship": "older sister",
+          "birth_year": 1927
+        },
+        "strength": {
+          "skill": "design",
+          "level": 1,
+          "label": "After-hours games"
+        },
+        "opening": {
+          "title": "After the supper rush",
+          "body": "January 1972. I ran restaurant shifts where something was always broken and dinner still had to reach the tables. After closing, we made up games for the staff. I also borrowed an electronics kit and stayed up later than I should have.\n\nSaving enough to leave took years. My older sister Evelyn has offered me her garage, with a cot, an old-door desk, and a used ICW workshop computer we found through a restaurant supplier.\n\nMei says I still glance at the clock when the supper rush would begin. I’m getting used to the quiet. I’d like to fill it with a small game, and eventually characters as awkward and warm as the people I worked with."
+        }
+      }
+    },
+    "platforms": [
+      {
+        "id": "relay_cabinet",
+        "name": "Relay Cabinet",
+        "introduced_on": "1971-11-01",
+        "access_on_NA": "1971-11-01"
+      },
+      {
+        "id": "parlor_play",
+        "name": "Parlor Play",
+        "introduced_on": "1972-09-01",
+        "access_on_NA": "1972-09-01"
+      },
+      {
+        "id": "terminal_circle",
+        "name": "Terminal Circle",
+        "introduced_on": "1973-06-01",
+        "access_on_NA": "1973-06-01"
+      }
+    ]
+  },
+  "decisions": {
+    "overhead_cents_per_week": 12000,
+    "crisis_vs_ordinary": "amend-table-g",
+    "first_cabinet_beat": "cut",
+    "founder_openings": [
+      "founder_01",
+      "founder_02",
+      "founder_03",
+      "founder_04",
+      "founder_05",
+      "founder_06"
+    ],
+    "decided_by": "Zach, 2026-11-04 00:10 PT, in chat with Claude",
+    "notes": {
+      "overhead": "$120/week: between Table F4's $70 and the checkout's $420; challenging but doable. GDD Table F4 to be amended.",
+      "crisis_vs_ordinary": "Amend Table G so crisis pay is a rescue, not a career: bills covered plus a stipend that stays below ordinary pay-per-week. Ordinary briefs are tuned against the $120 overhead by this pipeline.",
+      "founder_openings": "Roster condensed to six founders for this slice; the other 19 profiles stay in the file untouched until a separate roster decision removes them."
+    }
+  }
+}
