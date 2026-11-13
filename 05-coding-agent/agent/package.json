@@ -1,0 +1,15 @@
+{
+  "name": "eog-goal-oriented-coding-agent",
+  "version": "0.1.0",
+  "description": "Evolution of Gaming, ELVTR Assignment #5: a goal-oriented coding agent. It scores a backlog, finds the gaps, writes code inside an allowlist, and iterates until the checks pass.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node test/run_mock_test.mjs",
+    "test:priority": "node test/priority_test.mjs",
+    "plan": "node loop.mjs --plan",
+    "start": "node loop.mjs"
+  },
+  "dependencies": {}
+}
