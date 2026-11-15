@@ -44,20 +44,29 @@ export async function workOn({ root, task, coder, maxIter = 3, evidenceDir, log 
     try { out = await coder({ task, files, feedback, attempt }); }
     catch (e) { rec.error = String(e.message || e); feedback = "The code-writing step failed: " + rec.error; iterations.push(rec); log(`  attempt ${attempt}: coder error — ${rec.error}`); continue; }
     rec.notes = out.notes; rec.model = out.model; rec.usage = out.usage;
-    for (const f of out.files) {
-      if (!allowed(f.path, task.allowlist)) { rec.refused.push(f.path); continue; }
-      const abs = join(root, f.path);
-      if (!snapshot.has(f.path)) snapshot.set(f.path, existsSync(abs) ? readFileSync(abs, "utf8") : null);
-      mkdirSync(dirname(abs), { recursive: true }); writeFileSync(abs, f.content); rec.wrote.push(f.path);
+    const problems = [];
+    const keep = (p) => { const abs = join(root, p); if (!snapshot.has(p)) snapshot.set(p, existsSync(abs) ? readFileSync(abs, "utf8") : null); return abs; };
+    for (const e of out.edits || []) {
+      if (!allowed(e.path, task.allowlist)) { rec.refused.push(e.path); continue; }
+      const abs = join(root, e.path);
+      if (!existsSync(abs)) { problems.push(`Edit to ${e.path}: the file does not exist. Create it with "files".`); continue; }
+      const cur = readFileSync(abs, "utf8"), n = cur.split(e.find).length - 1;
+      if (n !== 1) { problems.push(`Edit to ${e.path}: the "find" text appears ${n} times, it must appear exactly once. It began: ${JSON.stringify(e.find.slice(0, 120))}`); continue; }
+      keep(e.path); writeFileSync(abs, cur.replace(e.find, () => e.replace)); rec.wrote.push(e.path);
     }
+    for (const f of out.files || []) {
+      if (!allowed(f.path, task.allowlist)) { rec.refused.push(f.path); continue; }
+      const abs = keep(f.path); mkdirSync(dirname(abs), { recursive: true }); writeFileSync(abs, f.content); rec.wrote.push(f.path);
+    }
+    rec.edit_problems = problems;
     const results = detectGaps(root, task);
     rec.checks = results.map((r) => ({ check: r.check, ok: r.ok, detail: r.detail.slice(0, 1500) }));
     const failing = openGaps(results);
-    rec.pass = failing.length === 0 && rec.refused.length === 0;
+    rec.pass = failing.length === 0 && rec.refused.length === 0 && problems.length === 0;
     iterations.push(rec);
-    log(`  attempt ${attempt}: wrote ${rec.wrote.length} file(s), ${results.length - failing.length}/${results.length} checks pass${rec.refused.length ? `, refused ${rec.refused.join(", ")}` : ""}`);
+    log(`  attempt ${attempt}: wrote ${rec.wrote.length} change(s), ${results.length - failing.length}/${results.length} checks pass${rec.refused.length ? `, refused ${rec.refused.join(", ")}` : ""}`);
     if (rec.pass) break;
-    feedback = [...failing.map((r) => r.detail), ...rec.refused.map((p) => `You tried to write ${p}, which is outside the allowlist. It was not written.`)].join("\n\n");
+    feedback = [...problems, ...failing.map((r) => r.detail), ...rec.refused.map((p) => `You tried to write ${p}, which is outside the allowlist. It was not written.`)].join("\n\n");
   }
   const pass = iterations.at(-1)?.pass === true;
   if (!pass) for (const [p, original] of snapshot) { const abs = join(root, p); if (original == null) rmSync(abs, { force: true }); else writeFileSync(abs, original); }
@@ -82,6 +91,7 @@ async function main() {
   if (!pick) { console.log(wanted ? `\n${wanted} is not an open task.` : "\nNothing open that is not blocked."); return; }
   console.log(`\nWorking on ${pick.task.id}: ${pick.task.title}`);
   const { anthropicCoder } = await import("./coder.mjs");
+  if (existsSync(join(root, ".git"))) { const { execFileSync } = await import("node:child_process"); const dirty = execFileSync("git", ["status", "--porcelain", "--untracked-files=no"], { cwd: root, encoding: "utf8" }).trim(); if (dirty) { console.error("\nThe checkout has uncommitted changes. Commit or stash them first, so the agent's work is the only diff:\n" + dirty); process.exit(2); } }
   const run = new Date().toISOString().replace(/[-:]/g, "").slice(0, 13);
   const receipt = await workOn({ root, task: pick.task, coder: anthropicCoder(), maxIter: Number(arg("--max-iter", 3)), evidenceDir: resolve(HERE, arg("--evidence", join("..", "evidence", run))) });
   console.log(receipt.pass ? `\nPASS in ${receipt.attempts} attempt(s). Changed: ${receipt.files_changed.join(", ")}` : `\nNOT DONE after ${receipt.attempts} attempt(s). Files restored to how they were.`);

@@ -7,24 +7,63 @@
       "id": "founder-date",
       "title": "Founder screen shows the real opening date instead of \"1 January 1972\"",
       "why": "The game opens on 1 November 1971, but the founder detail line is a hard-coded string. First thing a new player reads is a wrong date.",
-      "brief": "In source/scripts/main.gd the founder detail note is built from the literal \"Normal · 1 January 1972 · \". Build the date from the campaign's actual start date so it can never drift again. Keep the rest of the line unchanged.",
-      "player_impact": 2, "blocks_loop": false, "effort": 1, "risk": 1, "deps": [],
-      "allowlist": ["source/scripts/main.gd"],
+      "brief": "In source/scripts/main.gd the founder detail note is built from the literal \"Normal · 1 January 1972 · \". Build the date from the campaign's actual start date so it can never drift again. Keep the rest of the line unchanged. The check after your edit runs the existing test_campaign_opening_date suite to prove the game still loads.",
+      "player_impact": 2,
+      "blocks_loop": false,
+      "effort": 1,
+      "risk": 1,
+      "deps": [],
+      "allowlist": [
+        "source/scripts/main.gd"
+      ],
       "checks": [
-        { "type": "file_not_contains", "path": "source/scripts/main.gd", "pattern": "1 January 1972" }
+        {
+          "type": "file_not_contains",
+          "path": "source/scripts/main.gd",
+          "pattern": "1 January 1972"
+        },
+        {
+          "type": "command",
+          "cmd": "node tooling/run_suite.mjs test_campaign_opening_date --out evidence/regression/a5-agent",
+          "timeout_s": 1500
+        }
       ]
     },
     {
       "id": "platform-empty-reason",
       "title": "Create a game → Platform says why it is empty before any platform exists",
       "why": "In November 1971 no platform exists yet. The Platform step shows a title and a Back button and nothing else: a dead end with no reason (phone playtest, screenshot 12475).",
-      "brief": "When the Platform step has no platform to offer, show one plain sentence saying none exists yet and when the first is expected, plus a way back to paid work. Write the test first.",
-      "player_impact": 4, "blocks_loop": true, "effort": 2, "risk": 2, "deps": [],
-      "allowlist": ["source/scripts/main.gd", "source/tests/test_platform_empty_state.gd"],
-      "read": ["source/scripts/main.gd"],
+      "brief": "In November 1971 no platform exists, so host.sim.Platforms.choices(host.sim) is empty when source/scripts/decision_card.gd builds the Platform step (build_creation_platform). Today the step shows a title and Back and nothing else. When there is no platform to offer, add one Label named \"PlatformEmptyReason\" to that page with a plain sentence: no platform exists yet, and paid work on the Work sheet is the way to earn until one arrives. Do not change behaviour when platforms exist. Also write source/tests/test_platform_empty_state.gd as a headless SceneTree test in the same style as source/tests/test_creation_availability.gd (extends SceneTree, a check() counter, and a final print of exactly \"<N> checks, <M> failures\" before quit(1 if failures else 0)). Keep the test small: it may build the decision card through the same helpers the existing test uses, or test a small pure helper you add to decision_card.gd that returns the sentence for an empty list and \"\" otherwise. It must fail without your change and pass with it.",
+      "player_impact": 4,
+      "blocks_loop": true,
+      "effort": 2,
+      "risk": 2,
+      "deps": [],
+      "allowlist": [
+        "source/scripts/decision_card.gd",
+        "source/tests/test_platform_empty_state.gd",
+        "source/tests/test_platform_empty_state.gd.uid"
+      ],
+      "read": [
+        "source/scripts/decision_card.gd",
+        "source/tests/test_creation_availability.gd",
+        "source/tests/creation_test_input.gd"
+      ],
       "checks": [
-        { "type": "file_exists", "path": "source/tests/test_platform_empty_state.gd" },
-        { "type": "command", "cmd": "node tooling/run_suite.mjs test_platform_empty_state --out evidence/regression/a5-agent", "timeout_s": 420 }
+        {
+          "type": "file_contains",
+          "path": "source/scripts/decision_card.gd",
+          "pattern": "PlatformEmptyReason"
+        },
+        {
+          "type": "file_exists",
+          "path": "source/tests/test_platform_empty_state.gd"
+        },
+        {
+          "type": "command",
+          "cmd": "node tooling/run_suite.mjs test_platform_empty_state --out evidence/regression/a5-agent",
+          "timeout_s": 1500
+        }
       ]
     },
     {
@@ -32,12 +71,30 @@
       "title": "First-visit help appears once as an introduction, then lives behind an \"i\" button",
       "why": "The tip floats over the panel it explains and hides its controls (phone screenshots 12465, 12467, 12473, 12480). Zach's direction 11 Nov: an introduction shown once, then a small symbol to reopen it.",
       "brief": "Show each sheet's introduction once per save, centred, with one dismiss button. After that, a small \"i\" button in the sheet header reopens it. The introduction never takes space inside the sheet.",
-      "player_impact": 4, "blocks_loop": false, "effort": 4, "risk": 3, "deps": [],
-      "allowlist": ["source/scripts/main.gd", "source/scripts/sheet.gd", "source/tests/test_intro_once.gd"],
-      "read": ["source/scripts/main.gd", "source/data/first_use_tips.json"],
+      "player_impact": 4,
+      "blocks_loop": false,
+      "effort": 4,
+      "risk": 3,
+      "deps": [],
+      "allowlist": [
+        "source/scripts/main.gd",
+        "source/scripts/sheet.gd",
+        "source/tests/test_intro_once.gd"
+      ],
+      "read": [
+        "source/scripts/main.gd",
+        "source/data/first_use_tips.json"
+      ],
       "checks": [
-        { "type": "file_exists", "path": "source/tests/test_intro_once.gd" },
-        { "type": "command", "cmd": "node tooling/run_suite.mjs test_intro_once --out evidence/regression/a5-agent", "timeout_s": 420 }
+        {
+          "type": "file_exists",
+          "path": "source/tests/test_intro_once.gd"
+        },
+        {
+          "type": "command",
+          "cmd": "node tooling/run_suite.mjs test_intro_once --out evidence/regression/a5-agent",
+          "timeout_s": 1500
+        }
       ]
     },
     {
@@ -45,12 +102,29 @@
       "title": "Themed touch sounds: click, sheet open and close, confirm, not-available",
       "why": "The game is silent. Zach's direction 11 Nov: touch sounds in a 1971 workshop-and-arcade voice, generated in code, no music yet.",
       "brief": "Add a small sound module that generates five short sounds in code (no audio files) and plays them on button press, sheet open, sheet close, confirm and refused action. It must respect a mute setting.",
-      "player_impact": 3, "blocks_loop": false, "effort": 3, "risk": 2, "deps": [],
-      "allowlist": ["source/scripts/ui_sounds.gd", "source/scripts/main.gd", "source/tests/test_ui_sounds.gd"],
-      "read": ["source/scripts/main.gd"],
+      "player_impact": 3,
+      "blocks_loop": false,
+      "effort": 3,
+      "risk": 2,
+      "deps": [],
+      "allowlist": [
+        "source/scripts/ui_sounds.gd",
+        "source/scripts/main.gd",
+        "source/tests/test_ui_sounds.gd"
+      ],
+      "read": [
+        "source/scripts/main.gd"
+      ],
       "checks": [
-        { "type": "file_exists", "path": "source/scripts/ui_sounds.gd" },
-        { "type": "command", "cmd": "node tooling/run_suite.mjs test_ui_sounds --out evidence/regression/a5-agent", "timeout_s": 420 }
+        {
+          "type": "file_exists",
+          "path": "source/scripts/ui_sounds.gd"
+        },
+        {
+          "type": "command",
+          "cmd": "node tooling/run_suite.mjs test_ui_sounds --out evidence/regression/a5-agent",
+          "timeout_s": 1500
+        }
       ]
     },
     {
@@ -58,12 +132,30 @@
       "title": "Garage card offers paid work until a platform exists",
       "why": "The garage prompt invites the player to make a game they cannot yet make. Until a platform exists it should point at paid work.",
       "brief": "When no platform is available, the garage's first-action card offers paid work. Once a platform exists it offers Create a game.",
-      "player_impact": 3, "blocks_loop": false, "effort": 2, "risk": 2, "deps": ["platform-empty-reason"],
-      "allowlist": ["source/scripts/main.gd", "source/tests/test_garage_first_card.gd"],
-      "read": ["source/scripts/main.gd"],
+      "player_impact": 3,
+      "blocks_loop": false,
+      "effort": 2,
+      "risk": 2,
+      "deps": [
+        "platform-empty-reason"
+      ],
+      "allowlist": [
+        "source/scripts/main.gd",
+        "source/tests/test_garage_first_card.gd"
+      ],
+      "read": [
+        "source/scripts/main.gd"
+      ],
       "checks": [
-        { "type": "file_exists", "path": "source/tests/test_garage_first_card.gd" },
-        { "type": "command", "cmd": "node tooling/run_suite.mjs test_garage_first_card --out evidence/regression/a5-agent", "timeout_s": 420 }
+        {
+          "type": "file_exists",
+          "path": "source/tests/test_garage_first_card.gd"
+        },
+        {
+          "type": "command",
+          "cmd": "node tooling/run_suite.mjs test_garage_first_card --out evidence/regression/a5-agent",
+          "timeout_s": 1500
+        }
       ]
     }
   ]

@@ -37,12 +37,12 @@ const right = base + "\nexport function format(cents) { return '$' + Math.floor(
 check("allowlist: globs match, escapes do not", allowed("source/scripts/main.gd", ["source/scripts/*.gd"]) && allowed("evidence/a/b/c.json", ["evidence/**"]) && !allowed("source/data/x.json", ["source/scripts/*.gd"]) && !allowed("../outside.js", ["**"]) && !allowed("/etc/passwd", ["**"]));
 // 4. the loop: wrong first, feedback, right second
 { const root = fresh(); const seen = []; const ev = join(root, "evidence");
-  const coder = async ({ feedback, attempt }) => { seen.push(feedback); return attempt === 1 ? { files: [{ path: "src/receipt.js", content: wrongPad }, { path: "test/receipt_test.mjs", content: "console.log('cheat')" }], notes: "first try" } : { files: [{ path: "src/receipt.js", content: right }], notes: "pad the cents" }; };
+  const coder = async ({ feedback, attempt }) => { seen.push(feedback); return attempt === 1 ? { files: [{ path: "src/receipt.js", content: wrongPad }, { path: "test/receipt_test.mjs", content: "console.log('cheat')" }], notes: "first try" } : { edits: [attempt === 2 ? { path: "src/receipt.js", find: "nowhere in the file", replace: "x" } : { path: "src/receipt.js", find: "(cents % 100)", replace: "String(cents % 100).padStart(2, '0')" }], files: [], notes: "pad the cents" }; };
   const rec = await workOn({ root, task, coder, maxIter: 3, evidenceDir: ev, log: quiet });
-  check("loop: passes on the second attempt", rec.pass && rec.attempts === 2, rec);
+  check("loop: a find that does not match is reported, not guessed; an exact edit passes on the next attempt", rec.pass && rec.attempts === 3 && rec.iterations[1].edit_problems.length === 1 && /appears 0 times/.test(seen[2]), rec.iterations.map((i) => [i.pass, i.edit_problems]));
   check("loop: attempt 1's failure text is fed back to the coder", seen[0] === "" && /\$0\.5|wanted \$0\.05/.test(seen[1]), seen);
   check("loop: a write outside the allowlist is refused and reported", rec.iterations[0].refused[0] === "test/receipt_test.mjs" && /outside the allowlist/.test(seen[1]) && !readFileSync(join(root, "test/receipt_test.mjs"), "utf8").includes("cheat"));
-  check("loop: receipt written with every attempt", existsSync(join(ev, "format-money.json")) && JSON.parse(readFileSync(join(ev, "format-money.json"), "utf8")).iterations.length === 2);
+  check("loop: receipt written with every attempt", existsSync(join(ev, "format-money.json")) && JSON.parse(readFileSync(join(ev, "format-money.json"), "utf8")).iterations.length === 3);
   check("after a pass the task has no gaps", openGaps(detectGaps(root, task)).length === 0);
   rmSync(root, { recursive: true, force: true }); }
 // 5. never passes → files restored
@@ -50,10 +50,10 @@ check("allowlist: globs match, escapes do not", allowed("source/scripts/main.gd"
   check("loop: gives up after max attempts and restores the files", !rec.pass && rec.attempts === 2 && readFileSync(join(root, "src/receipt.js"), "utf8") === base, rec.attempts);
   rmSync(root, { recursive: true, force: true }); }
 // 6. coder plumbing
-{ const p = parseReply('Here you go:\n```json\n{"files":[{"path":"a.js","content":"x"}],"notes":"n"}\n```');
+{ const p = parseReply('Here you go:\n```json\n{"files":[{"path":"a.js","content":"x"}],"edits":[{"path":"b.js","find":"q","replace":"r"}],"notes":"n"}\n```');
   let threw = false; try { parseReply("no json here"); } catch { threw = true; }
   const prompt = buildPrompt({ task, files: [{ path: "src/receipt.js", content: base }], feedback: "boom", attempt: 2 });
-  check("coder: reply parsing and prompt carry the task, the allowlist and the feedback", p.files[0].path === "a.js" && threw && prompt.includes("src/receipt.js") && prompt.includes("boom") && prompt.includes("format-money")); }
+  check("coder: reply parsing and prompt carry the task, the allowlist and the feedback", p.files[0].path === "a.js" && p.edits[0].find === "q" && threw && prompt.includes("src/receipt.js") && prompt.includes("boom") && prompt.includes("format-money")); }
 
 console.log(`\n${results.filter(Boolean).length}/${results.length} checks passed`);
 process.exit(results.every(Boolean) ? 0 : 1);
