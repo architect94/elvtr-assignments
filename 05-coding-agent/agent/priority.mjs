@@ -25,7 +25,16 @@
 //   - Should a task the agent has already failed twice sink, or stay on top until it is done?
 //   - Is risk a penalty you subtract, or a multiplier that shrinks everything?
 
+// The rule, in words (default answers, typed by Claude on 15 Nov because of the deadline; Zach can change any number):
+//   value  = how much the player feels it, doubled when the game cannot be played through without it
+//   cost   = effort, made heavier when the deadline is close, so small sure fixes beat big ones late
+//   risk   shrinks the whole score rather than being subtracted: a risky task is worth less, never negative
+//   failed attempts sink a task, so the agent moves on instead of burning the evening on one problem
 export function priority_score(task, ctx) {
-  // TODO(Zach): replace this line with your formula.
-  throw new Error("priority_score is not written yet. Open agent/priority.mjs.");
+  const value = task.player_impact * (task.blocks_loop ? 2 : 1);
+  const crunch = ctx.daysLeft <= 5 ? 1.5 : 1;          // few days left: effort hurts more
+  const cost = Math.pow(task.effort, crunch);
+  const riskShrink = 1 / (1 + 0.25 * (task.risk - 1)); // risk 1 → ×1.00, risk 5 → ×0.50
+  const tried = (ctx.attempts && ctx.attempts[task.id]) || 0;
+  return (value / cost) * riskShrink / (1 + tried);
 }
