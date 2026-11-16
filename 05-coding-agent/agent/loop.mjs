@@ -91,7 +91,7 @@ async function main() {
   if (!pick) { console.log(wanted ? `\n${wanted} is not an open task.` : "\nNothing open that is not blocked."); return; }
   console.log(`\nWorking on ${pick.task.id}: ${pick.task.title}`);
   const { anthropicCoder } = await import("./coder.mjs");
-  if (existsSync(join(root, ".git"))) { const { execFileSync } = await import("node:child_process"); const dirty = execFileSync("git", ["status", "--porcelain", "--untracked-files=no"], { cwd: root, encoding: "utf8" }).trim(); if (dirty) { console.error("\nThe checkout has uncommitted changes. Commit or stash them first, so the agent's work is the only diff:\n" + dirty); process.exit(2); } }
+  if (existsSync(join(root, ".git"))) { const { execFileSync } = await import("node:child_process"); const dirty = execFileSync("git", ["status", "--porcelain", "--untracked-files=no"], { cwd: root, encoding: "utf8" }).split("\n").filter((l) => l.trim() && !l.slice(3).replace(/^"/, "").startsWith("evidence/")).join("\n"); if (dirty) { console.error("\nThe checkout has uncommitted changes. Commit or stash them first, so the agent's work is the only diff:\n" + dirty); process.exit(2); } }
   const run = new Date().toISOString().replace(/[-:]/g, "").slice(0, 13);
   const receipt = await workOn({ root, task: pick.task, coder: anthropicCoder(), maxIter: Number(arg("--max-iter", 3)), evidenceDir: resolve(HERE, arg("--evidence", join("..", "evidence", run))) });
   console.log(receipt.pass ? `\nPASS in ${receipt.attempts} attempt(s). Changed: ${receipt.files_changed.join(", ")}` : `\nNOT DONE after ${receipt.attempts} attempt(s). Files restored to how they were.`);
