@@ -1,0 +1,72 @@
+{
+  "task": "platform-empty-reason",
+  "title": "Create a game → Platform says why it is empty before any platform exists",
+  "pass": true,
+  "attempts": 1,
+  "restored_on_failure": false,
+  "files_changed": [
+    "source/scripts/decision_card.gd",
+    "source/tests/test_platform_empty_state.gd",
+    "source/tests/test_platform_empty_state.gd.uid"
+  ],
+  "iterations": [
+    {
+      "attempt": 1,
+      "started": "2026-11-16T02:44:36.149Z",
+      "wrote": [
+        "source/scripts/decision_card.gd",
+        "source/tests/test_platform_empty_state.gd",
+        "source/tests/test_platform_empty_state.gd.uid"
+      ],
+      "refused": [],
+      "notes": "Added a static helper platform_empty_reason() and a PlatformEmptyReason label on the Platform page when Platforms.choices is empty; behaviour with platforms is unchanged. Added a small headless test of the helper and label presence, plus its uid file.",
+      "model": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 36908,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 2006,
+        "output_tokens_details": {
+          "thinking_tokens": 975
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "edit_problems": [],
+      "checks": [
+        {
+          "check": {
+            "type": "file_contains",
+            "path": "source/scripts/decision_card.gd",
+            "pattern": "PlatformEmptyReason"
+          },
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": {
+            "type": "file_exists",
+            "path": "source/tests/test_platform_empty_state.gd"
+          },
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": {
+            "type": "command",
+            "cmd": "node tooling/run_suite.mjs test_platform_empty_state --out evidence/regression/a5-agent",
+            "timeout_s": 1500
+          },
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "pass": true
+    }
+  ]
+}

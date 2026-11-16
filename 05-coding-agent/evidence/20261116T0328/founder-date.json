@@ -1,0 +1,61 @@
+{
+  "task": "founder-date",
+  "title": "Founder screen shows the real opening date instead of \"1 January 1972\"",
+  "pass": true,
+  "attempts": 1,
+  "restored_on_failure": false,
+  "files_changed": [
+    "source/scripts/main.gd"
+  ],
+  "iterations": [
+    {
+      "attempt": 1,
+      "started": "2026-11-16T03:28:20.744Z",
+      "wrote": [
+        "source/scripts/main.gd",
+        "source/scripts/main.gd"
+      ],
+      "refused": [],
+      "notes": "Replaced the hard-coded founder note date with a new opening_date_label() helper that formats the simulation's calendar start date (falling back to current_date()), keeping the 'Normal · … · cash' layout and the '1 November 1971' style of the old string.",
+      "model": "claude-sonnet-5-5",
+      "usage": {
+        "input_tokens": 51444,
+        "cache_creation_input_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 0
+        },
+        "output_tokens": 1311,
+        "output_tokens_details": {
+          "thinking_tokens": 781
+        },
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "edit_problems": [],
+      "checks": [
+        {
+          "check": {
+            "type": "file_not_contains",
+            "path": "source/scripts/main.gd",
+            "pattern": "1 January 1972"
+          },
+          "ok": true,
+          "detail": ""
+        },
+        {
+          "check": {
+            "type": "command",
+            "cmd": "node tooling/run_suite.mjs test_campaign_opening_date --out evidence/regression/a5-agent",
+            "timeout_s": 1500
+          },
+          "ok": true,
+          "detail": ""
+        }
+      ],
+      "pass": true
+    }
+  ]
+}
