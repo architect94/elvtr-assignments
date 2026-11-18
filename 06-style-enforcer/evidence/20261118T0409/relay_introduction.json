@@ -1,0 +1,136 @@
+{
+  "scene": "relay_introduction",
+  "accepted": true,
+  "kept": true,
+  "before": 92,
+  "final": 92,
+  "rounds": [
+    {
+      "round": 0,
+      "role": "current",
+      "letter": {
+        "headline": "Mara has room for a cabinet",
+        "body": "We've got room for a cabinet at Lantern. When you've got a game ready to try, I'd like to see how people get on with it.\n\nI can watch the newcomers finding the controls, or keep an eye on who comes back for another go. Is there anything in particular you'd like me to look for?",
+        "choices": [
+          {
+            "id": "readability",
+            "label": "Watch the first-time players",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You've asked Lantern to watch how first-time players get started."
+          },
+          {
+            "id": "replay",
+            "label": "Watch the repeat players",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You've asked Lantern to watch who returns for another round."
+          },
+          {
+            "id": "later",
+            "label": "I'll be in touch when it's ready",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You let Lantern know you'll be in touch when there's a game to try."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-03."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 8,
+          "reason": "Short practical questions and a plain, newcomer-focused concern ('how people get on with it', 'newcomers finding the controls') fit Mara. Nothing contradicts the cast note, though the dry humor is barely audible."
+        },
+        "fits_the_moment": {
+          "score": 8,
+          "reason": "Nothing stated contradicts the situation: no game exists yet, and the letter correctly looks ahead to 'when you've got a game ready to try'. It skips the paid jobs and the platform, which it doesn't need to mention."
+        },
+        "choices_honest": {
+          "score": 8,
+          "reason": "Each tradeoff says the reply is remembered and assigns no work, money or skills, which matches the wiring that only writes a value. The outcome copy ('You've asked Lantern to watch...') is a modest description of a remembered reply, with no promised event."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Plain, short and warm, with no hype, slang or marketing phrasing. It is modest rather than memorable, and nothing in it is specific to the garage studio."
+        }
+      },
+      "total": 92,
+      "fixing": []
+    }
+  ],
+  "result": {
+    "id": "relay_introduction",
+    "kind": "original_story",
+    "headline": "Mara has room for a cabinet",
+    "body": "We've got room for a cabinet at Lantern. When you've got a game ready to try, I'd like to see how people get on with it.\n\nI can watch the newcomers finding the controls, or keep an eye on who comes back for another go. Is there anything in particular you'd like me to look for?",
+    "speaker_id": "npc_mara_bell",
+    "trigger": {
+      "type": "campaign_day",
+      "not_before": "1972-01-03",
+      "once": true,
+      "late_load": "archive_without_interrupt"
+    },
+    "choices": [
+      {
+        "id": "readability",
+        "label": "Watch the first-time players",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.relay_introduction",
+          "value": "readability"
+        },
+        "proposal": null,
+        "outcome_copy": "You've asked Lantern to watch how first-time players get started."
+      },
+      {
+        "id": "replay",
+        "label": "Watch the repeat players",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.relay_introduction",
+          "value": "replay"
+        },
+        "proposal": null,
+        "outcome_copy": "You've asked Lantern to watch who returns for another round."
+      },
+      {
+        "id": "later",
+        "label": "I'll be in touch when it's ready",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.relay_introduction",
+          "value": "later"
+        },
+        "proposal": null,
+        "outcome_copy": "You let Lantern know you'll be in touch when there's a game to try."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.relay_introduction",
+    "content_status": "authored_not_installed"
+  }
+}

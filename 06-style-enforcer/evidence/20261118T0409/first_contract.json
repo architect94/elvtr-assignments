@@ -1,0 +1,218 @@
+{
+  "scene": "first_contract",
+  "accepted": true,
+  "before": 87,
+  "final": 92,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "Cabinet work, if you want it",
+        "body": "Lantern Venue Cooperative has a cabinet that needs looking at. Can you spare the time? I can send the details, so you can see the work and the pay.\n\nIt would take hours from your own game. Look it over before you say yes.",
+        "choices": [
+          {
+            "id": "contract",
+            "label": "Send me the details",
+            "tradeoff": "You'll be quoted a price for the work. It takes your working time only if you confirm, and only while the offer stands.",
+            "outcome_copy": "Mara says she'll write up the job and the pay. You can still turn it down."
+          },
+          {
+            "id": "own_game",
+            "label": "I'll stay on my own game",
+            "tradeoff": "Your answer is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Mara you'd rather keep your hours for your own game."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your answer is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Mara you aren't ready to decide. Nothing is agreed yet."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-05."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "Short, practical and a little dry in 'Can you spare the time?' and 'Look it over before you say yes.' But there is no clear dry humour, and nothing shows she cares whether a stranger understands the first ten seconds. It reads as generic and could come from any client."
+        },
+        "fits_the_moment": {
+          "score": 7,
+          "reason": "Cabinet jobs open on 1972-01-01, so a cabinet offer on 5 January fits. 'Hours from your own game' implies a game in progress, though the founder may only have just been able to buy a platform. The letter never says whether the player has started one. It is a small quibble."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "The 'contract' choice opens a quote that is confirmed later, and the available_worker_time and offer_still_available guards match 'only if you confirm, and only while the offer stands.' The other two choices say they only record an answer. A very minor point: 'Mara says she'll write up the job and the pay' is slightly more specific than the quote wiring."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Plain, short and warm enough, with no hype, slang or marketing language. It is brief and not very memorable, and nothing in it is specific to the garage studio."
+        }
+      },
+      "total": 90,
+      "fixing": [
+        "voice",
+        "fits_the_moment"
+      ]
+    },
+    {
+      "round": 2,
+      "role": "refiner",
+      "letter": {
+        "headline": "Cabinet work, if you want it",
+        "body": "Mara Bell, Lantern Venue Cooperative. I've got a cabinet that needs looking at. Can you spare the time? Nobody wants a machine nobody can work out in ten seconds. Mine has been staring at people.\n\nIt would come out of your working hours, whatever else you have going. Look it over before you say yes.",
+        "choices": [
+          {
+            "id": "contract",
+            "label": "Send me the details",
+            "tradeoff": "You'll be quoted a price for the work. It takes your working time only if you confirm, and only while the offer stands.",
+            "outcome_copy": "Mara says she'll write up the job and the pay. You can still turn it down."
+          },
+          {
+            "id": "own_game",
+            "label": "I'll keep to my own work",
+            "tradeoff": "Your answer is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Mara you'd rather keep your hours for your own work."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your answer is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Mara you aren't ready to decide. Nothing is agreed yet."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-05."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 8,
+          "reason": "The short practical questions ('Can you spare the time?'), the dry line 'Mine has been staring at people,' and the ten-second concern all fit Mara. Nothing contradicts the cast note. The humor is light, so it isn't a 10."
+        },
+        "fits_the_moment": {
+          "score": 8,
+          "reason": "Nothing stated contradicts the situation. Cabinet work is open from 1972-01-01, so offering it on 1972-01-05 fits, and the letter doesn't call paid work new or say 'first week'. It leaves the garage and the paid-jobs context unsaid, which is allowed."
+        },
+        "choices_honest": {
+          "score": 8,
+          "reason": "The 'contract' choice opens a quote that is confirmed later and guarded by worker time and offer availability. The tradeoff says exactly that, and 'You can still turn it down' matches the quoted-then-confirmed commitment. The two remembered choices state they assign no work and change no money or skills. One small quibble: 'Mara says she'll write up the job and the pay' slightly implies a written job, but a quote covers it."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "The letter is plain, short and dry, with no hype, slang or marketing language. 'Mine has been staring at people' is a line a reader would remember. It is brief and somewhat generic about the garage, so it stops short of a 10."
+        }
+      },
+      "total": 92,
+      "fixing": []
+    }
+  ],
+  "result": {
+    "id": "first_contract",
+    "kind": "original_story",
+    "headline": "Cabinet work, if you want it",
+    "body": "Mara Bell, Lantern Venue Cooperative. I've got a cabinet that needs looking at. Can you spare the time? Nobody wants a machine nobody can work out in ten seconds. Mine has been staring at people.\n\nIt would come out of your working hours, whatever else you have going. Look it over before you say yes.",
+    "speaker_id": "npc_mara_bell",
+    "trigger": {
+      "type": "campaign_day",
+      "not_before": "1972-01-05",
+      "once": true,
+      "late_load": "archive_without_interrupt"
+    },
+    "choices": [
+      {
+        "id": "contract",
+        "label": "Send me the details",
+        "tradeoff": "You'll be quoted a price for the work. It takes your working time only if you confirm, and only while the offer stands.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "contract"
+        },
+        "proposal": {
+          "type": "quote_freelance_contract",
+          "status": "requires_runtime_adapter",
+          "commitment": "quoted_then_confirmed",
+          "guards": [
+            "available_worker_time",
+            "offer_still_available"
+          ]
+        },
+        "outcome_copy": "Mara says she'll write up the job and the pay. You can still turn it down."
+      },
+      {
+        "id": "own_game",
+        "label": "I'll keep to my own work",
+        "tradeoff": "Your answer is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "own_game"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Mara you'd rather keep your hours for your own work."
+      },
+      {
+        "id": "later",
+        "label": "Ask me again later",
+        "tradeoff": "Your answer is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "later"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Mara you aren't ready to decide. Nothing is agreed yet."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.first_contract",
+    "content_status": "authored_not_installed"
+  }
+}

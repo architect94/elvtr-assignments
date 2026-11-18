@@ -1,0 +1,365 @@
+{
+  "scene": "first_ledger",
+  "accepted": false,
+  "before": 80,
+  "final": 91,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "Your first settled accounts",
+        "body": "Since November you've worked out of your uncle's garage, and the first accounts are now settled. I'm writing about the smaller studios, and I'd like to know how the headline changes the work on your desk.\n\nWhat has taken your time: the money, or the days?",
+        "choices": [
+          {
+            "id": "receipts",
+            "label": "Start with the receipts",
+            "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with what came in and what went out."
+          },
+          {
+            "id": "schedule",
+            "label": "Start with the schedule",
+            "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with how the days were spent."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+            "outcome_copy": "You put Nell off for now. The accounts stay in the ledger."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-08."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "Nell's curiosity about the desk is audible in \"how the headline changes the work on your desk\" and the closing question, and nothing contradicts a warm, observant correspondent. But the letter is thin and a bit generic: \"What has taken your time: the money, or the days?\" has little of Nell's warmth or observation, and \"I'm writing about the smaller studios\" is a stock line."
+        },
+        "fits_the_moment": {
+          "score": 8,
+          "reason": "\"Since November you've worked out of your uncle's garage, and the first accounts are now settled\" is true and avoids \"first week\". It leaves out the paid jobs and the platform, which is acceptable. A small quibble is that the headline \"Your first settled accounts\" is not obviously the news item Nell is asking about."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff says the reply is remembered and does not assign work or change money or skills, which matches the wiring that only writes narrative.choice.first_ledger. The outcome copy promises nothing beyond that; \"The accounts stay in the ledger\" is harmless."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Plain, short and free of hype, slang or marketing. It is modest and brief with little dry humour or garage-specific detail, but brevity is not a fault."
+        }
+      },
+      "total": 91,
+      "fixing": [
+        "voice"
+      ]
+    },
+    {
+      "round": 2,
+      "role": "refiner",
+      "letter": {
+        "headline": "Your first settled accounts",
+        "body": "Since November you've worked out of your uncle's garage, and now the first accounts are settled. I'm writing about the smaller studios, and I'd love to hear how a headline like that changes the work on your desk.\n\nSo tell me, Alex: what has eaten more of your weeks, the money or the days?",
+        "choices": [
+          {
+            "id": "receipts",
+            "label": "Start with the receipts",
+            "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with what came in and what went out."
+          },
+          {
+            "id": "schedule",
+            "label": "Start with the schedule",
+            "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with how the days were spent."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+            "outcome_copy": "You put Nell off for now. The accounts stay in the ledger."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-08."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "The closing question to Alex and the 'how a headline like that changes the work on your desk' line echo Nell's cast note, so nothing contradicts her. But 'I'd love to hear' is somewhat generic, and little in the phrasing could only be Nell."
+        },
+        "fits_the_moment": {
+          "score": 8,
+          "reason": "'Since November you've worked out of your uncle's garage' and 'the first accounts are settled' are true of a studio two months old and avoid 'first week'. The letter leaves paid jobs and the platform unsaid, which is acceptable."
+        },
+        "choices_honest": {
+          "score": 8,
+          "reason": "Each tradeoff says the reply is remembered and assigns no work, money or skills, which matches the wiring, which only writes a value. The outcome copy promises nothing beyond that."
+        },
+        "house_tone": {
+          "score": 7,
+          "reason": "It is plain, warm and free of hype or slang. But 'I'd love to hear how a headline like that changes the work on your desk' is slightly stiff and journalistic, and the letter has no specific garage detail or memorable line."
+        }
+      },
+      "total": 90,
+      "fixing": [
+        "voice",
+        "house_tone"
+      ]
+    },
+    {
+      "round": 3,
+      "role": "refiner",
+      "letter": {
+        "headline": "Your first settled accounts",
+        "body": "Since November you've worked out of your uncle's garage, and now the first accounts are settled. I'm writing about the smaller studios. What has the desk made of two months, Alex?\n\nI picture the door-top desk and the cot in the corner. So tell me: what has eaten more of your weeks, the money or the days?",
+        "choices": [
+          {
+            "id": "receipts",
+            "label": "Start with the receipts",
+            "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with what came in and what went out."
+          },
+          {
+            "id": "schedule",
+            "label": "Start with the schedule",
+            "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with how the days were spent."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+            "outcome_copy": "You put Nell off for now. The accounts stay in the ledger."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-08."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "Nell's curiosity and desk-specific question ('What has the desk made of two months, Alex?', the door-top desk and cot) fit the warm, observant cast note. However, 'I'm writing about the smaller studios' is a bit generic and the letter never ties a headline to the work, so it is only partly audible."
+        },
+        "fits_the_moment": {
+          "score": 8,
+          "reason": "Two months in the garage since November, the door-top desk and the cot all match the opening, and 'first accounts are settled' fits a letter dated after 8 January. It never calls this a first week and never mentions a released game. One small quibble: it leaves out the paid jobs, which a player would not notice."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff says the reply is remembered and does not assign work or change money or skills. That matches the wiring, which only writes the first_ledger value with no proposal. The outcome copy promises nothing beyond a remembered reply."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "The letter is short, plain and warm, with no hype, slang or marketing language. It is brief and has only a mild memorable line ('what has eaten more of your weeks, the money or the days?'), so it stays at 8."
+        }
+      },
+      "total": 91,
+      "fixing": [
+        "voice"
+      ]
+    },
+    {
+      "round": 4,
+      "role": "refiner",
+      "letter": {
+        "headline": "Your first settled accounts",
+        "body": "Since November you've worked out of your uncle's garage, and now the first accounts are settled. I'm writing about the smaller studios. What have you been working on?\n\nI picture the door-top desk and the cot in the corner. So tell me: does a headline about settled accounts change the work on that desk, the money or the days?",
+        "choices": [
+          {
+            "id": "receipts",
+            "label": "Start with the receipts",
+            "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with what came in and what went out."
+          },
+          {
+            "id": "schedule",
+            "label": "Start with the schedule",
+            "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with how the days were spent."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+            "outcome_copy": "You put Nell off for now. The accounts stay in the ledger."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-08."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 6,
+          "reason": "The closing question ('does a headline about settled accounts change the work on that desk, the money or the days?') is Nell's warm, desk-specific manner. But 'I'm writing about the smaller studios. What have you been working on?' is generic, any correspondent could say it, and the opening is flat."
+        },
+        "fits_the_moment": {
+          "score": 7,
+          "reason": "'Since November you've worked out of your uncle's garage' and the door-top desk and cot match the game, and it doesn't say 'first week'. But 'What have you been working on?' sits oddly after Nell has just said she knows about the accounts and the desk. The letter also doesn't mention the paid jobs. That's allowed, but it leaves the 'first settled accounts' without any grounding."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff says the reply is remembered and doesn't assign work or change money or skills, which is exactly what the wiring does. The outcome copy only describes the reply being given or put off."
+        },
+        "house_tone": {
+          "score": 7,
+          "reason": "Plain, short and free of hype or slang. But the middle is a bit stiff ('I'm writing about the smaller studios'), and there is no memorable line. The closing question is the nearest thing to one."
+        }
+      },
+      "total": 88,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "house_tone"
+      ]
+    }
+  ],
+  "result": {
+    "id": "first_ledger",
+    "kind": "original_story",
+    "headline": "Your first settled accounts",
+    "body": "Since November you've worked out of your uncle's garage, and the first accounts are now settled. I'm writing about the smaller studios, and I'd like to know how the headline changes the work on your desk.\n\nWhat has taken your time: the money, or the days?",
+    "speaker_id": "npc_nell_hart",
+    "trigger": {
+      "type": "first_week_settled",
+      "not_before": "1972-01-08",
+      "once": true,
+      "late_load": "archive_without_interrupt",
+      "conditions": [
+        "week_1_settlement_record_exists"
+      ]
+    },
+    "choices": [
+      {
+        "id": "receipts",
+        "label": "Start with the receipts",
+        "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_ledger",
+          "value": "receipts"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Nell you'd start with what came in and what went out."
+      },
+      {
+        "id": "schedule",
+        "label": "Start with the schedule",
+        "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_ledger",
+          "value": "schedule"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Nell you'd start with how the days were spent."
+      },
+      {
+        "id": "later",
+        "label": "Ask me again later",
+        "tradeoff": "Your reply is remembered. It doesn't assign work, or change money or skills.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.first_ledger",
+          "value": "later"
+        },
+        "proposal": null,
+        "outcome_copy": "You put Nell off for now. The accounts stay in the ledger."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.first_ledger",
+    "content_status": "authored_not_installed"
+  }
+}
