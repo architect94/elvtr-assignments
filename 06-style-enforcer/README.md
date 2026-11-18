@@ -1,6 +1,6 @@
 # Evolution of Gaming — Story Letter Enforcer (ELVTR Assignment #6)
 
-**Status: built, tested, and run live five times on the real game data with no human inside the loop. The final run (`evidence/20261118T0722`) accepted all five letters after the game's owner made the one rubric call that was his (below); the three rewritten letters are in the game on branch `task/story-letters`, going through the studio's review and merge gate. The receipts of every run are in `evidence/`.**
+**Status: built, tested, and run live five times on the real game data with no human inside the loop. The final run (`evidence/20261118T0722`) accepted all five letters after the game's owner made the one rubric call that was his (below); the three rewritten letters went into the game through the studio's review and merge gate and are on `main` (merge receipt `evidence/merges/2026-11-18-xal-292.json` in the game repo). The receipts of every run are in `evidence/`.**
 
 **Game:** Evolution of Gaming (EOG), a Godot 4.5.2 studio-management game. You found a one-person studio in your uncle Steve's garage on 1 November 1971 and grow it through the real history of the industry, where every real company and product has a fictional stand-in.
 
@@ -64,11 +64,23 @@ After run 4, two letters scored 91–92 overall and were not accepted only becau
 
 He chose 7 (17 Nov 2026). The rubric file records the call in its `about` line; run 5 used it, and `--write` put the accepted letters into the game on branch `task/story-letters`, which goes through the studio's review and merge gate like any other change. The loop's code did not change between runs 4 and 5.
 
+## What the studio's review caught that the rubric did not
+
+The branch went to an independent reviewer like any other change, and the reviewer returned REVISE on four points the rubric cannot see, because they are about the game's other data and code rather than the letter itself:
+
+- Eli's note said "your uncle's garage" — true for Alex, the one founder the game now offers, but the data still carries 24 older founder profiles whose garage belongs to a brother, sister, friend or colleague, and the letter code does no templating. A rubric rule checks the uncle's name is Steve; it does not check that the letter should name an uncle at all.
+- Mara's 5 January letter opened with her cast-list introduction line verbatim and re-announced the cabinet room her 3 January letter had already announced. The Evaluator scored each letter alone; nothing scores the sequence.
+- The game rewrites Mara's and Eli's letters for very late first releases by string replacement ("Mara" → "The Lantern liaison"), and the new bodies would have broken those replacements.
+- Nell asked "what has the radio and odd-job work paid", which presumes the player took paid work.
+
+All four were fixed as text (the integrator, by hand, in one commit), the wiring stayed byte-identical, and a delta review accepted. The lesson for the loop is concrete: the next rubric needs a rule scored against the *other* letters the player has already received and one against the game's post-processing of letter text; both can be code rules.
+
 ## What was done by hand
 
 - Claude drafted the rubric from the game's data and decisions; Zach reviews and edits it. The one setting he changed was `fix_below` (8 → 7), as a recorded decision.
 - Claude read the receipts between runs and changed the loop's code (the Refiner's brief, the anchors, the arrival wording, the keep-when-fitting rule). No one edited a letter, a score or a reason inside a run.
 - The letters the loop wrote are shown to Zach beside the current ones before anything is written into the game.
+- After the final run, four passages were edited by hand to fix the review findings above; the receipts in `evidence/20261118T0722` keep the loop's own text unchanged, and the game repo's history shows the edit as its own commit.
 
 ## Tests
 
