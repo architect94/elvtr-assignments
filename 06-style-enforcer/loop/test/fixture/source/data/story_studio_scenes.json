@@ -1,0 +1,621 @@
+{
+  "schema_version": 1,
+  "cast": [
+    {
+      "id": "npc_mara_bell",
+      "display_name": "Mara Bell",
+      "role": "Lantern Venue Cooperative operator liaison",
+      "active_years": [
+        1972,
+        1992
+      ],
+      "voice": "Short practical questions, dry humor, cares whether strangers understand the first ten seconds.",
+      "introduction": "I've got room for a cabinet. Can someone walking in off the street work out how to play it?",
+      "later_handling": "Lantern successors inherit the business role; do not make Mara ageless."
+    },
+    {
+      "id": "npc_inez_park",
+      "display_name": "Inez Park",
+      "role": "Independent electronics-club organizer",
+      "active_years": [
+        1975,
+        2000
+      ],
+      "voice": "Curious, precise, warns about the missing peripheral before celebrating the machine.",
+      "introduction": "We've got a kit working at the club. Come and see the whole setup before you order one.",
+      "later_handling": "Later appearances are archive letters unless a dated older portrait is authored."
+    },
+    {
+      "id": "npc_nell_hart",
+      "display_name": "Nell Hart",
+      "role": "Founding correspondent for The Circuit Courier",
+      "active_years": [
+        1972,
+        1998
+      ],
+      "voice": "Warm, observant, asks how the headline changes the work on this particular desk.",
+      "introduction": "I'm writing about the smaller studios. What have you been working on?",
+      "later_handling": "After 1998, use The Circuit Courier editorial desk, not an unchanged portrait."
+    },
+    {
+      "id": "npc_eli_torres",
+      "display_name": "Eli Torres",
+      "role": "Founder of fictional peer Juniper Circuit",
+      "active_years": [
+        1972,
+        2001
+      ],
+      "voice": "Friendly competition, remembers your decisions, succeeds and struggles independently.",
+      "introduction": "How's your game coming along? Ours is keeping us busy.",
+      "later_handling": "After 2001, successor-led studio notes; do not assert identical life outcomes in every save."
+    },
+    {
+      "id": "npc_uncle",
+      "display_name": "Your uncle",
+      "role": "The garage and the old computer",
+      "active_years": [
+        1972,
+        1995
+      ],
+      "voice": "Warm, practical, quietly proud.",
+      "later_handling": "After 1995 this is an undated note found among the old garage papers, not a new letter."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "founders_notebook",
+      "kind": "original_story",
+      "headline": "A question from Nell",
+      "body": "I'm writing about the small studios getting started around here. I'd like to hear about yours.\n\nWhat sort of games do you want to make? It's all right if you haven't worked it out yet. I'm interested in what you'd like to try.",
+      "speaker_id": "npc_nell_hart",
+      "trigger": {
+        "type": "campaign_day",
+        "not_before": "1972-01-01",
+        "once": true,
+        "late_load": "archive_without_interrupt"
+      },
+      "choices": [
+        {
+          "id": "readable",
+          "label": "Games people can pick up easily",
+          "tradeoff": "Tell Nell that clear controls and an easy first try matter to you.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.founders_notebook",
+            "value": "readable"
+          },
+          "proposal": null,
+          "outcome_copy": "Your reply describes games that a newcomer can understand without much help."
+        },
+        {
+          "id": "inventive",
+          "label": "Games with unusual ideas",
+          "tradeoff": "Tell Nell that you want room to experiment, even when an idea takes several tries.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.founders_notebook",
+            "value": "inventive"
+          },
+          "proposal": null,
+          "outcome_copy": "You tell Nell you'd like to try ideas that might surprise people."
+        },
+        {
+          "id": "storyful",
+          "label": "Games with characters and stories",
+          "tradeoff": "Tell Nell that characters and small stories matter to the games you want to make.",
+          "safe_default": true,
+          "writes": {
+            "key": "narrative.choice.founders_notebook",
+            "value": "storyful"
+          },
+          "proposal": null,
+          "outcome_copy": "You tell Nell you'd like people to remember the characters as well as the game."
+        }
+      ],
+      "delivery": "optional_inbox",
+      "priority": 60,
+      "seen_key": "scene.founders_notebook",
+      "content_status": "authored_not_installed"
+    },
+    {
+      "id": "relay_introduction",
+      "kind": "original_story",
+      "headline": "Mara has room for a cabinet",
+      "body": "We've got room for a cabinet at Lantern. When you've got a game ready to try, I'd like to see how people get on with it.\n\nI can watch the newcomers finding the controls, or keep an eye on who comes back for another go. Is there anything in particular you'd like me to look for?",
+      "speaker_id": "npc_mara_bell",
+      "trigger": {
+        "type": "campaign_day",
+        "not_before": "1972-01-03",
+        "once": true,
+        "late_load": "archive_without_interrupt"
+      },
+      "choices": [
+        {
+          "id": "readability",
+          "label": "Watch the first-time players",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.relay_introduction",
+            "value": "readability"
+          },
+          "proposal": null,
+          "outcome_copy": "You've asked Lantern to watch how first-time players get started."
+        },
+        {
+          "id": "replay",
+          "label": "Watch the repeat players",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.relay_introduction",
+            "value": "replay"
+          },
+          "proposal": null,
+          "outcome_copy": "You've asked Lantern to watch who returns for another round."
+        },
+        {
+          "id": "later",
+          "label": "I'll be in touch when it's ready",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": true,
+          "writes": {
+            "key": "narrative.choice.relay_introduction",
+            "value": "later"
+          },
+          "proposal": null,
+          "outcome_copy": "You let Lantern know you'll be in touch when there's a game to try."
+        }
+      ],
+      "delivery": "optional_inbox",
+      "priority": 60,
+      "seen_key": "scene.relay_introduction",
+      "content_status": "authored_not_installed"
+    },
+    {
+      "id": "first_contract",
+      "kind": "original_story",
+      "headline": "A little paid work",
+      "body": "A local shop has asked us about a small technical job. I thought it might interest you.\n\nI can send over the details so you can see what's involved and what it pays. It would take time away from your own game, so have a look before you decide.",
+      "speaker_id": "npc_mara_bell",
+      "trigger": {
+        "type": "campaign_day",
+        "not_before": "1972-01-05",
+        "once": true,
+        "late_load": "archive_without_interrupt"
+      },
+      "choices": [
+        {
+          "id": "contract",
+          "label": "Let me see the job",
+          "tradeoff": "Review the available freelance work. Taking a job later uses working time and pays under its own terms.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.first_contract",
+            "value": "contract"
+          },
+          "proposal": {
+            "type": "quote_freelance_contract",
+            "status": "requires_runtime_adapter",
+            "commitment": "quoted_then_confirmed",
+            "guards": [
+              "available_worker_time",
+              "offer_still_available"
+            ]
+          },
+          "outcome_copy": "You can review the available jobs on the contract board before taking one."
+        },
+        {
+          "id": "own_game",
+          "label": "I'd like to work on my game",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.first_contract",
+            "value": "own_game"
+          },
+          "proposal": null,
+          "outcome_copy": "You explain that you'd like to keep the time for your own game."
+        },
+        {
+          "id": "later",
+          "label": "I'll look at it later",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": true,
+          "writes": {
+            "key": "narrative.choice.first_contract",
+            "value": "later"
+          },
+          "proposal": null,
+          "outcome_copy": "You leave the request for later without agreeing to take the job."
+        }
+      ],
+      "delivery": "optional_inbox",
+      "priority": 60,
+      "seen_key": "scene.first_contract",
+      "content_status": "authored_not_installed"
+    },
+    {
+      "id": "first_ledger",
+      "kind": "original_story",
+      "headline": "How did the first week go?",
+      "body": "You've made it through the first week. How are things looking?\n\nI'd be interested to hear what's been taking up your time, or how the figures compare with what you expected. If you've been busy making the game and there's nothing to sell yet, that's part of the story too.",
+      "speaker_id": "npc_nell_hart",
+      "trigger": {
+        "type": "first_week_settled",
+        "not_before": "1972-01-08",
+        "once": true,
+        "late_load": "archive_without_interrupt",
+        "conditions": [
+          "week_1_settlement_record_exists"
+        ]
+      },
+      "choices": [
+        {
+          "id": "receipts",
+          "label": "I'd start with the figures",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.first_ledger",
+            "value": "receipts"
+          },
+          "proposal": null,
+          "outcome_copy": "Your reply says you'd like to begin with what the studio earned and spent."
+        },
+        {
+          "id": "schedule",
+          "label": "I'd look at where the time went",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.first_ledger",
+            "value": "schedule"
+          },
+          "proposal": null,
+          "outcome_copy": "Your reply says you'd like to look at the week's work first."
+        },
+        {
+          "id": "later",
+          "label": "I'll get back to you",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": true,
+          "writes": {
+            "key": "narrative.choice.first_ledger",
+            "value": "later"
+          },
+          "proposal": null,
+          "outcome_copy": "You leave the conversation for later. The week's entries remain in the ledger."
+        }
+      ],
+      "delivery": "optional_inbox",
+      "priority": 60,
+      "seen_key": "scene.first_ledger",
+      "content_status": "authored_not_installed"
+    },
+    {
+      "id": "first_release_letter",
+      "kind": "original_story",
+      "headline": "A postcard from Juniper",
+      "body": "Heard your first game's out. Well done!\n\nHow did it go? We're always finding things that seemed simple until we tried to make them work. I'd like to hear what caught you by surprise.",
+      "speaker_id": "npc_eli_torres",
+      "trigger": {
+        "type": "first_actual_release",
+        "not_before": "1972-01-01",
+        "once": true,
+        "late_load": "archive_without_interrupt",
+        "conditions": [
+          "actual_release_count_gte_1"
+        ]
+      },
+      "choices": [
+        {
+          "id": "scope",
+          "label": "Fitting the work to the time we had",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.first_release_letter",
+            "value": "scope"
+          },
+          "proposal": null,
+          "outcome_copy": "Your reply is about finding a manageable size for the game."
+        },
+        {
+          "id": "players",
+          "label": "Seeing it through the players’ eyes",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.first_release_letter",
+            "value": "players"
+          },
+          "proposal": null,
+          "outcome_copy": "Your reply is about what you learned from the people playing."
+        },
+        {
+          "id": "reflect",
+          "label": "I'm still thinking it over",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": true,
+          "writes": {
+            "key": "narrative.choice.first_release_letter",
+            "value": "reflect"
+          },
+          "proposal": null,
+          "outcome_copy": "You say you'd like a little time to think about it."
+        }
+      ],
+      "delivery": "optional_inbox",
+      "priority": 60,
+      "seen_key": "scene.first_release_letter",
+      "content_status": "authored_not_installed"
+    },
+    {
+      "id": "operator_callback",
+      "kind": "original_story",
+      "headline": "A few notes from the floor",
+      "body": "We've had a chance to watch people playing your game. I've kept notes on where they seemed comfortable and where they needed a hand.\n\nWould you like to use those when planning the next game, or spend a little time looking at this one? There's no hurry to decide on the next project.",
+      "speaker_id": "npc_mara_bell",
+      "trigger": {
+        "type": "week_after_first_release",
+        "not_before": "1972-01-01",
+        "once": true,
+        "late_load": "archive_without_interrupt",
+        "conditions": [
+          "first_released_game_used_relay_route"
+        ]
+      },
+      "choices": [
+        {
+          "id": "next",
+          "label": "Plan the next prototype",
+          "tradeoff": "Open game planning. A new project starts only when you confirm its cost and schedule.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.operator_callback",
+            "value": "next"
+          },
+          "proposal": {
+            "type": "quote_arcade_prototype",
+            "status": "requires_runtime_adapter",
+            "commitment": "quoted_then_confirmed",
+            "guards": [
+              "current_affordability",
+              "available_worker_time"
+            ]
+          },
+          "outcome_copy": "You can use game planning to look at the next prototype."
+        },
+        {
+          "id": "support",
+          "label": "Look back at this game",
+          "tradeoff": "Open this release’s studio review. Game reviews must be discovered first; you then choose an assignment. No work starts and no money or Data changes when you reply.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.operator_callback",
+            "value": "support"
+          },
+          "proposal": {
+            "type": "quote_release_support",
+            "status": "implemented",
+            "commitment": "research_then_explicit_review_assignment",
+            "guards": [
+              "game_reviews_researched",
+              "released_game",
+              "one_review_per_game",
+              "available_worker_time"
+            ]
+          },
+          "outcome_copy": "Your reply is saved with the operator’s notes. Look back at this release to study its strengths and rough edges before the next game."
+        },
+        {
+          "id": "later",
+          "label": "Keep the notes for later",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": true,
+          "writes": {
+            "key": "narrative.choice.operator_callback",
+            "value": "later"
+          },
+          "proposal": null,
+          "outcome_copy": "You keep the observations with the letter for later."
+        }
+      ],
+      "delivery": "optional_inbox",
+      "priority": 60,
+      "seen_key": "scene.operator_callback",
+      "content_status": "implemented",
+      "body_variants": [
+        {
+          "if_choice": {
+            "event_id": "relay_introduction",
+            "equals": "readability"
+          },
+          "prepend": "You asked us to watch the first-time players. I've started with how they found their way around the controls."
+        },
+        {
+          "if_choice": {
+            "event_id": "relay_introduction",
+            "equals": "replay"
+          },
+          "prepend": "You asked us to watch for repeat players. I've kept their return visits separate from the first tries."
+        }
+      ]
+    },
+    {
+      "id": "kit_club_invitation",
+      "kind": "original_story",
+      "headline": "Come and see the club computer",
+      "body": "We've got a working setup at the electronics club if you'd like to come and see it. The display, keyboard and storage take up more of the table than the kit does.\n\nAre you hoping to make games on one, or use it for paid work? I can show you what we've been trying and go through the parts you'd need.",
+      "speaker_id": "npc_inez_park",
+      "trigger": {
+        "type": "after_altair_news",
+        "not_before": "1975-02-07",
+        "once": true,
+        "late_load": "archive_without_interrupt",
+        "conditions": [
+          "news.altair.seen"
+        ]
+      },
+      "choices": [
+        {
+          "id": "games",
+          "label": "Ask about making games",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.kit_club_invitation",
+            "value": "games"
+          },
+          "proposal": null,
+          "outcome_copy": "You've asked about the tools and memory available for making games."
+        },
+        {
+          "id": "contracts",
+          "label": "Ask about paid projects",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.kit_club_invitation",
+            "value": "contracts"
+          },
+          "proposal": null,
+          "outcome_copy": "You've asked about clients, compatibility and delivering paid work."
+        },
+        {
+          "id": "parts",
+          "label": "Ask for the parts list",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": true,
+          "writes": {
+            "key": "narrative.choice.kit_club_invitation",
+            "value": "parts"
+          },
+          "proposal": null,
+          "outcome_copy": "You've asked for a complete parts list, including the items sold separately from the kit."
+        }
+      ],
+      "delivery": "optional_inbox",
+      "priority": 60,
+      "seen_key": "scene.kit_club_invitation",
+      "content_status": "authored_not_installed",
+      "body_variants": [
+        {
+          "if_choice": {
+            "event_id": "altair",
+            "equals": "quote_kit_workstation"
+          },
+          "prepend": "I've included the full parts list you asked for. It should help you price the setup before ordering anything."
+        },
+        {
+          "if_choice": {
+            "event_id": "altair",
+            "equals": "quote_programming_contract"
+          },
+          "prepend": "I've included an example of the sort of job a client might ask for, so we can talk through what's involved."
+        }
+      ]
+    },
+    {
+      "id": "anniversary_note",
+      "kind": "original_story",
+      "headline": "A year on",
+      "body": "A year ago, this studio was just getting started. I’d like to keep a note about that first year in The Circuit Courier’s correspondence. What would you like to remember?\n\nIt could be a game you finished, a job you took on, or something you learned while trying to get an idea working. And if you’re still in the middle of it, that belongs in the story too.",
+      "speaker_id": "npc_nell_hart",
+      "trigger": {
+        "type": "first_anniversary",
+        "not_before": "1973-01-01",
+        "once": true,
+        "late_load": "archive_without_interrupt"
+      },
+      "choices": [
+        {
+          "id": "finished",
+          "label": "What we finished",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.anniversary_note",
+            "value": "finished"
+          },
+          "proposal": null,
+          "outcome_copy": "You've chosen to write about completed work. The details can come from the studio's release and job records."
+        },
+        {
+          "id": "learned",
+          "label": "What we learned",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": false,
+          "writes": {
+            "key": "narrative.choice.anniversary_note",
+            "value": "learned"
+          },
+          "proposal": null,
+          "outcome_copy": "You've chosen to describe something the first year taught you."
+        },
+        {
+          "id": "next",
+          "label": "What we will try next",
+          "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+          "safe_default": true,
+          "writes": {
+            "key": "narrative.choice.anniversary_note",
+            "value": "next"
+          },
+          "proposal": null,
+          "outcome_copy": "You've chosen to write about what you'd like to try next."
+        }
+      ],
+      "delivery": "optional_inbox",
+      "priority": 60,
+      "seen_key": "scene.anniversary_note",
+      "content_status": "implemented",
+      "body_variants": [
+        {
+          "if_choice": {
+            "event_id": "founders_notebook",
+            "equals": "readable"
+          },
+          "prepend": "You said you wanted people to feel comfortable with a game on their first try. How has that worked out?"
+        },
+        {
+          "if_choice": {
+            "event_id": "founders_notebook",
+            "equals": "inventive"
+          },
+          "prepend": "You said you wanted to try unusual ideas. I'd like to hear which ones you've been working on."
+        },
+        {
+          "if_choice": {
+            "event_id": "founders_notebook",
+            "equals": "storyful"
+          },
+          "prepend": "You said characters and stories mattered to you. Have any of them made it into a game yet?"
+        }
+      ]
+    },
+    {
+      "id": "uncle_first_game",
+      "kind": "original_story",
+      "headline": "How’s the old machine?",
+      "body": "How’s the computer holding up?\n\nBring your game over when you’ve got something to show. I’d like to have a go.\n\nEveryone at the workshop wants a turn. I may have mentioned it once or twice.",
+      "speaker_id": "npc_uncle",
+      "trigger": {
+        "type": "first_actual_release",
+        "not_before": "1972-01-01",
+        "once": true,
+        "late_load": "archive_without_interrupt",
+        "conditions": [
+          "actual_release_count_gte_1"
+        ]
+      },
+      "choices": [],
+      "delivery": "optional_inbox",
+      "priority": 60,
+      "seen_key": "scene.uncle_first_game",
+      "content_status": "implemented",
+      "illustration": "story.workbench.1970"
+    }
+  ]
+}

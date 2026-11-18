@@ -1,0 +1,2008 @@
+{
+  "version": 2,
+  "default_start_date": "1971-11-01",
+  "days_per_turn": 7,
+  "future_schedule_status": "A 100-year creative plan. Documented early milestones are separate from draft future unlocks.",
+  "eras": [
+    {
+      "id": "first_arcades",
+      "date": "1972-01-01",
+      "title": "The first arcade years",
+      "detail": "Current chapter: establish the studio and build the first small games."
+    },
+    {
+      "id": "home_games",
+      "date": "1976-01-01",
+      "title": "From cabinets to homes",
+      "detail": "Planned: original early hardware, cartridges and changing production constraints."
+    },
+    {
+      "id": "growing_industry",
+      "date": "1980-01-01",
+      "title": "A growing, changing industry",
+      "detail": "Planned: new genres, stronger competition and market shocks."
+    },
+    {
+      "id": "connected_worlds",
+      "date": "1990-01-01",
+      "title": "Larger worlds and connections",
+      "detail": "Planned: evolving tools, teams and connected play."
+    },
+    {
+      "id": "digital_shelves",
+      "date": "2000-01-01",
+      "title": "Digital shelves",
+      "detail": "Planned: new distribution, audiences and studio opportunities."
+    },
+    {
+      "id": "living_games",
+      "date": "2010-01-01",
+      "title": "Communities and living games",
+      "detail": "Planned: ongoing updates, mobile platforms and support costs."
+    },
+    {
+      "id": "future_chapters",
+      "date": "2027-01-01",
+      "title": "Our future of games",
+      "detail": "Unwritten original fiction: extend the history into possible future eras."
+    },
+    {
+      "id": "centenary",
+      "date": "2072-01-01",
+      "title": "A century of your studio",
+      "detail": "The first 100-year horizon. Continue playing; the next chapter is still to be designed."
+    }
+  ],
+  "planning_horizon_years": 100,
+  "centenary_date": "2072-01-01",
+  "hard_end": false,
+  "history": [
+    {
+      "id": "computer_space",
+      "date": "1971-12-31",
+      "date_label": "1971",
+      "date_precision": "year",
+      "title": "Space games reach the coin box",
+      "detail": "Coinwright Works has put Orbital Duel, an electronic space contest, into a coin-operated cabinet. The game takes place on a television screen, giving operators something different to put beside the familiar amusement machines.\n\nThe controls take some explaining. For a customer arriving with a single coin, learning to steer is part of the first game.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "pong",
+      "date": "1972-11-29",
+      "date_label": "1972-11-29",
+      "date_precision": "day",
+      "title": "Asterbyte serves up Rally Table",
+      "detail": "Asterbyte is offering operators an electronic table-tennis game called Rally Table. Two players turn a pair of knobs, sending a bright spot back and forth across a television screen. The cabinet keeps score.\n\nThe firm is inviting players to try their hand. The instructions occupy a small card; mastering the return shot may cost a few more coins.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "odyssey",
+      "date": "1972-12-31",
+      "date_label": "1972",
+      "date_precision": "year",
+      "title": "Magnalume brings games to the television",
+      "detail": "Magnalume's Parlor Play connects to a household television, offering games at home without a trip to an amusement venue. Its games belong to the dedicated machine; owners aren't buying a computer or a general-purpose software system.\n\nFor manufacturers, the new market involves making and distributing the hardware as well as the game.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "konami_entry",
+      "date": "1973-12-31",
+      "date_label": "1973",
+      "date_precision": "year",
+      "title": "Koganei Playworks enters the games trade",
+      "detail": "Koganei Playworks has entered the games business, adding another name to reports from overseas. The Circuit Courier's overseas column will follow its work alongside the established manufacturers.\n\nNews of a company abroad can arrive well before its machines reach local operators. Distribution will determine where customers get to play them.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "space_race",
+      "date": "1973-12-31",
+      "date_label": "1973",
+      "date_precision": "year",
+      "title": "Asterbyte takes racing onto the screen",
+      "detail": "Asterbyte's Comet Course sends players through moving hazards in a race across the screen. Steering and timing replace the back-and-forth exchange familiar from paddle games.\n\nThe cabinet gives operators another kind of contest to offer, with rules that players can follow by watching a round.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "speed_race",
+      "date": "1974-12-31",
+      "date_label": "1974",
+      "date_precision": "year",
+      "title": "Tairin puts the road in motion",
+      "detail": "Tairin's Roadstream presents a moving track beneath the player's car. The road brings the next obstacle into view while the player concentrates on steering.\n\nThe effect gives the race a sense of forward movement within the limits of the display. Keeping the car on course depends on reading what is coming next.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "tank",
+      "date": "1974-12-31",
+      "date_label": "1974",
+      "date_precision": "year",
+      "title": "Keyline's Iron Maze turns corners into cover",
+      "detail": "Two players face each other among the walls of Keyline's Iron Maze. A corner can shelter a vehicle or conceal an opponent, making position as important as a quick shot.\n\nLantern is following the game with interest. Its compact playfield gives spectators a clear view of the contest and the choices facing both players.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "altair",
+      "date": "1975-01-31",
+      "date_label": "1975-01",
+      "date_precision": "month",
+      "title": "Mesa Kitworks offers a computer in kit form",
+      "detail": "Mesa Kitworks' Workbench-75 is attracting attention from electronics enthusiasts willing to assemble their own computer. The kit is the starting point: a useful working setup also needs the appropriate display, input and storage equipment.\n\nThose extra parts add to the cost and the space required on the bench.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "gun_fight",
+      "date": "1975-12-31",
+      "date_label": "1975",
+      "date_precision": "year",
+      "title": "Midfield puts a programmable board in Frontier Duel",
+      "detail": "Midfield's Frontier Duel uses a programmable board to run its contest. More of the game's behaviour can be changed through code, giving its makers another way to adjust the action.\n\nThat flexibility brings programming and debugging into work previously tied more closely to the circuit design.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "home_pong",
+      "date": "1975-12-31",
+      "date_label": "1975",
+      "date_precision": "year",
+      "title": "Asterbyte's Hearth TV takes paddle play home",
+      "detail": "Asterbyte's Hearth TV puts a dedicated paddle game beside the household television. Families can play without visiting an arcade or paying for each round.\n\nThe machine is sold as a complete game. Bringing it to the home involves component supplies, assembly and retail distribution, rather than a separate software release for a cartridge system.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "breakout",
+      "date": "1976-12-31",
+      "date_label": "1976",
+      "date_precision": "year",
+      "title": "Asterbyte builds a game around a breakable wall",
+      "detail": "Asterbyte's Brickfall sends a ball towards rows of bricks while the player keeps it in play with a paddle. Familiar controls support a different aim: clearing the wall a piece at a time.\n\nAs gaps appear, the ball's path changes, giving the player more to watch than the next return.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "cave",
+      "date": "1976-12-31",
+      "date_label": "1976",
+      "date_precision": "year",
+      "title": "Lantern Caverns builds a world with words",
+      "detail": "Lantern Caverns describes rooms and passages in text, leaving players to explore through written commands. Enthusiasts are comparing routes and drawing maps of places that never appear as pictures.\n\nIts descriptions give the computer a world larger than the display, with the reader supplying much of what it looks like.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "channel_f",
+      "date": "1976-12-31",
+      "date_label": "1976",
+      "date_precision": "year",
+      "title": "Fairbridge puts interchangeable games in the living room",
+      "detail": "Fairbridge's Cartridge One lets households change games by changing cartridges. The machine can stay beside the television while new releases extend its library.\n\nEach title still needs compatible software, manufactured cartridges and a place on the shelf. The arrangement separates the purchase of the machine from the choice of its next game.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "home_micros",
+      "date": "1977-12-31",
+      "date_label": "1977",
+      "date_precision": "year",
+      "title": "Home computers arrive with different strengths",
+      "detail": "Orchard, Commodant and Tinker Radio are bringing Home Micro machines into the home. Their machines offer different combinations of display, sound and software support.\n\nA game written for one won't necessarily run on another. The growing choice gives households more to compare and leaves software makers with several distinct machines to learn.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "nintendo_tv",
+      "date": "1977-12-31",
+      "date_label": "1977",
+      "date_precision": "year",
+      "title": "Nimble Hana introduces Color Parlor in Japan",
+      "detail": "Toy maker Nimble Hana has introduced Color Parlor television games in Japan. The dedicated machines bring another established manufacturer into home electronic play.\n\nThe news comes through overseas reports. Availability elsewhere will depend on distribution; the Japanese release does not put a machine into every market at once.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "vcs",
+      "date": "1977-12-31",
+      "date_label": "1977",
+      "date_precision": "year",
+      "title": "Asterbyte expands the cartridge game business",
+      "detail": "Asterbyte's Cartridge Plus offers households a machine whose games can be bought separately. A growing cartridge library gives the console more to offer after the first purchase.\n\nDevelopers are working within tight memory limits, while publishers must arrange cartridge production and decide how much stock retailers can sell.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "mud",
+      "date": "1978-12-31",
+      "date_label": "1978",
+      "date_precision": "year",
+      "title": "Players meet inside a shared text world",
+      "detail": "A university computing experiment is letting several people explore the same text world. A figure encountered in a passage may be another player, able to answer and act independently.\n\nAccess remains limited to the computing environment behind the experiment. It is an early shared space, well short of a widely available commercial service.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "space_invaders",
+      "date": "1978-12-31",
+      "date_label": "1978",
+      "date_precision": "year",
+      "title": "Tairin's Starfall Squadron draws arcade crowds",
+      "detail": "Tairin's Starfall Squadron is drawing players to a screen filled with advancing enemies. The rows close in as the player fires back, making the growing pressure easy for onlookers to follow.\n\nOther makers are preparing games for the same audience. Operators now have a crowded field of shooting games to consider.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "activision",
+      "date": "1979-12-31",
+      "date_label": "1979",
+      "date_precision": "year",
+      "title": "Action Foundry makes games for another company's machine",
+      "detail": "Action Foundry is building a business around games for hardware it doesn't manufacture. Its releases give the people making the games a more visible place alongside the label on the box.\n\nThe approach offers developers greater independence, while leaving access to the machine and the terms of publication as matters to resolve.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "asteroids",
+      "date": "1979-12-31",
+      "date_label": "1979",
+      "date_precision": "year",
+      "title": "Debris Field makes movement part of the challenge",
+      "detail": "Asterbyte's Debris Field sends a ship drifting among hazards. Turning the ship changes where it points, but doesn't immediately cancel the movement already underway.\n\nThe controls ask players to judge momentum as well as aim. A clear display makes it possible to follow several threats without losing track of the ship.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "microvision",
+      "date": "1979-12-31",
+      "date_label": "1979",
+      "date_precision": "year",
+      "title": "Pocket Tile brings cartridges to a handheld",
+      "detail": "Marlow & Bell's Pocket Tile puts interchangeable games in a handheld machine. Owners can change what they play without replacing the whole unit.\n\nThe small display leaves little room for detail. Its games rely on shapes and movement that remain clear with very few elements on screen.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "adventure_console",
+      "date": "1980-12-31",
+      "date_label": "1980",
+      "date_precision": "year",
+      "title": "Lantern Quest fits exploration onto a cartridge",
+      "detail": "Asterbyte's Lantern Quest links rooms, objects and locked routes into an explorable world. Finding a key can give a familiar place a new purpose when the player returns.\n\nThe cartridge's limited space keeps the presentation simple, but the connections between rooms give players something to discover and remember.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "game_watch",
+      "date": "1980-12-31",
+      "date_label": "1980",
+      "date_precision": "year",
+      "title": "Nimble Hana puts one game in a pocket",
+      "detail": "Nimble Hana's Pocket Tick pairs a dedicated game with a small handheld display. Each unit is built around its particular activity, with controls and screen elements arranged to suit it.\n\nThere is no library to swap. The appeal rests on a game that is easy to carry and clear at a glance.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "pacman",
+      "date": "1980-12-31",
+      "date_label": "1980",
+      "date_precision": "year",
+      "title": "Nambori gives the maze a recognisable face",
+      "detail": "Nambori's Munch Maze puts a distinctive character at the centre of a chase. Players weave through the passages while pursuers make familiar routes harder to trust.\n\nThe character is easy to recognise away from the cabinet, too. Its appearance gives the game an identity beyond its rules and attracts attention outside the usual shooting-game crowd.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "donkey_kong",
+      "date": "1981-12-31",
+      "date_label": "1981",
+      "date_precision": "year",
+      "title": "Rooftop Rescue gives the player someone to save",
+      "detail": "Nimble Hana's Rooftop Rescue places a clear goal above a series of obstacles. Characters and a simple predicament give a reason for each climb and jump.\n\nThe action still has to be learned at the controls, but spectators can understand what the player is trying to do before they take a turn.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ibm_pc",
+      "date": "1981-12-31",
+      "date_label": "1981",
+      "date_precision": "year",
+      "title": "ICW brings out the Office Micro",
+      "detail": "International Circuit Works has introduced the Office Micro for business computing. Its hardware and software tools also offer possibilities for making and playing games.\n\nCompatibility matters when programs move between systems. A machine bought for office work still needs a suitable setup for the game someone wants to run on it.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ultima_wizardry",
+      "date": "1981-12-31",
+      "date_label": "1981",
+      "date_precision": "year",
+      "title": "Computer adventures make room for a whole party",
+      "detail": "Computer role-playing games are giving players parties to organise, statistics to weigh and dungeons to explore. A journey now involves decisions about companions and equipment as well as the next direction to take.\n\nThose connected systems give players more ways to prepare for an encounter and more to discuss after one goes badly.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "c64",
+      "date": "1982-12-31",
+      "date_label": "1982",
+      "date_precision": "year",
+      "title": "Commodant adds colour and sound to home computing",
+      "detail": "Commodant's Home Micro Plus gives game makers a richer display and sound to work with. The machine brings more ambitious presentation into the household computer market.\n\nIts price places it among purchases families will compare carefully. For developers, the new capabilities come with another machine's memory and hardware to learn.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ea",
+      "date": "1982-12-31",
+      "date_label": "1982",
+      "date_precision": "year",
+      "title": "Electric Orchard puts game makers on the cover",
+      "detail": "Publisher Electric Orchard is giving creators a prominent place in the presentation of its games. The people behind a release appear as part of what the company is selling.\n\nThe approach draws attention to authorship. Publication still rests on agreements about the work, its rights and how the proceeds are shared.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "spectrum",
+      "date": "1982-12-31",
+      "date_label": "1982",
+      "date_precision": "year",
+      "title": "Sinvale's Spectrum Leaf opens the door to bedroom developers",
+      "detail": "Sinvale's Spectrum Leaf is making home computing accessible to more households. Small teams and individual programmers are finding room to make games on an affordable machine.\n\nThe software business is taking different shapes in different places, shaped by the computers people own and the shops and distributors serving them.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "sg1000",
+      "date": "1983-07-15",
+      "date_label": "1983-07-15",
+      "date_precision": "day",
+      "title": "Blue Comet introduces Comet Junior in Japan",
+      "detail": "Blue Comet has introduced Comet Junior in Japan, entering another part of the home console business. Its arrival gives buyers a further machine and catalogue to consider.\n\nFor game makers, supporting it means learning the hardware and arranging a release for that system. The Japanese launch establishes where this first audience is.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "capcom_entry",
+      "date": "1983-12-31",
+      "date_label": "1983",
+      "date_precision": "year",
+      "title": "Capspark joins the arcade trade",
+      "detail": "Capspark is entering the arcade business with an interest in action games. It joins manufacturers competing for operators' floor space and players' next coin.\n\nThe company's early work will have to make an impression among established cabinets, where customers can watch a game before deciding whether to try it.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "crash_1983",
+      "date": "1983-12-31",
+      "date_label": "1983",
+      "date_precision": "year",
+      "title": "North American console retailers cut back",
+      "detail": "North American retailers and distributors are cutting orders for home console games as unsold stock accumulates. Publishers face a difficult combination of existing inventory and fewer places willing to take more.\n\nThe downturn is regional. Computer games, arcades and markets elsewhere have their own conditions; the entire games business has not stopped together.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "famicom_jp",
+      "date": "1983-12-31",
+      "date_label": "1983",
+      "date_precision": "year",
+      "title": "Nimble Hana launches Family Loom in Japan",
+      "detail": "Nimble Hana's Family Loom has reached Japanese homes with a new cartridge system and games to support it. Buyers are choosing a machine partly on the library it can offer.\n\nThis is the Japanese launch. A release in North America, with its own retail arrangements, remains a separate event.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "elite",
+      "date": "1984-12-31",
+      "date_label": "1984",
+      "date_precision": "year",
+      "title": "Starbroker fits a space-trading life onto a small computer",
+      "detail": "Starbroker combines travel, trading and combat in a space the player is free to explore. Choosing a destination or a cargo helps determine what happens next.\n\nThe home computer still has limited resources. Much of the world's breadth comes from the way its connected activities give players reasons to make another journey.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "mac",
+      "date": "1984-12-31",
+      "date_label": "1984",
+      "date_precision": "year",
+      "title": "Orchard's Desk Canvas puts the mouse to work",
+      "detail": "Orchard's Desk Canvas uses a mouse and graphical interface to make work on screen more direct. Pointing at an object becomes part of operating the computer.\n\nFor people making games and tools, the interface offers new ways to arrange information and interact with it, alongside another set of hardware limits.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "tetris",
+      "date": "1984-12-31",
+      "date_label": "1984",
+      "date_precision": "year",
+      "title": "Stackwell makes a puzzle from falling blocks",
+      "detail": "Stackwell asks players to arrange falling pieces made from four squares. The shapes are simple to recognise, but a poor fit leaves less room for the next piece.\n\nThe game is spreading through computer circles. Getting it to new audiences also raises questions about distribution and who can authorise a release.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "amiga",
+      "date": "1985-12-31",
+      "date_label": "1985",
+      "date_precision": "year",
+      "title": "Commodant's Canvas Micro gives artists more to work with",
+      "detail": "Commodant's Canvas Micro brings richer animation and sound to home computing. Game makers have more room to develop a distinctive look and use audio as part of the play.\n\nProducing those images and sounds takes work of its own, and finished material still has to fit the machine's memory.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "mario",
+      "date": "1985-12-31",
+      "date_label": "1985",
+      "date_precision": "year",
+      "title": "Buttonwood Brothers carries the action beyond one screen",
+      "detail": "Nimble Hana's Buttonwood Brothers follows its characters through a scrolling world of jumps and hazards. Movement carries the player into new stretches of the level rather than keeping the whole contest in view.\n\nThe characters provide a familiar face, while the timing and feel of each jump give the game its rhythm.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "nes_na",
+      "date": "1985-12-31",
+      "date_label": "1985",
+      "date_precision": "year",
+      "title": "Family Loom gets a North American retail trial",
+      "detail": "Nimble Hana is introducing Family Loom through a limited North American rollout. The company is keeping close control over the catalogue and the process for bringing games to the machine.\n\nPublishers face certification, manufacturing and distribution requirements before a release can reach the shops. The trial gives retailers a way to test demand without treating the whole market as recovered.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "dragon_quest",
+      "date": "1986-12-31",
+      "date_label": "1986",
+      "date_precision": "year",
+      "title": "Ensera brings role-playing to the console",
+      "detail": "Ensera's Crownroad adapts the role-playing adventure for a console audience. A clear sequence of encounters and decisions helps newcomers find their way into a game built around characters, progress and a longer journey.\n\nThe pacing leaves room to learn its systems before later challenges ask more of the player.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "zelda",
+      "date": "1986-12-31",
+      "date_label": "1986",
+      "date_precision": "year",
+      "title": "Lantern of the Wild rewards a return visit",
+      "detail": "Nimble Hana's Lantern of the Wild gives players a map full of places to explore and reasons to come back. A route that was closed on the first visit may become useful after finding an item elsewhere.\n\nRemembering the world is part of playing it. Progress can begin with recognising something seen earlier.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "final_fantasy",
+      "date": "1987-12-31",
+      "date_label": "1987",
+      "date_precision": "year",
+      "title": "Crystal Pilgrims sets out with a party of heroes",
+      "detail": "Quillsoft's Crystal Pilgrims follows a group of heroes through a role-playing journey. Battles and character growth give structure to an adventure whose appeal also depends on the people travelling together.\n\nThe party lets players think about how different abilities work alongside one another as the journey continues.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "mega_man",
+      "date": "1987-12-31",
+      "date_label": "1987",
+      "date_precision": "year",
+      "title": "Gearling lets players choose their next challenge",
+      "detail": "Capspark's Gearling offers a choice of challenges instead of a single fixed route. Players can try another stage when one proves difficult, then return with more experience.\n\nThe arrangement makes the order of play part of the game and gives players a reason to compare approaches.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "pc_engine",
+      "date": "1987-12-31",
+      "date_label": "1987",
+      "date_precision": "year",
+      "title": "Prism Engine enters Japan's console market",
+      "detail": "Nexel and Honeybell have introduced the compact Prism Engine in Japan. It joins a home console market in which buyers are comparing both the machines and the games available for them.\n\nIts arrival creates another distinct platform for developers, with its own hardware, publishing arrangements and audience.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "megadrive_jp",
+      "date": "1988-10-29",
+      "date_label": "1988-10-29",
+      "date_precision": "day",
+      "title": "Blue Comet launches Comet Drive in Japan",
+      "detail": "Blue Comet's Comet Drive has arrived in Japan, bringing the company's arcade interests to a new 16-bit home console. Its hardware offers more scope for the presentation associated with arcade games.\n\nThe launch starts with a Japanese audience. Releases elsewhere will need their own games, distribution and support.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "game_boy",
+      "date": "1989-12-31",
+      "date_label": "1989",
+      "date_precision": "year",
+      "title": "Pocket Mono takes cartridge games on the move",
+      "detail": "Nimble Hana's Pocket Mono puts a cartridge library into a portable machine. Its small display and battery power favour games that stay clear and usable away from the television.\n\nDevelopers have to decide what information fits the screen and how much of a home-game design belongs on it.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "genesis_na",
+      "date": "1989-12-31",
+      "date_label": "1989",
+      "date_precision": "year",
+      "title": "Comet Drive reaches North America",
+      "detail": "Blue Comet is bringing Comet Drive to North America, opening another contest for space beneath the television. The launch catalogue gives buyers their first view of what the machine can offer.\n\nPublishers are weighing its audience against the work of supporting another console. Exclusive games and publishing terms are part of that competition.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "simcity",
+      "date": "1989-12-31",
+      "date_label": "1989",
+      "date_precision": "year",
+      "title": "Borough Builder makes the city itself the game",
+      "detail": "Maxwell Worlds' Borough Builder lets players develop a city and watch it respond. Roads, services and the decisions around them provide the activity without requiring a final opponent to defeat.\n\nPlayers can set their own goals, then follow the consequences as the place grows.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "neo_geo",
+      "date": "1990-12-31",
+      "date_label": "1990",
+      "date_precision": "year",
+      "title": "Shinsei brings the arcade home at a premium",
+      "detail": "Shinsei's Grand Arcade offers a home system built around the appeal of arcade games. Its high price puts it within reach of a smaller, committed audience.\n\nFor publishers, the attraction of that audience comes with a limit on how many households the machine is likely to reach.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "super_famicom",
+      "date": "1990-12-31",
+      "date_label": "1990",
+      "date_precision": "year",
+      "title": "Family Loom Super arrives in Japan",
+      "detail": "Nimble Hana has introduced Family Loom Super in Japan. The new machine expands what developers can do with graphics and sound while drawing on the company's established place in the home.\n\nOlder machines still have owners and games in progress. Publishers now have a new system to support alongside that existing audience.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "sf2",
+      "date": "1991-03-31",
+      "date_label": "1991-03",
+      "date_precision": "month",
+      "title": "Corner Champions II brings players back for a rematch",
+      "detail": "Capspark's Corner Champions II is drawing competition around its roster of fighters. Players learn individual moves and matchups, then return to test them against someone who has been practising too.\n\nPrecise controls and the balance between fighters matter over many matches, giving regular players plenty to debate between rounds.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "civilization",
+      "date": "1991-12-31",
+      "date_label": "1991",
+      "date_precision": "year",
+      "title": "Ages of Nations turns history into a long series of choices",
+      "detail": "Microquill's Ages of Nations builds a strategy game around decisions made over many turns. Expansion, research and the use of limited resources affect what becomes possible later.\n\nThe slower pace gives players time to weigh a choice, even as several competing plans demand attention.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "sonic",
+      "date": "1991-12-31",
+      "date_label": "1991",
+      "date_precision": "year",
+      "title": "Blue Comet gives Dashwing the starring role",
+      "detail": "Blue Comet's Dashwing puts speed and a recognisable character at the centre of its console identity. Movement gives the game much of its personality, with stages built around the character's abilities.\n\nThe mascot offers the company a face for its hardware as well as a game to put on the shelf.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "dune2",
+      "date": "1992-12-31",
+      "date_label": "1992",
+      "date_precision": "year",
+      "title": "Sand Dominion keeps the battle moving",
+      "detail": "Westgrove's Sand Dominion has players gather resources, build forces and direct units while the action continues. An order in one part of the map can leave something unattended elsewhere.\n\nThe format puts extra pressure on controls and unit movement: the player needs to give clear instructions without stopping the battle.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "wolfenstein",
+      "date": "1992-12-31",
+      "date_label": "1992",
+      "date_precision": "year",
+      "title": "Iron Corridor puts the player behind the sights",
+      "detail": "Impulse Foundry's Iron Corridor presents its action from the player's viewpoint. Turns and doorways reveal what lies ahead, making movement through the building part of the tension.\n\nThe effect depends on responsive controls and a picture that keeps up with the action, even on the computers used to play it.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "doom",
+      "date": "1993-12-31",
+      "date_label": "1993",
+      "date_precision": "year",
+      "title": "Riftward reaches players through shareware",
+      "detail": "Impulse Foundry is distributing a playable portion of Riftward as shareware, letting people try its first-person action before buying more. Copies can travel between players alongside recommendations.\n\nFast play and shared sessions are helping it find an audience. Its technology and tools are also drawing the attention of other game makers.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "myst",
+      "date": "1993-12-31",
+      "date_label": "1993",
+      "date_precision": "year",
+      "title": "Glasswater offers a quieter kind of disc adventure",
+      "detail": "Glasswater invites players to explore an island through detailed images, sound and puzzles. Disc storage supports a richer presentation, while the pace leaves time to examine the surroundings.\n\nIts appeal rests on curiosity and the gradual discovery of how the place works, rather than constant action.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "saturn_jp",
+      "date": "1994-11-22",
+      "date_label": "1994-11-22",
+      "date_precision": "day",
+      "title": "Blue Comet launches Comet Ring in Japan",
+      "detail": "Blue Comet's Comet Ring has launched in Japan as console makers pursue more ambitious three-dimensional games. Its architecture gives developers a new set of tools and constraints to work through.\n\nMoving a project from another machine will involve more than transferring its pictures and sound.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ps_jp",
+      "date": "1994-12-03",
+      "date_label": "1994-12-03",
+      "date_precision": "day",
+      "title": "Silver Loom enters the console market with Polygon Home",
+      "detail": "Silver Loom's Polygon Home has arrived in Japan with a focus on disc-based games and polygon graphics. The new machine is attracting developers considering where to build their next projects.\n\nIts first audience is Japanese. Publishing and distribution arrangements will shape when the system reaches other regions.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ratings_1994",
+      "date": "1994-12-31",
+      "date_label": "1994",
+      "date_precision": "year",
+      "title": "Games get standard content labels",
+      "detail": "The Play Guidance Council is introducing standard labels and content descriptions for game packaging. The system is intended to give buyers a clearer account of what a game contains.\n\nPublishers must now account for the rating process when preparing a release and its packaging.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ps_na",
+      "date": "1995-09-09",
+      "date_label": "1995-09-09",
+      "date_precision": "day",
+      "title": "Polygon Home launches in North America",
+      "detail": "Silver Loom has launched Polygon Home in North America, bringing its disc-based console into another regional market. Local buyers now have the machine and its launch games to consider.\n\nFor publishers, the release adds a new audience alongside the Japanese one, with separate distribution and support work.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "windows95",
+      "date": "1995-12-31",
+      "date_label": "1995",
+      "date_precision": "year",
+      "title": "Windowline changes the route into computer games",
+      "detail": "Macrovale's new Windowline release is changing how people install and launch software on their computers. Game makers are adapting to the environment and the audience using it.\n\nThe common interface does not remove differences between individual machines. Hardware compatibility remains part of preparing a computer release.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "resident_evil",
+      "date": "1996-03-31",
+      "date_label": "1996-03",
+      "date_precision": "month",
+      "title": "Last House makes every supply count",
+      "detail": "Capspark's Last House builds its horror around limited supplies and the spaces between encounters. What a player carries affects which risks seem worth taking.\n\nThe pauses matter as much as the action. Opening the inventory can mean deciding what to spend now and what might be needed beyond the next door.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "n64",
+      "date": "1996-12-31",
+      "date_label": "1996",
+      "date_precision": "year",
+      "title": "Family Loom 64 gives players room to move",
+      "detail": "Nimble Hana's Family Loom 64 is bringing more fully three-dimensional spaces into console play. Moving around those spaces asks players to judge distance and direction while keeping track of the camera.\n\nFor developers, a clear view and dependable controls are becoming as important as the detail of the world itself.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "nexus",
+      "date": "1996-12-31",
+      "date_label": "1996",
+      "date_precision": "year",
+      "title": "Nexora opens a continuing online world in Korea",
+      "detail": "Nexora's Kingdom of the Lanterns offers players in Korea a shared world that continues between visits. Other people, and the service keeping them connected, are central to the experience.\n\nExpansion into another region involves language, payment arrangements and local operation as well as making the software available.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "pokemon",
+      "date": "1996-12-31",
+      "date_label": "1996",
+      "date_precision": "year",
+      "title": "Pocket Kin makes trading part of the adventure",
+      "detail": "Creature Notebook's Pocket Kin invites players to collect creatures and exchange them with one another. Linking two handhelds makes another player's collection part of the experience.\n\nThe cable brings a social activity to a game that can also be played alone, giving friends a reason to compare what they have found.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "quake",
+      "date": "1996-12-31",
+      "date_label": "1996",
+      "date_precision": "year",
+      "title": "Faultline builds its action in three dimensions",
+      "detail": "Impulse Foundry's Faultline uses a real-time three-dimensional world for its action. The spaces and the movement through them give developers more freedom to arrange an encounter.\n\nThe engine also brings new demands on tools and performance. Building the world is a larger technical task than drawing what appears on screen.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ff7",
+      "date": "1997-12-31",
+      "date_label": "1997",
+      "date_precision": "year",
+      "title": "Crystal Pilgrims VII takes a cinematic turn",
+      "detail": "Quillsoft's Crystal Pilgrims VII brings a more cinematic presentation to its role-playing series. Elaborate scenes sit alongside the battles, exploration and party that carry the journey.\n\nProducing those scenes adds to the work behind the game, while their placement helps set the pace of its story.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ultima_online",
+      "date": "1997-12-31",
+      "date_label": "1997",
+      "date_precision": "year",
+      "title": "Hearthlands Online puts other players in the world",
+      "detail": "Origin Hearth's Hearthlands Online offers a persistent fantasy setting shared with other players. Trade, cooperation and conflict can develop from the people who inhabit it.\n\nKeeping that world running also means looking after its economy and dealing with behaviour that the original game rules cannot settle on their own.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "starcraft",
+      "date": "1998-03-31",
+      "date_label": "1998-03",
+      "date_precision": "month",
+      "title": "Starfront draws a competitive community",
+      "detail": "Winterkeep's Starfront is bringing players together around real-time strategy. Maps, unit balance and different approaches give matches a life beyond a single playthrough.\n\nOnline competition makes it easier to find another opponent. It also gives experienced players a place to compare tactics and organise further games.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "dreamcast_jp",
+      "date": "1998-11-27",
+      "date_label": "1998-11-27",
+      "date_precision": "day",
+      "title": "Blue Comet returns with Dream Harbor",
+      "detail": "Blue Comet has launched Dream Harbor in Japan, offering another generation of home hardware and games. The company is seeking a fresh place in a market with established rivals.\n\nThe first releases begin the catalogue on which buyers and publishers will judge the machine.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "half_life",
+      "date": "1998-12-31",
+      "date_label": "1998",
+      "date_precision": "year",
+      "title": "Halfway to Dawn keeps its story close to the action",
+      "detail": "Coppergate's Halfway to Dawn tells much of its story through the spaces the player moves through and the events happening nearby. Action and narrative share the same level.\n\nScenes have to remain clear while the player is looking around, giving their arrangement a different set of problems from a fixed camera sequence.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "dreamcast_na",
+      "date": "1999-09-09",
+      "date_label": "1999-09-09",
+      "date_precision": "day",
+      "title": "Dream Harbor reaches North America",
+      "detail": "Blue Comet's Dream Harbor has reached North America with a new catalogue to establish. Its release gives local players another console to consider and publishers another audience to serve.\n\nPartners are weighing the machine's prospects against the cost of development and the commitments already made to other systems.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "counterstrike",
+      "date": "1999-12-31",
+      "date_label": "1999",
+      "date_precision": "year",
+      "title": "Counterline grows out of a player-made modification",
+      "detail": "Counterline is finding an audience in computer clubs and competitive play after beginning as a player-made modification. Its focused contest gives teams a reason to return together.\n\nThe response shows how work made with an existing game's tools can develop an audience and identity of its own.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "everquest",
+      "date": "1999-12-31",
+      "date_label": "1999",
+      "date_precision": "year",
+      "title": "Evervale sells access to an ongoing world",
+      "detail": "Evervale's subscription model supports a fantasy world that remains open between players' visits. The continuing payment comes with expectations of reliable service and a world worth returning to.\n\nSupport, maintenance and new work continue after release, alongside the daily task of keeping people connected.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ps2",
+      "date": "2000-12-31",
+      "date_label": "2000",
+      "date_precision": "year",
+      "title": "Polygon Home 2 competes on its growing library",
+      "detail": "Silver Loom's Polygon Home 2 is building its place in the home around a broad game library. Familiar series sit alongside new releases as publishers commit work to the machine.\n\nFor buyers, the choice is increasingly about the games they can play over time as well as the hardware itself.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "sims",
+      "date": "2000-12-31",
+      "date_label": "2000",
+      "date_precision": "year",
+      "title": "Little Lives finds its stories at home",
+      "detail": "Maxwell Worlds' Little Lives turns daily routines and relationships into play. Furnishing a home and looking after its occupants create situations that players can follow at their own pace.\n\nThe ordinary setting leaves room for personal goals, with small decisions producing stories that differ from one household to another.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "gamecube_gba",
+      "date": "2001-12-31",
+      "date_label": "2001",
+      "date_precision": "year",
+      "title": "Nimble Hana releases new home and portable systems",
+      "detail": "Nimble Hana is supporting new machines for the living room and for portable play. The two formats reach people in different settings and ask different things of a game's controls and presentation.\n\nA release for both involves separate development work. Success on one machine does not make the other version ready.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "gta3",
+      "date": "2001-12-31",
+      "date_label": "2001",
+      "date_precision": "year",
+      "title": "City of Chances III opens the streets to the player",
+      "detail": "Rebelstar's City of Chances III places its action in a city the player can move through and explore. Activities share the streets, allowing events to overlap outside a single planned encounter.\n\nThat freedom is part of the attraction and part of the production work: systems have to function when players bring them together in unexpected ways.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "sega_software",
+      "date": "2001-12-31",
+      "date_label": "2001",
+      "date_precision": "year",
+      "title": "Blue Comet leaves hardware to focus on games",
+      "detail": "Blue Comet is withdrawing from console hardware and turning towards software for other machines. Its games can now reach audiences on platforms that were once rivals.\n\nThe change also leaves practical work behind: supporting existing customers and moving projects and partnerships onto a different footing.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "xbox",
+      "date": "2001-12-31",
+      "date_label": "2001",
+      "date_precision": "year",
+      "title": "Macrovale enters the console business with Crossline",
+      "detail": "Macrovale has brought its computer-software interests into the living room with the Crossline console. The machine joins a market where hardware, games and publisher support have to arrive together.\n\nDevelopers are considering what the new platform offers alongside the cost of adding another version to their release plans.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ragnarok",
+      "date": "2002-12-31",
+      "date_label": "2002",
+      "date_precision": "year",
+      "title": "Rune Caravan builds an online community",
+      "detail": "Gravitas Bloom's Rune Caravan combines a stylised fantasy world with ongoing online play. Its communities are taking shape in the regions where the game is operated.\n\nThe work continues beyond launch through local service, support and updates. A release in another territory involves more than making the same client available there.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "xbox_live",
+      "date": "2002-12-31",
+      "date_label": "2002",
+      "date_precision": "year",
+      "title": "Crossline Link connects console players",
+      "detail": "Macrovale's Crossline Link brings a shared online service to the console. Players can sign in and find matches from the living room.\n\nGames using it depend on the connection and the service as well as the machine under the television. Reliable matchmaking and support become part of the experience customers expect.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "square_enix",
+      "date": "2003-04-30",
+      "date_label": "2003-04",
+      "date_precision": "month",
+      "title": "Quillsoft and Ensera become Quill & Ensera",
+      "detail": "Quillsoft and Ensera have merged under the name Quill & Ensera, bringing two established game catalogues into the same company. Future releases and business arrangements will reflect the combined organisation.\n\nEarlier games still belong to the history of the labels that released them; the merger does not change their original credits.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "steam",
+      "date": "2003-09-12",
+      "date_label": "2003-09-12",
+      "date_precision": "day",
+      "title": "Coppergate launches Current as a download service",
+      "detail": "Coppergate's Current offers a new way to deliver software and updates over a connection. Its early role is limited, with a much narrower catalogue than a general games shop.\n\nThe service points towards a different distribution arrangement, but its launch does not make it an open storefront for every publisher.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "maplestory",
+      "date": "2003-12-31",
+      "date_label": "2003",
+      "date_precision": "year",
+      "title": "Maple Lantern welcomes players without an entry price",
+      "detail": "Nexora's Maple Lantern offers entry to a bright online world without an initial purchase. Optional spending supports a service intended to keep people returning.\n\nThe model depends on continuing operation and updates, as well as purchases that players are willing to make after they have begun playing.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ds",
+      "date": "2004-12-31",
+      "date_label": "2004",
+      "date_precision": "year",
+      "title": "Pocket Pair puts touch beside the buttons",
+      "detail": "Nimble Hana's Pocket Pair adds touch input and a second screen to portable play. Games can divide information between the displays and let players interact directly with part of what they see.\n\nThe extra screen creates choices about where attention belongs, especially when both displays need it at once.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "psp",
+      "date": "2004-12-31",
+      "date_label": "2004",
+      "date_precision": "year",
+      "title": "Polygon Pocket brings larger productions to a handheld",
+      "detail": "Silver Loom's Polygon Pocket offers ambitious presentation in a portable machine. Publishers are considering how their games can work away from the television.\n\nThe screen, controls and battery still shape the result. A project intended for home play needs careful adaptation before its scale becomes an advantage on a handheld.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "wow",
+      "date": "2004-12-31",
+      "date_label": "2004",
+      "date_precision": "year",
+      "title": "World of Winterhold opens a world built to continue",
+      "detail": "Winterkeep's World of Winterhold brings players into a shared setting intended to grow after release. Groups and regular visits are part of its appeal. Keeping the world available, supporting its players and expanding it will remain part of the studio's work long after launch day.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "bandai_namco",
+      "date": "2005-09-30",
+      "date_label": "2005-09",
+      "date_precision": "month",
+      "title": "Banyan Toyworks and Nambori join forces",
+      "detail": "Banyan Toyworks and Nambori have formed a combined group, bringing toy, character and arcade interests into the same catalogue. Their businesses now share an organisation with several routes to customers. The change gives the group a wider range of properties and activities to manage together.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "unity_entry",
+      "date": "2005-12-31",
+      "date_label": "2005",
+      "date_precision": "year",
+      "title": "Unison Forge offers developers a shared engine",
+      "detail": "Unison Forge is offering an engine that teams can use across their projects. Buying into a common toolset can reduce the work of building one from scratch, though teams still need to learn it. Licensing terms and support for the intended platforms will shape where it fits.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "xbox360",
+      "date": "2005-12-31",
+      "date_label": "2005",
+      "date_precision": "year",
+      "title": "Crossline 360 brings high-definition production into focus",
+      "detail": "Macrovale's Crossline 360 is bringing higher-definition games and connected features into the living room. Sharper displays make more detail visible, increasing the work involved in textures, animation and presentation. Publishers are adjusting production plans to the new hardware and the costs of making full use of it.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ps3",
+      "date": "2006-12-31",
+      "date_label": "2006",
+      "date_precision": "year",
+      "title": "Polygon Home 3 raises the scale of console production",
+      "detail": "Silver Loom's Polygon Home 3 offers hardware for more ambitious-looking games. Its possibilities are arriving alongside the expense of producing detailed worlds, characters and cinematic scenes. Teams have another machine to learn while deciding how much of that work a project can sustain.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "roblox",
+      "date": "2006-12-31",
+      "date_label": "2006",
+      "date_precision": "year",
+      "title": "Robofolio gives players tools to build their own games",
+      "detail": "Robofolio combines play with tools for making and sharing creations. Some of its audience is becoming part of the supply of new games. Running the platform involves supporting those creators and moderating the places and interactions they produce.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "wii",
+      "date": "2006-12-31",
+      "date_label": "2006",
+      "date_precision": "year",
+      "title": "Family Motion brings movement into the living room",
+      "detail": "Nimble Hana's Family Motion uses physical gestures to invite more people into play. An action can be demonstrated across the room instead of explained entirely through buttons. Games built around that approach still need clear feedback, so players can tell how their movement affected the result.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "assassins_creed",
+      "date": "2007-12-31",
+      "date_label": "2007",
+      "date_precision": "year",
+      "title": "Veil of Ages builds action around a historical setting",
+      "detail": "Orbitgrove's Veil of Ages combines traversal with historical fiction. Moving through its setting is part of the appeal, alongside the story unfolding there. The game establishes a world and style of play that can support further work in the series.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "app_store",
+      "date": "2008-07-10",
+      "date_label": "2008-07-10",
+      "date_precision": "day",
+      "title": "Pocket Orchard opens a shop for phone software",
+      "detail": "Orchard's Pocket Orchard brings outside applications and games to its phones through a shared store. Touch input and a device people carry every day offer a different setting for play.\n\nDevelopers gain a route to customers while relying on the store's approval and distribution arrangements to reach them.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "android",
+      "date": "2008-12-31",
+      "date_label": "2008",
+      "date_precision": "year",
+      "title": "Openhand brings games to a wider range of phones",
+      "detail": "Glimmer's Openhand is spreading across phones with different hardware and displays. The range creates opportunities to reach more users, along with more combinations to test. A game that works well on one handset may need adjustments before it is ready for another.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "indie_downloads",
+      "date": "2008-12-31",
+      "date_label": "2008",
+      "date_precision": "year",
+      "title": "Downloads give smaller games more room",
+      "detail": "Independent developers are finding audiences for compact, distinctive games through downloads. A release can reach buyers without a conventional boxed edition. Getting noticed in the store remains difficult, even when the cost and logistics of putting a game on a physical shelf have fallen away.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "league",
+      "date": "2009-10-27",
+      "date_label": "2009-10-27",
+      "date_precision": "day",
+      "title": "League of Lanterns begins an ongoing competitive season",
+      "detail": "Rallyforge's League of Lanterns is built around repeated competition and continued development. Balance changes can affect familiar tactics, keeping the game under discussion between matches. Maintaining that relationship means supporting players and updating the game throughout its life.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "angry_birds",
+      "date": "2009-12-31",
+      "date_label": "2009",
+      "date_precision": "year",
+      "title": "Grumpy Gliders makes its touch controls easy to read",
+      "detail": "Rookio's Grumpy Gliders pairs a simple touch gesture with expressive characters. Players can see the result of an attempt and quickly try another. The clear action and short rounds make it well suited to the small stretches of time people spend on a phone.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "minecraft_alpha",
+      "date": "2009-12-31",
+      "date_label": "2009",
+      "date_precision": "year",
+      "title": "Players buy an early version of Blockhaven",
+      "detail": "Mosaic Acre is selling access to Blockhaven while the game is still being made. Its open-ended building gives players something to do now, while updates add to the unfinished work.\n\nEarly buyers are following development as well as playing. The arrangement depends on continued work and clear communication about what is ready and what remains planned.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "humble",
+      "date": "2010-12-31",
+      "date_label": "2010",
+      "date_precision": "year",
+      "title": "Kindred Bundle lets buyers choose what to pay",
+      "detail": "Kindred Bundle is offering collections of games with a choice of purchase price. The arrangement can introduce players to work they might not have bought separately. For developers, it offers another way to bring an existing catalogue to a wider audience.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "dark_souls",
+      "date": "2011-12-31",
+      "date_label": "2011",
+      "date_precision": "year",
+      "title": "Ashen Oath finds an audience for a demanding adventure",
+      "detail": "From Ember's Ashen Oath asks players to persist through difficult encounters and learn from mistakes. Its challenge has attracted a committed audience. The experience depends on rules players can understand well enough to see how another attempt might go differently.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "twitch",
+      "date": "2011-12-31",
+      "date_label": "2011",
+      "date_precision": "year",
+      "title": "Livewire Arcade makes watching games a shared activity",
+      "detail": "Livewire Arcade lets people broadcast themselves playing while an audience watches and talks alongside them. Viewers gather around particular games and personalities. Those broadcasts are also becoming a way to encounter a game before deciding whether to play it.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "crowdfunding",
+      "date": "2012-12-31",
+      "date_label": "2012",
+      "date_precision": "year",
+      "title": "Players offer to fund games before they are finished",
+      "detail": "Sparkstarter campaigns are letting developers ask an audience to support a proposed game. Pitches, rewards and progress reports become part of the relationship before a release exists.\n\nThe money comes with work still to do. Teams must account for both the game they have described and the commitments made to backers.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "mobile_f2p",
+      "date": "2012-12-31",
+      "date_label": "2012",
+      "date_precision": "year",
+      "title": "Free entry supports a continuing phone-game business",
+      "detail": "Superhive and Crownleaf are building phone games around repeat visits and optional purchases. Players can begin without buying the game outright. The business relies on enough of them choosing to spend while the developers continue to operate and update the service.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "wii_u",
+      "date": "2012-12-31",
+      "date_label": "2012",
+      "date_precision": "year",
+      "title": "Family Window adds a display to the controller",
+      "detail": "Nimble Hana's Family Window puts another display in the player's hands alongside the television. Games can show different information on the two screens or use them for different roles. Designers now have to decide when the extra view helps and when it draws attention away from the action.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "itch",
+      "date": "2013-12-31",
+      "date_label": "2013",
+      "date_precision": "year",
+      "title": "Patchwork Arcade makes room for unusual releases",
+      "detail": "Patchwork Arcade is offering a home for small independent games, experiments and work made during game jams. Developers can present projects that sit outside a conventional retail release. The catalogue gives curious players more to explore, with discovery still an essential part of connecting a game to its audience.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ps4_xone",
+      "date": "2013-12-31",
+      "date_label": "2013",
+      "date_precision": "year",
+      "title": "Polygon Home 4 and Crossline One begin a console transition",
+      "detail": "Polygon Home 4 and Crossline One are bringing another generation of hardware into the home. Publishers are planning new releases while older systems still have large audiences. Supporting both can extend a game's reach, but it also divides development and testing work across more machines.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "godot_open",
+      "date": "2014-12-31",
+      "date_label": "2014",
+      "date_precision": "year",
+      "title": "Open Lantern makes its engine available as open source",
+      "detail": "Open Lantern is sharing its engine as open-source software. Developers can inspect and adapt the tools, and contribute changes for others to use. Teams choosing it still need time to learn the engine and maintain the parts they depend on.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "minecraft_buyout",
+      "date": "2014-12-31",
+      "date_label": "2014",
+      "date_precision": "year",
+      "title": "Macrovale acquires Mosaic Acre",
+      "detail": "Macrovale has acquired Mosaic Acre, bringing the maker of Blockhaven into a much larger company. The purchase changes the business behind a world built around player creation. Attention now turns to the studio's future and the continued development of the game its audience already knows.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "undertale",
+      "date": "2015-12-31",
+      "date_label": "2015",
+      "date_precision": "year",
+      "title": "Underbloom pays attention to the player's choices",
+      "detail": "Copper Foxglove's Underbloom makes a small game feel personal through its characters and responses to the player. Choices can change the meaning of a later encounter. Its distinctive voice comes from the writing and the way those reactions fit together within a contained project.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "stardew",
+      "date": "2016-02-26",
+      "date_label": "2016-02-26",
+      "date_precision": "day",
+      "title": "Bramble Valley finds company in quiet routines",
+      "detail": "Thoughtful Badger's Bramble Valley builds play around daily work, relationships and a place that becomes familiar. Its quieter pace leaves room for players to choose what matters on a particular day. Returning to those routines is part of the attraction, alongside discovering more about the people nearby.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "pokemon_go",
+      "date": "2016-12-31",
+      "date_label": "2016",
+      "date_precision": "year",
+      "title": "Pocket Kin Wander takes collecting into the neighbourhood",
+      "detail": "Neartrail's Pocket Kin Wander connects creature collecting with real locations through a phone. Players move through the world around them to find places and encounters in the game.\n\nLocation becomes part of the design, bringing the service into streets and shared spaces beyond the screen.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "vr",
+      "date": "2016-12-31",
+      "date_label": "2016",
+      "date_precision": "year",
+      "title": "Consumer headsets bring a new kind of game space",
+      "detail": "Vista Loop and other consumer headsets are giving players a sense of being inside a game's space. Designing for that view changes how movement, scale and interaction feel. Comfort and consistent performance are central to whether the experience remains enjoyable beyond the first demonstration.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "switch",
+      "date": "2017-03-03",
+      "date_label": "2017-03-03",
+      "date_precision": "day",
+      "title": "Foldaway moves between television and handheld play",
+      "detail": "Nimble Hana's Foldaway lets the same game move between a television and a portable screen. Players can carry on in a different setting without choosing a separate handheld version.\n\nGames still have to work well in both forms, with text, controls and performance suited to each display.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "game_pass",
+      "date": "2017-06-01",
+      "date_label": "2017-06-01",
+      "date_precision": "day",
+      "title": "Crossline Library offers games through a subscription",
+      "detail": "Macrovale's Crossline Library gives subscribers access to a catalogue of games. Publishers can consider it alongside individual sales as a way to reach players. A game's place in the service depends on an agreement; joining the catalogue changes how that release is distributed and paid for.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "battle_royale",
+      "date": "2017-12-31",
+      "date_label": "2017",
+      "date_precision": "year",
+      "title": "Last Landing and Stormyard draw crowds to survival contests",
+      "detail": "Craftwell's Last Landing and Mythic Foundry's Stormyard are attracting players to contests that end with a final survivor. The shared premise creates long stretches of uncertainty followed by sudden encounters. Their success is bringing more competitors into a field where online operation and repeat play are central.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "hollow_knight",
+      "date": "2017-12-31",
+      "date_label": "2017",
+      "date_precision": "year",
+      "title": "Hollow Lantern connects its world one room at a time",
+      "detail": "Team Mulberry's Hollow Lantern builds an intricate world from linked spaces and recognisable landmarks. Exploration gradually changes how those places fit together in the player's mind. Its art and the arrangement of its rooms give the small team's work a consistent identity.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "epic_store",
+      "date": "2018-12-31",
+      "date_label": "2018-12",
+      "date_precision": "month",
+      "title": "Mythic Market enters digital game retail",
+      "detail": "Mythic Market is opening another digital shop for games, with terms and exclusivity offers intended to attract publishers. Studios now have another proposal to compare with their existing distribution arrangements. Reaching several stores can broaden availability while adding work to release and support each version.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "cloud_launch",
+      "date": "2019-12-31",
+      "date_label": "2019",
+      "date_precision": "year",
+      "title": "Glimmer Cloud Arcade runs the game beyond the player's device",
+      "detail": "Glimmer Cloud Arcade streams games from remote machines. The player's connection carries the controls out and the resulting picture back.\n\nThe arrangement reduces reliance on local hardware but makes connection quality, response time and the continued operation of the service part of every session.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "genshin",
+      "date": "2020-09-28",
+      "date_label": "2020-09-28",
+      "date_precision": "day",
+      "title": "Winds of Mirra follows players across devices",
+      "detail": "MiraVerse's Winds of Mirra offers an ongoing adventure across several kinds of device. Shared accounts let players continue within the same service as they change where they play. Supporting that continuity means maintaining the different versions together while adding further content.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "among_us",
+      "date": "2020-12-31",
+      "date_label": "2020",
+      "date_precision": "year",
+      "title": "Among the Crew finds a crowd after a quiet start",
+      "detail": "Inner Sprout's Among the Crew is attracting a much larger audience after its earlier release. Players have found a shared activity worth recommending and returning to with friends. The late surge brings new support and development demands to a game that was already on sale.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "animal_covid",
+      "date": "2020-12-31",
+      "date_label": "2020",
+      "date_precision": "year",
+      "title": "Familiar game worlds become places to meet",
+      "detail": "As ordinary routines are disrupted, players are using welcoming game worlds to spend time together. Visits, shared activities and familiar places give people something to arrange when they cannot meet as usual. For the studios running those worlds, keeping them available takes on a particular importance.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "indie_hades",
+      "date": "2020-12-31",
+      "date_label": "2020",
+      "date_precision": "year",
+      "title": "Ember Below carries its story through repeated attempts",
+      "detail": "Giant Lantern's Ember Below makes another run part of the story. Characters respond across attempts, so a failed escape can still bring a new conversation or detail. The structure joins repeatable action to a narrative that has reasons to continue between runs.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "ps5_xseries",
+      "date": "2020-12-31",
+      "date_label": "2020",
+      "date_precision": "year",
+      "title": "New consoles arrive during an uneven transition",
+      "detail": "Polygon Home 5 and Crossline Series are reaching players, but the move to new hardware is uneven. Many people continue to use their existing systems. Publishers are balancing the possibilities of the new machines against the audience still playing on the previous generation.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "steam_deck",
+      "date": "2022-02-25",
+      "date_label": "2022-02-25",
+      "date_precision": "day",
+      "title": "Current Deck takes computer games away from the desk",
+      "detail": "Coppergate's Current Deck puts computer gaming into a portable device with built-in controls. It gives players another place to use their libraries.\n\nCompatibility alone does not settle the experience. Text must remain legible, controls need to suit the device, and performance has to hold up on portable hardware.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "elden_ring",
+      "date": "2022-12-31",
+      "date_label": "2022",
+      "date_precision": "year",
+      "title": "Elderglen opens From Ember's challenge to a wider landscape",
+      "detail": "From Ember's Elderglen carries its demanding style into a more open world. Players have greater freedom to explore, choose a route and return to a difficult encounter later. The landscape changes the pace at which they meet a familiar kind of challenge.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "stadia_close",
+      "date": "2023-01-18",
+      "date_label": "2023-01-18",
+      "date_precision": "day",
+      "title": "Glimmer closes its cloud gaming service",
+      "detail": "Glimmer's cloud gaming service has closed, ending access through that platform. The consequences depend on which games and customers relied on it and what other versions remain available.\n\nThe closure puts preservation and continued access into practical terms: a running service cannot be replaced by keeping a copy of its promotional material or code alone.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "bg3",
+      "date": "2023-08-03",
+      "date_label": "2023-08-03",
+      "date_precision": "day",
+      "title": "Gates of Bramble lets the party react",
+      "detail": "Larkspur Guild's Gates of Bramble gives companions a substantial role in how the adventure unfolds. Choices can draw different reactions and open several approaches to a problem. Supporting those possibilities involves writing and testing how the game's many responses fit together.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "abk_acquisition",
+      "date": "2023-10-13",
+      "date_label": "2023-10-13",
+      "date_precision": "day",
+      "title": "Macrovale acquires the Action Foundry group",
+      "detail": "Macrovale has acquired the group containing Action Foundry, Winterkeep and Crownleaf. The deal brings major publishing, computer and mobile interests under the same owner.\n\nThe change concerns the companies' present organisation and future business. Earlier releases retain the identities of the studios and publishers that made them.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "balatro",
+      "date": "2024-02-20",
+      "date_label": "2024-02-20",
+      "date_precision": "day",
+      "title": "Joker's Almanac builds a game around a sharp card idea",
+      "detail": "Local Spark's Joker's Almanac is finding an audience with a focused card-game design. A small set of familiar elements produces combinations that give players more to discover over repeated rounds. The appeal rests on how those rules work together and how clearly the game presents them.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "wukong",
+      "date": "2024-08-20",
+      "date_label": "2024-08-20",
+      "date_precision": "day",
+      "title": "Monkey King's Road brings its traditions to a wider audience",
+      "detail": "Myth Sciences' Monkey King's Road is attracting international attention to an action game rooted in its own cultural traditions. Its setting and imagery give players a distinctive world to encounter. The release brings that work into conversation with audiences beyond its home market.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "unity_fee_reversal",
+      "date": "2024-09-12",
+      "date_label": "2024-09-12",
+      "date_precision": "day",
+      "title": "Unison Forge cancels its disputed per-install fee",
+      "detail": "Unison Forge has withdrawn its disputed per-install fee. The decision changes a proposed cost that developers had been weighing against continued use of the engine.\n\nTeams still have existing projects, tools and licensing terms to account for when deciding whether to stay or move. The reversal does not make that earlier uncertainty costless.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "switch2",
+      "date": "2025-06-05",
+      "date_label": "2025-06-05",
+      "date_precision": "day",
+      "title": "Nimble Hana introduces Foldaway 2",
+      "detail": "Nimble Hana's Foldaway 2 continues the company's portable-and-home console family. The new hardware offers developers another set of capabilities while carrying forward a familiar way to play.\n\nPublishers are considering releases for the new machine alongside the needs of the audience already using its predecessor.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "preservation_2025",
+      "date": "2025-12-31",
+      "date_label": "2025",
+      "date_precision": "year",
+      "title": "An old game sends its makers looking for missing tools",
+      "detail": "Work on a studio's old catalogue has stalled over a missing set of tools. The game files survived, but the equipment and instructions needed to rebuild them did not all stay together.\n\nThe search has become part of the restoration work. Each recovered step makes the next attempt easier to repeat.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    },
+    {
+      "id": "industry_2026",
+      "date": "2026-09-17",
+      "date_label": "2026-09-17",
+      "date_precision": "day",
+      "title": "The people and work behind the release schedule",
+      "detail": "Production costs, employment and changing tools remain part of the discussion around this year's games. Behind the announced releases are teams deciding what they can finish with the people and time available.\n\nNew methods are being weighed against existing work and commitments. The results will be clearer in completed games than in promises about how quickly they can be made.",
+      "sources": [
+        {
+          "title": "The Circuit Courier - fictional industry chronicle",
+          "url": ""
+        }
+      ]
+    }
+  ],
+  "date_policy": "Exact days only when sourced. Month/year labels are roundups, not release dates. The 2026-09-17 card is an editorial checkpoint. Historical reference mappings remain in the separate authoring pack."
+}

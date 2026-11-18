@@ -1,0 +1,12 @@
+{
+  "name": "eog-story-letter-enforcer",
+  "version": "0.1.0",
+  "description": "Evolution of Gaming, ELVTR Assignment #6: Generator -> Evaluator -> Refiner loop that enforces the game's own narrative rules on its story letters.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "test": "node test/mock_test.mjs",
+    "start": "node loop.mjs"
+  }
+}

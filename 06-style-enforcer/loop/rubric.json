@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "about": "The Evaluator's rubric for Evolution of Gaming story letters. Every rule is scored 0-10 with a reason; the total is the weighted average out of 100. Rules marked code are scored by code against the game's own data; rules marked model are scored by the model. Zach owns this file: edit weights, wording and the threshold.",
+  "threshold": 85,
+  "max_rounds": 4,
+  "fix_below": 8,
+  "rules": [
+    {
+      "id": "structure_locked",
+      "kind": "code",
+      "weight": 3,
+      "title": "Fits the game's scene format",
+      "rule": "Only headline, body and each choice's label, tradeoff and outcome_copy may change. Ids, speaker, trigger, writes, proposals, delivery and status are the game's wiring and must be byte-identical.",
+      "source": "source/data/story_studio_scenes.json (schema the game loads in simulation.gd)"
+    },
+    {
+      "id": "lengths",
+      "kind": "code",
+      "weight": 1,
+      "title": "Fits the letter card on a phone",
+      "rule": "Headline 8-40 characters. Body 120-360 characters in one to three short paragraphs. Choice labels 4-40 characters. Outcome copy 20-140 characters.",
+      "source": "the existing scenes' range (182-356 characters) and the 19.5:9 phone card"
+    },
+    {
+      "id": "stand_in_names",
+      "kind": "code",
+      "weight": 3,
+      "title": "Fictional stand-ins only, never real companies or games",
+      "rule": "The game renames every real company and product (Coinwright Works, Orbital Duel, Asterbyte, Rally Table, International Circuit Works). A real name such as Atari, Pong, IBM, Apple, Magnavox or Computer Space is a violation.",
+      "source": "class GDD: 'Real industry events and their fictional counterparts stay distinct'; story_timeline.player.json (each event id is the real event, its text uses the stand-in)"
+    },
+    {
+      "id": "chronology",
+      "kind": "code",
+      "weight": 3,
+      "title": "Nothing named before it exists",
+      "rule": "A company, product or game from the timeline may be named only on or after its first date in the timeline. Rally Table cannot appear in 1972-01; Orbital Duel's cabinet news lands on 1971-12-31.",
+      "source": "story_timeline.player.json schedule.date"
+    },
+    {
+      "id": "period_words",
+      "kind": "code",
+      "weight": 2,
+      "title": "1971-72 words",
+      "rule": "No words the period did not have: online, internet, email, app, website, download, upload, smartphone, laptop, texting, streaming, pixel art, indie, gamer, startup, DLC, content creator.",
+      "source": "class GDD (the game is played through real industry history from 1971); words checked against the scene's own year"
+    },
+    {
+      "id": "facts",
+      "kind": "code",
+      "weight": 2,
+      "title": "Facts the game already states",
+      "rule": "The uncle is Steve. Mara's venue is Lantern. Nell writes for The Circuit Courier. Eli runs Juniper Circuit. No other names for them.",
+      "source": "founder_origins_v1.json founder_01, story_studio_scenes.json cast, decision 2026-11-12-one-founder-uncle-steve"
+    },
+    {
+      "id": "voice",
+      "kind": "model",
+      "weight": 3,
+      "title": "Sounds like this character",
+      "rule": "The letter reads as the speaker's voice as the game defines it in the cast list (given in the brief).",
+      "source": "story_studio_scenes.json cast[].voice"
+    },
+    {
+      "id": "fits_the_moment",
+      "kind": "model",
+      "weight": 3,
+      "title": "True to where the player is on that date",
+      "rule": "The letter matches what the player has actually lived through by its date in this game: the studio opened on 1 November 1971 in uncle Steve's garage, the founder has been doing paid jobs because no game platform could be bought until 1 January 1972, and no game has been released yet unless the trigger says so. It never treats paid work as a new idea in January 1972, and never says 'first week' about a studio two months old.",
+      "source": "decisions 2026-11-09 (research year) and 2026-11-17 (savings pressure), timeline.json default_start_date, platform_catalogue_v1.json relay_cabinet access_on"
+    },
+    {
+      "id": "choices_honest",
+      "kind": "model",
+      "weight": 2,
+      "title": "Choices say what they really do",
+      "rule": "Each choice's tradeoff and outcome describe only what the game's wiring for that choice does (given in the brief). A reply that only writes a remembered value must not promise money, skills or work.",
+      "source": "story_studio_scenes.json choices[].writes and proposal"
+    },
+    {
+      "id": "house_tone",
+      "kind": "model",
+      "weight": 2,
+      "title": "The game's tone",
+      "rule": "Warm, plain, a little dry; short sentences; no exclamation-mark hype, no marketing language, no modern slang; letters are personal and specific to a one-person studio in a garage.",
+      "source": "the letters already shipped in the game (operator_callback, anniversary_note), which this rule asks new letters to match"
+    }
+  ]
+}
