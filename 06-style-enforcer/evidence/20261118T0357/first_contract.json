@@ -1,0 +1,143 @@
+{
+  "scene": "first_contract",
+  "accepted": true,
+  "before": 83,
+  "final": 92,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "Room for a cabinet, maybe",
+        "body": "Mara Bell, Lantern Venue Cooperative. I've got room for a cabinet. Can someone walking in off the street work out how to play it?\n\nThere's also a small repair job on offer, if you want paid work. I can send the details and the pay. It would take time from your own game.",
+        "choices": [
+          {
+            "id": "contract",
+            "label": "Send me the job details",
+            "tradeoff": "You'll see the job and its pay first. Taking it later uses working time and pays on its own terms.",
+            "outcome_copy": "Mara says she'll send the details. You can look them over before you take anything."
+          },
+          {
+            "id": "own_game",
+            "label": "I'll stick to my own game",
+            "tradeoff": "Mara remembers your answer. It doesn't assign work or change your money or skills.",
+            "outcome_copy": "You tell Mara you'd rather keep your time for your own game."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Mara remembers your answer. It doesn't assign work or change your money or skills.",
+            "outcome_copy": "You tell Mara you'll think it over. You haven't agreed to the job."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-05."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 8,
+          "reason": "\"Can someone walking in off the street work out how to play it?\" is Mara's first-ten-seconds concern, and the short practical questions and plain manner fit. Nothing contradicts the cast note, though the dry humor is barely audible."
+        },
+        "fits_the_moment": {
+          "score": 8,
+          "reason": "Nothing contradicts the situation. Paid work is offered as an option and not as a new idea, no first week is claimed, and no game is said to exist. The January date fits the venue cabinet and repair job. The letter leaves the garage and the timeline unsaid, which is acceptable."
+        },
+        "choices_honest": {
+          "score": 8,
+          "reason": "The contract choice opens a quote, and \"Mara says she'll send the details\" and \"look them over before you take anything\" match the quoted-then-confirmed proposal. \"Taking it later uses working time and pays on its own terms\" is slightly loose but it doesn't promise anything the wiring doesn't do. The remembered choices say plainly that they assign no work and change no money or skills."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "The letter is short and plain with no hype, slang or marketing. It is modest and could be more specific to the garage studio, but brevity isn't a fault and nothing is off-tone."
+        }
+      },
+      "total": 92,
+      "fixing": []
+    }
+  ],
+  "result": {
+    "id": "first_contract",
+    "kind": "original_story",
+    "headline": "Room for a cabinet, maybe",
+    "body": "Mara Bell, Lantern Venue Cooperative. I've got room for a cabinet. Can someone walking in off the street work out how to play it?\n\nThere's also a small repair job on offer, if you want paid work. I can send the details and the pay. It would take time from your own game.",
+    "speaker_id": "npc_mara_bell",
+    "trigger": {
+      "type": "campaign_day",
+      "not_before": "1972-01-05",
+      "once": true,
+      "late_load": "archive_without_interrupt"
+    },
+    "choices": [
+      {
+        "id": "contract",
+        "label": "Send me the job details",
+        "tradeoff": "You'll see the job and its pay first. Taking it later uses working time and pays on its own terms.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "contract"
+        },
+        "proposal": {
+          "type": "quote_freelance_contract",
+          "status": "requires_runtime_adapter",
+          "commitment": "quoted_then_confirmed",
+          "guards": [
+            "available_worker_time",
+            "offer_still_available"
+          ]
+        },
+        "outcome_copy": "Mara says she'll send the details. You can look them over before you take anything."
+      },
+      {
+        "id": "own_game",
+        "label": "I'll stick to my own game",
+        "tradeoff": "Mara remembers your answer. It doesn't assign work or change your money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "own_game"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Mara you'd rather keep your time for your own game."
+      },
+      {
+        "id": "later",
+        "label": "Ask me again later",
+        "tradeoff": "Mara remembers your answer. It doesn't assign work or change your money or skills.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "later"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Mara you'll think it over. You haven't agreed to the job."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.first_contract",
+    "content_status": "authored_not_installed"
+  }
+}

@@ -69,6 +69,12 @@ export async function runScene(game, rubric, sceneId, model, log = () => {}) {
   const rounds = [];
   const before = await evaluate(game, rubric, original, original, cast, mom, model);
   log(`  ${sceneId}: current text scores ${before.total}`);
+  // A letter that already fits is kept word for word: the loop enforces the rules, it does not rewrite for its own sake.
+  const beforeFailing = rubric.rules.filter((r) => before.scores[r.id].score < rubric.fix_below).map((r) => r.id);
+  if (before.total >= rubric.threshold && beforeFailing.length === 0) {
+    log(`  ${sceneId}: already fits; kept as it is`);
+    return { scene: sceneId, accepted: true, kept: true, before: before.total, final: before.total, rounds: [{ round: 0, role: "current", letter: editable(original), scores: before.scores, total: before.total, fixing: [] }], result: original };
+  }
   let edit = parseJSON(await model(generatorPrompt(game, original, cast, mom), "generator"));
   for (let round = 1; round <= rubric.max_rounds; round++) {
     const candidate = apply(original, edit);

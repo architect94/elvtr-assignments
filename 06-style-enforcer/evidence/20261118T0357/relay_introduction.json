@@ -1,0 +1,135 @@
+{
+  "scene": "relay_introduction",
+  "accepted": true,
+  "before": 93,
+  "final": 93,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "Mara has a spot for your cabinet",
+        "body": "I've got room for a cabinet at Lantern. Can someone walking in off the street work out how to play it? Once you've got a game ready, I'd like to watch.\n\nI can see who struggles in the first ten seconds, or who comes back for a second go. Which should I watch?",
+        "choices": [
+          {
+            "id": "readability",
+            "label": "Watch the first-time players",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You've asked Mara to watch how first-time players get started."
+          },
+          {
+            "id": "replay",
+            "label": "Watch the repeat players",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You've asked Mara to watch who comes back for another round."
+          },
+          {
+            "id": "later",
+            "label": "I'll be in touch when it's ready",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You told Mara you'll be in touch once there's a game to try."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-03."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 8,
+          "reason": "Short practical questions ('Can someone walking in off the street work out how to play it?') and the first-ten-seconds concern match the cast note, and nothing contradicts it. Dry humor is barely audible, so it isn't a 9 or 10."
+        },
+        "fits_the_moment": {
+          "score": 8,
+          "reason": "Nothing contradicts the situation: 'Once you've got a game ready' fits a studio with no game released yet, and it doesn't treat paid work as new. It never mentions the platform or the garage, which is fine, though the founder would not yet have a cabinet, and 'a spot for your cabinet' is a small stretch a player would likely not notice."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff says the reply is remembered and assigns no work, money or skills, which is exactly what the wiring does. The outcome copy ('You've asked Mara to watch...') only describes the remembered reply; the 'later' outcome is similarly faithful."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Plain, short, no hype, slang or marketing, and warm enough. It is modest and a little generic, with no especially memorable line specific to the garage studio."
+        }
+      },
+      "total": 93,
+      "fixing": []
+    }
+  ],
+  "result": {
+    "id": "relay_introduction",
+    "kind": "original_story",
+    "headline": "Mara has a spot for your cabinet",
+    "body": "I've got room for a cabinet at Lantern. Can someone walking in off the street work out how to play it? Once you've got a game ready, I'd like to watch.\n\nI can see who struggles in the first ten seconds, or who comes back for a second go. Which should I watch?",
+    "speaker_id": "npc_mara_bell",
+    "trigger": {
+      "type": "campaign_day",
+      "not_before": "1972-01-03",
+      "once": true,
+      "late_load": "archive_without_interrupt"
+    },
+    "choices": [
+      {
+        "id": "readability",
+        "label": "Watch the first-time players",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.relay_introduction",
+          "value": "readability"
+        },
+        "proposal": null,
+        "outcome_copy": "You've asked Mara to watch how first-time players get started."
+      },
+      {
+        "id": "replay",
+        "label": "Watch the repeat players",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.relay_introduction",
+          "value": "replay"
+        },
+        "proposal": null,
+        "outcome_copy": "You've asked Mara to watch who comes back for another round."
+      },
+      {
+        "id": "later",
+        "label": "I'll be in touch when it's ready",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.relay_introduction",
+          "value": "later"
+        },
+        "proposal": null,
+        "outcome_copy": "You told Mara you'll be in touch once there's a game to try."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.relay_introduction",
+    "content_status": "authored_not_installed"
+  }
+}
