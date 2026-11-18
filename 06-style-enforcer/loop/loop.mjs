@@ -1,10 +1,16 @@
 #!/usr/bin/env node
 // loop.mjs — Generator → Evaluator → Refiner for Evolution of Gaming story letters. No human step inside the loop.
 //
-//   node loop.mjs --root C:\eog\a4                         rewrite the opening letters and save receipts (needs ANTHROPIC_API_KEY)
+//   node loop.mjs --root C:\eog\a4                         rewrite the opening letters and save receipts
 //   node loop.mjs --root C:\eog\a4 --write                 also write the accepted letters into the game's scenes file
 //   node loop.mjs --root <dir> --scenes first_contract,first_ledger
+//
+// The model is reached one of two ways, chosen with --via api|cli (default: cli when no ANTHROPIC_API_KEY is set):
+//   api  the Messages API with ANTHROPIC_API_KEY
+//   cli  the installed Claude Code command (`claude -p`), signed in with a Claude subscription; no API key, no tools
+// Either way the loop itself is the same code and no human reads or edits anything between rounds.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { spawnSync } from "node:child_process";
 import { join, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { loadGame, editable, apply, moment } from "./game.mjs";
@@ -85,13 +91,38 @@ export function anthropicModel({ model = process.env.EOG_AGENT_MODEL || "claude-
   return call;
 }
 
+/// The same call shape through Claude Code's print mode: one fresh, tool-less, single-turn process per call,
+/// the prompt on stdin, the reply read from the JSON envelope. Uses the laptop's Claude sign-in, not an API key.
+export function cliModel({ model = process.env.EOG_AGENT_MODEL || "claude-sonnet-5-5", command = process.env.EOG_CLAUDE_CLI || "claude" } = {}) {
+  const usage = { input: 0, output: 0, calls: 0 };
+  const call = async (prompt) => {
+    const args = ["-p", "--output-format", "json", "--model", model, "--max-turns", "1", "--tools", ""];
+    const run = spawnSync(command, args, { input: prompt, encoding: "utf8", maxBuffer: 16 * 1024 * 1024, shell: process.platform === "win32", timeout: 10 * 60 * 1000 });
+    if (run.error) throw new Error(`could not start ${command}: ${run.error.message}`);
+    if (run.status !== 0) throw new Error(`${command} exited ${run.status}: ${(run.stderr || run.stdout || "").slice(0, 300)}`);
+    const body = JSON.parse(run.stdout);
+    if (body.is_error) throw new Error(`${command}: ${String(body.result).slice(0, 300)}`);
+    const u = body.usage || {};
+    usage.input += (u.input_tokens || 0) + (u.cache_creation_input_tokens || 0) + (u.cache_read_input_tokens || 0); usage.output += u.output_tokens || 0; usage.calls++;
+    return String(body.result || "");
+  };
+  call.usage = usage; call.model = `${model} via claude cli`;
+  return call;
+}
+
+export function chooseModel(via) {
+  if (via === "api") return anthropicModel();
+  if (via === "cli") return cliModel();
+  return process.env.ANTHROPIC_API_KEY ? anthropicModel() : cliModel();
+}
+
 async function main() {
   const arg = (n, d) => { const i = process.argv.indexOf(n); return i > -1 ? process.argv[i + 1] : d; };
   const root = resolve(arg("--root", process.env.EOG_ROOT || "."));
   const rubric = JSON.parse(readFileSync(join(HERE, "rubric.json"), "utf8"));
   const game = loadGame(root);
   const ids = arg("--scenes", DEFAULT_SCENES.join(",")).split(",");
-  const model = anthropicModel();
+  const model = chooseModel(arg("--via", process.env.EOG_AGENT_VIA));
   const run = new Date().toISOString().replace(/[-:]/g, "").slice(0, 13);
   const outDir = resolve(HERE, "..", "evidence", run);
   mkdirSync(outDir, { recursive: true });
