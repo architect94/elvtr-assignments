@@ -1,0 +1,370 @@
+{
+  "scene": "first_release_letter",
+  "accepted": false,
+  "before": 82,
+  "final": 88,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "A note from Juniper Circuit",
+        "body": "Heard your first game is out. Good for you!\n\nOurs keeps us busy too. Every job looked easy until we sat down to do it. What caught you off guard once it was in people's hands?\n\nEli",
+        "choices": [
+          {
+            "id": "scope",
+            "label": "Fitting the work to the time",
+            "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+            "outcome_copy": "You tell Eli you learned to size the game to the time and money you had."
+          },
+          {
+            "id": "players",
+            "label": "Watching how people played it",
+            "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+            "outcome_copy": "You tell Eli the most useful lessons came from watching people play."
+          },
+          {
+            "id": "reflect",
+            "label": "Still thinking it over",
+            "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+            "outcome_copy": "You tell Eli you need a little time before you can say."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-01."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 6,
+          "reason": "Friendly, competitive peer tone fits in 'Ours keeps us busy too' and 'Good for you!', but nothing shows that Eli 'remembers your decisions'. There's no reference to a specific past choice or to Eli's own success or struggle beyond the generic 'Every job looked easy until we sat down to do it'."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "The trigger is the first actual release, so 'Heard your first game is out' fits, and nothing treats paid work as new. 'Every job looked easy' is vague, though. It never ties to the garage, the early 1970s or the studio's two months, so it could be set anywhere."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff, 'Eli will remember your reply. It does not assign work or change your money or skills.', matches the wiring, which only writes a remembered value. The outcome copy promises nothing more. The one gap is that 'Eli will remember' doesn't say the reply is only stored for later."
+        },
+        "house_tone": {
+          "score": 6,
+          "reason": "Short sentences and a plain register work, but 'Good for you!' is a mild exclamation of hype. 'Every job looked easy until we sat down to do it' is generic, and the letter is not specific to a one-person garage studio."
+        }
+      },
+      "total": 86,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "house_tone"
+      ]
+    },
+    {
+      "round": 2,
+      "role": "refiner",
+      "letter": {
+        "headline": "A note from Juniper Circuit",
+        "body": "Heard your first game is out. Two months in that garage, and you shipped it.\n\nOurs keeps us busy too. Out here in the early seventies, every job looked easy until we sat down to do it. I remember you chose to keep yours small. What caught you off guard once it was in people's hands?\n\nEli",
+        "choices": [
+          {
+            "id": "scope",
+            "label": "Fitting the work to the time",
+            "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+            "outcome_copy": "You tell Eli you learned to size the game to the time and money you had."
+          },
+          {
+            "id": "players",
+            "label": "Watching how people played it",
+            "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+            "outcome_copy": "You tell Eli the most useful lessons came from watching people play."
+          },
+          {
+            "id": "reflect",
+            "label": "Still thinking it over",
+            "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+            "outcome_copy": "You tell Eli you need a little time before you can say."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-01."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 6,
+          "reason": "The friendly rival tone and \"Ours keeps us busy too\" fit Eli, and \"I remember you chose to keep yours small\" nods to remembering decisions. But there is no sense of Eli's own success or struggle, and \"Out here in the early seventies\" is a narrator talking, not a peer."
+        },
+        "fits_the_moment": {
+          "score": 3,
+          "reason": "\"Out here in the early seventies\" is a wink from outside the period, and \"every job looked easy until we sat down to do it\" is vague. \"I remember you chose to keep yours small\" invents a scope decision the game never recorded, and \"Two months in that garage\" fits only loosely with a game released on or after 1972-01-01 after paid jobs."
+        },
+        "choices_honest": {
+          "score": 7,
+          "reason": "Each tradeoff, \"Eli will remember your reply. It does not assign work or change your money or skills,\" matches a write-only choice. But the prompt asks what caught you off guard, while \"Fitting the work to the time\" answers a different question, and \"Still thinking it over\" is fine."
+        },
+        "house_tone": {
+          "score": 7,
+          "reason": "Short, plain and warm, with no hype or slang. \"Heard your first game is out\" and \"you shipped it\" are a bit brisk and modern, and \"Out here in the early seventies\" is a little stagey. Nothing is specific to a one-person garage studio beyond \"that garage.\""
+        }
+      },
+      "total": 81,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "choices_honest",
+        "house_tone"
+      ]
+    },
+    {
+      "round": 3,
+      "role": "refiner",
+      "letter": {
+        "headline": "A note from Juniper Circuit",
+        "body": "Word is your first game is out. Two months of work in that garage, and it's on the shelf.\n\nWe've had a hard stretch ourselves. Our last cartridge job ran late, and the money got tight before it got better. I'm glad to have it behind us. Now I'm curious how it went for you. What surprised you most once people were playing it?\n\nEli",
+        "choices": [
+          {
+            "id": "scope",
+            "label": "How long the work took",
+            "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+            "outcome_copy": "You tell Eli the work took more time than you planned for."
+          },
+          {
+            "id": "players",
+            "label": "Watching how people played it",
+            "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+            "outcome_copy": "You tell Eli the most useful lessons came from watching people play."
+          },
+          {
+            "id": "reflect",
+            "label": "Still thinking it over",
+            "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+            "outcome_copy": "You tell Eli you need a little time before you can say."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-01."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "\"We've had a hard stretch ourselves. Our last cartridge job ran late, and the money got tight before it got better.\" fits the friendly-competition peer who succeeds and struggles independently, and \"I'm curious how it went for you\" is friendly. It does not clearly remember any of the player's decisions, which the cast voice calls for, so it feels like a generic peer note."
+        },
+        "fits_the_moment": {
+          "score": 5,
+          "reason": "The trigger is a first release, so \"Word is your first game is out\" is right. \"Two months of work in that garage\" and \"it's on the shelf\" are shaky. The player did paid jobs until 1972-01-01 and could only buy a platform then, so most of the time before release was not game-making. Release can also come well after two months, and \"on the shelf\" suggests a physical product the game has not established."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff, \"Eli will remember your reply. It does not assign work or change your money or skills.\", matches a choice that only writes a remembered value. The outcome lines claim nothing more. \"Still thinking it over\" is also honest about writing a value. The one weakness is that \"Eli will remember\" promises a callback the wiring only supports through the stored key."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "The tone is warm, plain and dry, with short sentences and no hype or slang. \"I'm glad to have it behind us\" and \"What surprised you most once people were playing it?\" are natural. The letter is generic and could be written to any studio. It has no detail specific to a one-person garage studio, such as the radio, Steve or the garage."
+        }
+      },
+      "total": 88,
+      "fixing": [
+        "voice",
+        "fits_the_moment"
+      ]
+    },
+    {
+      "round": 4,
+      "role": "refiner",
+      "letter": {
+        "headline": "A note from Juniper Circuit",
+        "body": "Word is your first game is out. Congratulations. That's a real milestone, and not many people get past the paid jobs to make one.\n\nWe've had a hard stretch ourselves. Our last cartridge job ran late, and the money got tight before it got better. I'm glad to have it behind us. Now I'm curious how it went for you. You took the work and the platform decisions that got you here, and I'd like to hear what you made of them once people were playing. What surprised you most?\n\nEli",
+        "choices": [
+          {
+            "id": "scope",
+            "label": "How long the work took",
+            "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+            "outcome_copy": "You tell Eli the work took more time than you planned for."
+          },
+          {
+            "id": "players",
+            "label": "Watching how people played it",
+            "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+            "outcome_copy": "You tell Eli the most useful lessons came from watching people play."
+          },
+          {
+            "id": "reflect",
+            "label": "Still thinking it over",
+            "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+            "outcome_copy": "You tell Eli you need a little time before you can say."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 8,
+          "reason": "body is 476 characters (wants 120-360)."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-01."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 6,
+          "reason": "Eli is friendly and does recall your decisions: \"You took the work and the platform decisions that got you here\". But \"succeeds and struggles independently\" is only thinly served by \"Our last cartridge job ran late, and the money got tight before it got better\". The competitive edge is missing, and Eli never mentions Juniper Circuit's own game or a rival's standing."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "The trigger is the first release, and the letter does say \"your first game is out\". But \"not many people get past the paid jobs to make one\" frames paid jobs as a hurdle before the game, which is accurate. \"The platform decisions\" is vague, since the player has bought one platform at most. \"Once people were playing\" assumes players exist, and the letter never says how Eli knows about the release. \"Cartridge job\" also sits oddly in a 1972 setting."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "All three tradeoffs say \"Eli will remember your reply. It does not assign work or change your money or skills\", which matches the wiring that only writes a remembered value. The outcome copy, like \"You tell Eli the work took more time than you planned for\", promises nothing extra. One small point: the \"scope\" and \"players\" outcomes put claims in the player's mouth, but that is just the reply."
+        },
+        "house_tone": {
+          "score": 7,
+          "reason": "There is no hype and no exclamation marks, and the sentences are mostly short. \"That's a real milestone\" and \"Congratulations\" are a bit stock. \"Now I'm curious how it went for you\" and \"what you made of them\" read slightly generic rather than specific to a one-person garage studio."
+        }
+      },
+      "total": 86,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "house_tone"
+      ]
+    }
+  ],
+  "result": {
+    "id": "first_release_letter",
+    "kind": "original_story",
+    "headline": "A note from Juniper Circuit",
+    "body": "Word is your first game is out. Two months of work in that garage, and it's on the shelf.\n\nWe've had a hard stretch ourselves. Our last cartridge job ran late, and the money got tight before it got better. I'm glad to have it behind us. Now I'm curious how it went for you. What surprised you most once people were playing it?\n\nEli",
+    "speaker_id": "npc_eli_torres",
+    "trigger": {
+      "type": "first_actual_release",
+      "not_before": "1972-01-01",
+      "once": true,
+      "late_load": "archive_without_interrupt",
+      "conditions": [
+        "actual_release_count_gte_1"
+      ]
+    },
+    "choices": [
+      {
+        "id": "scope",
+        "label": "How long the work took",
+        "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_release_letter",
+          "value": "scope"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Eli the work took more time than you planned for."
+      },
+      {
+        "id": "players",
+        "label": "Watching how people played it",
+        "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_release_letter",
+          "value": "players"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Eli the most useful lessons came from watching people play."
+      },
+      {
+        "id": "reflect",
+        "label": "Still thinking it over",
+        "tradeoff": "Eli will remember your reply. It does not assign work or change your money or skills.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.first_release_letter",
+          "value": "reflect"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Eli you need a little time before you can say."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.first_release_letter",
+    "content_status": "authored_not_installed"
+  }
+}

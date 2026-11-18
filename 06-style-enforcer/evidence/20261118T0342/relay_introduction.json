@@ -1,0 +1,365 @@
+{
+  "scene": "relay_introduction",
+  "accepted": false,
+  "before": 88,
+  "final": 89,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "Mara has room for a cabinet",
+        "body": "There's a spot for a cabinet at Lantern. When you've a game ready, send it over and I'll put it on the floor.\n\nCan someone walking in off the street work out how to play it? I can watch the newcomers, or see who comes back for a second go. Which would you like?",
+        "choices": [
+          {
+            "id": "readability",
+            "label": "Watch the newcomers",
+            "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+            "outcome_copy": "You asked Mara to watch how newcomers get on in their first ten seconds."
+          },
+          {
+            "id": "replay",
+            "label": "Watch who comes back",
+            "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+            "outcome_copy": "You asked Mara to watch who comes back for a second go."
+          },
+          {
+            "id": "later",
+            "label": "I'll write when it's ready",
+            "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+            "outcome_copy": "You told Mara you'll write when there's a game to try."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-03."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "Short practical questions fit, and \"Can someone walking in off the street work out how to play it?\" is Mara's first-ten-seconds concern. The dry humor is missing, though, and \"I'll put it on the floor\" is the only flavor."
+        },
+        "fits_the_moment": {
+          "score": 7,
+          "reason": "\"When you've a game ready, send it over\" correctly treats the game as unreleased. But it never mentions that platforms just became buyable on 1 January, and it doesn't acknowledge the two months of paid jobs, so it feels detached from what the player has lived through."
+        },
+        "choices_honest": {
+          "score": 8,
+          "reason": "\"Your answer is noted. No work is set, and no money or skills change.\" matches a wiring that only writes a remembered value. However, \"I'll put it on the floor\" and \"I can watch the newcomers\" imply Mara will act, which the game doesn't do. The outcome_copy \"You asked Mara to watch how newcomers get on\" also overstates what happens, since nothing is observed."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Short, plain, warm and free of hype or slang. \"There's a spot for a cabinet at Lantern\" is a little impersonal, and nothing in it is specific to a one-person garage studio."
+        }
+      },
+      "total": 89,
+      "fixing": [
+        "voice",
+        "fits_the_moment"
+      ]
+    },
+    {
+      "round": 2,
+      "role": "refiner",
+      "letter": {
+        "headline": "Mara has room for a cabinet",
+        "body": "There's a spot for a cabinet at Lantern. Platforms are finally yours to buy as of 1 January, and after two months of paid jobs, I'd say you've earned a cabinet of your own. When you've a game ready, send it over and I'll put it on the floor. Try not to make it a hard sell. The floor is a tough crowd, and none of them have read the manual.\n\nCan someone walking in off the street work out how to play it? I can watch the newcomers, or see who comes back for a second go. Which would you like?",
+        "choices": [
+          {
+            "id": "readability",
+            "label": "Watch the newcomers",
+            "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+            "outcome_copy": "You asked Mara to watch how newcomers get on in their first ten seconds."
+          },
+          {
+            "id": "replay",
+            "label": "Watch who comes back",
+            "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+            "outcome_copy": "You asked Mara to watch who comes back for a second go."
+          },
+          {
+            "id": "later",
+            "label": "I'll write when it's ready",
+            "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+            "outcome_copy": "You told Mara you'll write when there's a game to try."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 8,
+          "reason": "body is 492 characters (wants 120-360)."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-03."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 6,
+          "reason": "Closing questions like \"Can someone walking in off the street work out how to play it?\" and the dry \"none of them have read the manual\" fit Mara. But \"I'd say you've earned a cabinet of your own\" is warm praise rather than her practical, first-ten-seconds focus, and \"Try not to make it a hard sell\" is a muddled line."
+        },
+        "fits_the_moment": {
+          "score": 4,
+          "reason": "\"Platforms are finally yours to buy as of 1 January\" is stale news on 3 January, and \"after two months of paid jobs\" is fair but presents the work as past. \"When you've a game ready, send it over\" ignores that no game exists yet and the founder still needs the setup charge and bills covered. The letter also never mentions the Lantern venue jobs that opened on 1 January."
+        },
+        "choices_honest": {
+          "score": 6,
+          "reason": "The tradeoffs correctly say \"No work is set, and no money or skills change.\" But the outcome_copy \"You asked Mara to watch how newcomers get on in their first ten seconds\" promises an action by Mara that the game's wiring doesn't do, since it only writes a remembered value. The body's \"I can watch the newcomers\" also implies Mara will watch."
+        },
+        "house_tone": {
+          "score": 7,
+          "reason": "The tone is warm and plain with no hype or slang. \"Try not to make it a hard sell\" is odd, and \"I'd say you've earned a cabinet of your own\" runs a little sentimental for the house's dry style."
+        }
+      },
+      "total": 81,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "choices_honest",
+        "house_tone"
+      ]
+    },
+    {
+      "round": 3,
+      "role": "refiner",
+      "letter": {
+        "headline": "Mara has room for a cabinet",
+        "body": "There's a spot for a cabinet at Lantern. The venue jobs there opened on 1 January, so you may already have been in. When you've a game ready, send it over and I'll put it on the floor. There's no game yet, and the setup charge and the bills still need covering, so take the jobs while you build.\n\nThe floor is a tough crowd, and none of them have read the manual. Can someone walking in off the street work out how to play it? When the time comes, I'd look at the first ten seconds, or at who comes back for a second go. Which matters more to you?",
+        "choices": [
+          {
+            "id": "readability",
+            "label": "The first ten seconds",
+            "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+            "outcome_copy": "You told Mara the first ten seconds matter most to you."
+          },
+          {
+            "id": "replay",
+            "label": "Who comes back",
+            "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+            "outcome_copy": "You told Mara who comes back for a second go matters most to you."
+          },
+          {
+            "id": "later",
+            "label": "I'll write when it's ready",
+            "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+            "outcome_copy": "You told Mara you'll write when there's a game to try."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 8,
+          "reason": "body is 547 characters (wants 120-360)."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-03."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "The short practical questions and the 'first ten seconds' concern fit Mara, and 'The floor is a tough crowd, and none of them have read the manual' has her dryness. But 'There's a spot for a cabinet at Lantern' never says who she is or what Lantern is, and the closing 'Which matters more to you?' is more generic than her voice."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "It correctly says 'There's no game yet' and tells the player to 'take the jobs while you build', so it does not treat paid work as new. But 'The venue jobs there opened on 1 January, so you may already have been in' guesses at the player's history, and 'When you've a game ready, send it over' ignores that no game platform could be bought until 1 January and that the player may not know how Lantern connects to the jobs."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "All three tradeoffs say 'Your answer is noted. No work is set, and no money or skills change,' which matches wiring that only writes a remembered value. The outcome_copy lines also stay within that. The one small flaw is that 'I'll write when it's ready' implies a later letter exchange the wiring does not create."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Sentences are short and plain, with no hype, slang or exclamation marks. 'The floor is a tough crowd' is mildly stock, and 'the setup charge and the bills still need covering' reads a little like game-system explanation rather than a personal note to a one-person garage studio."
+        }
+      },
+      "total": 88,
+      "fixing": [
+        "voice",
+        "fits_the_moment"
+      ]
+    },
+    {
+      "round": 4,
+      "role": "refiner",
+      "letter": {
+        "headline": "Mara has room for a cabinet",
+        "body": "It's Mara, from Lantern. I run the floor, and there's a spot on it for a cabinet of yours. The venue jobs you can take at Lantern are how that door opens, so if you haven't done one yet, that's the place to start. Once you've bought a game platform and built something, send it over and I'll put it on the floor. There's no game yet, and the setup charge and the bills still need covering, so take the jobs while you build.\n\nThe floor is a tough crowd, and none of them have read the manual. Can someone walking in off the street work out how to play it? When the time comes, I'd look at the first ten seconds, or at who comes back for a second go. What would you check first?",
+        "choices": [
+          {
+            "id": "readability",
+            "label": "The first ten seconds",
+            "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+            "outcome_copy": "You told Mara the first ten seconds matter most to you."
+          },
+          {
+            "id": "replay",
+            "label": "Who comes back",
+            "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+            "outcome_copy": "You told Mara who comes back for a second go matters most to you."
+          },
+          {
+            "id": "later",
+            "label": "I'll write when it's ready",
+            "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+            "outcome_copy": "You told Mara you'll write when there's a game to try."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 8,
+          "reason": "body is 676 characters (wants 120-360)."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-03."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "Short practical questions and the 'first ten seconds' concern fit Mara, and 'The floor is a tough crowd, and none of them have read the manual' is dry. But the first paragraph is flat and administrative ('The venue jobs you can take at Lantern are how that door opens'), and the dry humor is thin."
+        },
+        "fits_the_moment": {
+          "score": 5,
+          "reason": "It correctly says 'There's no game yet' and tells the founder to 'take the jobs while you build', so it doesn't treat paid work as new. But 'if you haven't done one yet' ignores that the player has been doing paid jobs for two months. It also says 'Once you've bought a game platform', which is unclear on 3 January, when the platform has been buyable since 1 January. And 'The venue jobs you can take at Lantern' is vague about which jobs it means."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff, 'Your answer is noted. No work is set, and no money or skills change.', matches a wiring that only writes a remembered value. The outcome copy is accurate. The one wrinkle is that 'I'll write when it's ready' reads slightly as a commitment, though the outcome copy stays honest."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Plain, warm and mostly short, with no hype or slang. 'That's the place to start' and 'how that door opens' lean a little toward instructional or metaphorical filler, and the opening paragraph is somewhat long and procedural for a personal letter."
+        }
+      },
+      "total": 87,
+      "fixing": [
+        "voice",
+        "fits_the_moment"
+      ]
+    }
+  ],
+  "result": {
+    "id": "relay_introduction",
+    "kind": "original_story",
+    "headline": "Mara has room for a cabinet",
+    "body": "There's a spot for a cabinet at Lantern. When you've a game ready, send it over and I'll put it on the floor.\n\nCan someone walking in off the street work out how to play it? I can watch the newcomers, or see who comes back for a second go. Which would you like?",
+    "speaker_id": "npc_mara_bell",
+    "trigger": {
+      "type": "campaign_day",
+      "not_before": "1972-01-03",
+      "once": true,
+      "late_load": "archive_without_interrupt"
+    },
+    "choices": [
+      {
+        "id": "readability",
+        "label": "Watch the newcomers",
+        "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.relay_introduction",
+          "value": "readability"
+        },
+        "proposal": null,
+        "outcome_copy": "You asked Mara to watch how newcomers get on in their first ten seconds."
+      },
+      {
+        "id": "replay",
+        "label": "Watch who comes back",
+        "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.relay_introduction",
+          "value": "replay"
+        },
+        "proposal": null,
+        "outcome_copy": "You asked Mara to watch who comes back for a second go."
+      },
+      {
+        "id": "later",
+        "label": "I'll write when it's ready",
+        "tradeoff": "Your answer is noted. No work is set, and no money or skills change.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.relay_introduction",
+          "value": "later"
+        },
+        "proposal": null,
+        "outcome_copy": "You told Mara you'll write when there's a game to try."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.relay_introduction",
+    "content_status": "authored_not_installed"
+  }
+}

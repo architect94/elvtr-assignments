@@ -34,13 +34,21 @@ export function generatorPrompt(game, original, cast, mom) {
   ].join("\n\n");
 }
 
-export function refinerPrompt(current, failing) {
+// The Refiner sees the same ground truth as the Generator (speaker, moment, wiring) plus the flagged rules in full.
+// Without it the first live run (18 Nov) drifted: it guessed at the voice and invented facts the game never recorded.
+export function refinerPrompt(current, failing, context = {}) {
+  const { rubric, cast, mom, original } = context;
+  const rule = (id) => rubric?.rules.find((r) => r.id === id)?.rule || "";
   return [
-    "You are the Refiner in a content loop for Evolution of Gaming. Fix only what the Evaluator flagged. Keep everything that scored well word for word.",
-    `FLAGGED (rule, score out of 10, reason):\n${failing.map((f) => `- ${f.id} ${f.score}/10: ${f.reason}`).join("\n")}`,
+    "You are the Refiner in a content loop for Evolution of Gaming, a Godot studio-management game set in a one-person garage studio from 1 November 1971. Fix only what the Evaluator flagged. Keep everything that scored well word for word. Invent no event, decision or detail the game has not recorded; use only what is given here.",
+    cast ? `SPEAKER: ${cast.display_name}, ${cast.role}. Voice: ${cast.voice}. Introduction line: ${cast.introduction}` : "",
+    mom ? `WHERE THE PLAYER IS:\n${mom}` : "",
+    original ? `WHAT EACH CHOICE ACTUALLY DOES (describe nothing more):\n${original.choices.map((c) => `- ${c.id}: writes ${JSON.stringify(c.writes)}; proposal ${JSON.stringify(c.proposal)}`).join("\n")}` : "",
+    `FLAGGED (rule, score out of 10, what the rule asks, the Evaluator's reason):\n${failing.map((f) => `- ${f.id} ${f.score}/10\n  rule: ${rule(f.id)}\n  reason: ${f.reason}`).join("\n")}`,
     `CURRENT LETTER:\n${JSON.stringify(current, null, 1)}`,
+    "Headline 8-40 characters. Body 120-360 characters, one to three short paragraphs. Choice labels 4-40 characters, outcomes 20-140. Plain 1970s words. Fictional names only.",
     'Reply with one JSON object only, same shape: {"headline":"","body":"","choices":[{"id":"","label":"","tradeoff":"","outcome_copy":""}]}',
-  ].join("\n\n");
+  ].filter(Boolean).join("\n\n");
 }
 
 export async function evaluate(game, rubric, original, candidate, cast, mom, model) {
@@ -70,7 +78,7 @@ export async function runScene(game, rubric, sceneId, model, log = () => {}) {
     log(`  ${sceneId}: round ${round} scores ${ev.total}${failing.length ? ` (fixing ${failing.map((f) => `${f.id} ${f.score}`).join(", ")})` : ""}`);
     if (ev.total >= rubric.threshold && failing.length === 0) return { scene: sceneId, accepted: true, before: before.total, final: ev.total, rounds, result: candidate };
     if (round === rubric.max_rounds) break;
-    edit = parseJSON(await model(refinerPrompt(editable(candidate), failing), "refiner"));
+    edit = parseJSON(await model(refinerPrompt(editable(candidate), failing, { rubric, cast, mom, original }), "refiner"));
   }
   const best = rounds.reduce((a, b) => (b.total > a.total ? b : a));
   return { scene: sceneId, accepted: false, before: before.total, final: best.total, rounds, result: apply(original, best.letter) };

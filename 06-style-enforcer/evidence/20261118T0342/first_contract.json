@@ -1,0 +1,375 @@
+{
+  "scene": "first_contract",
+  "accepted": false,
+  "before": 78,
+  "final": 85,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "A Cabinet Needs Fixing",
+        "body": "I've got a venue with a cabinet that's gone sour. The controls stick and the picture swims. Could you take a look?\n\nI can send the details and the pay. It would cost you days away from your own game, so read it first. Then tell me yes or no.",
+        "choices": [
+          {
+            "id": "contract",
+            "label": "Show me the job",
+            "tradeoff": "You'll see the open repair jobs and their pay. Taking one later uses your working time.",
+            "outcome_copy": "Mara sends the repair details. You can read them and decide before you take any job."
+          },
+          {
+            "id": "own_game",
+            "label": "I'd rather make my game",
+            "tradeoff": "Mara notes your answer. No work is set, and your money and skills stay as they are.",
+            "outcome_copy": "You tell Mara you want your time for your own game. She says she'll ask someone else."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Mara notes your answer. No work is set, and your money and skills stay as they are.",
+            "outcome_copy": "You tell Mara you can't say yet. You haven't agreed to anything."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-05."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 6,
+          "reason": "The short sentences and 'Could you take a look?' fit Mara's practical bent, but nothing shows her dry humor or her concern that strangers grasp the first ten seconds. 'I've got a venue with a cabinet that's gone sour' is generic, and it doesn't name the venue or the cooperative."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "Offering repair work on 5 January 1972 is plausible, since 'Restore a venue's controls' and 'Maintain a cabinet' opened on 1 January. But the letter never acknowledges two months of paid jobs or the new option to buy a platform. 'It would cost you days away from your own game' also implies a game is already under way, which the opening doesn't establish."
+        },
+        "choices_honest": {
+          "score": 4,
+          "reason": "The 'contract' choice only writes a remembered value, and the proposal is a quote that still needs confirming. Yet 'You'll see the open repair jobs and their pay' and 'Mara sends the repair details' promise a list of jobs and pay that the wiring doesn't deliver. 'She says she'll ask someone else' on own_game invents a consequence the wiring doesn't write. The 'later' choice's 'Ask me again later' suggests a repeat that nothing sets up, though 'You haven't agreed to anything' is accurate."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "The sentences are short and plain, with no hype, slang or exclamation marks. The body is a little bare and could be more personal to a garage studio. 'Then tell me yes or no' is also slightly curt, and the closing instruction reads more like a form than a letter."
+        }
+      },
+      "total": 83,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "choices_honest"
+      ]
+    },
+    {
+      "round": 2,
+      "role": "refiner",
+      "letter": {
+        "headline": "A Cabinet Needs Fixing",
+        "body": "You've had two months of paid jobs, so I'll ask. I've got a cabinet that's gone sour. The controls stick and the picture swims. A stranger gets ten seconds with it, and right now it spends them badly. It's less a game than a dare.\n\nI can send the details and the pay for this one. It would eat some of your working days, and those might otherwise go toward saving for a platform. Read it first. Then tell me yes or no.",
+        "choices": [
+          {
+            "id": "contract",
+            "label": "Show me the job",
+            "tradeoff": "Mara says she'll send the details and the pay for this one cabinet. Nothing is booked, and you decide after you read it.",
+            "outcome_copy": "You tell Mara to send the details. You haven't taken the job yet."
+          },
+          {
+            "id": "own_game",
+            "label": "I'd rather keep my days",
+            "tradeoff": "Mara notes your answer. Nothing changes: no work is set, and your money and skills stay as they are.",
+            "outcome_copy": "You tell Mara you'd rather keep your days for your own plans. She notes it."
+          },
+          {
+            "id": "later",
+            "label": "Not yet",
+            "tradeoff": "Mara notes your answer. Nothing changes: no work is set, and your money and skills stay as they are.",
+            "outcome_copy": "You tell Mara you can't say yet. You haven't agreed to anything."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 8,
+          "reason": "body is 418 characters (wants 120-360)."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-05."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "Short sentences, the dry \"It's less a game than a dare\" and the ten-seconds concern fit Mara well. But she asks no short practical question, and \"Read it first. Then tell me yes or no.\" is more instruction than her questioning voice."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "\"You've had two months of paid jobs, so I'll ask\" is accurate for 5 January 1972, and the platform-saving tradeoff is right. But the letter says nothing of the new year or of platforms being buyable now. \"I'll ask\" also leans on paid work as a fresh offer, and it never ties to the garage or to this being a cabinet job (jobs opened 1972-01-01)."
+        },
+        "choices_honest": {
+          "score": 5,
+          "reason": "The contract choice is honest that nothing is booked, but \"Mara says she'll send the details and the pay\" and \"You decide after you read it\" promise a follow-up the wiring only partly supports (a quoted-then-confirmed proposal with worker-time and availability guards, still needing a runtime adapter). The body's \"Then tell me yes or no\" implies a decision step the choice doesn't write. The other two are accurate, though \"your skills stay as they are\" is extra detail and \"keep my days for your own plans\" in the outcome overstates what own_game records."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Plain, warm, dry and short, with no hype or slang. \"It's less a game than a dare\" is a little clever and \"gone sour\" is slightly loose, but nothing is marketing-like."
+        }
+      },
+      "total": 85,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "choices_honest"
+      ]
+    },
+    {
+      "round": 3,
+      "role": "refiner",
+      "letter": {
+        "headline": "A Cabinet Needs Fixing",
+        "body": "Happy new year. You've had two months of paid jobs, so I'll ask about one more. There's a cabinet in the garage that's gone sour. The controls stick and the picture swims. A stranger gets ten seconds with it, and right now it spends them badly. It's less a game than a dare.\n\nI can send the details and the pay for this cabinet job. It would take some of your working days, and those might otherwise go toward saving for a platform. Platforms can be bought now, so that's a real tradeoff. Want to see it?",
+        "choices": [
+          {
+            "id": "contract",
+            "label": "Show me the job",
+            "tradeoff": "Mara may send a quote for this one cabinet. Nothing is booked until you confirm it, and it depends on your time being free.",
+            "outcome_copy": "You ask Mara to send a quote. You haven't taken the job."
+          },
+          {
+            "id": "own_game",
+            "label": "I'd rather keep my days",
+            "tradeoff": "Mara notes your answer. Nothing changes: no work is set.",
+            "outcome_copy": "You tell Mara you'd rather not take it. She notes it."
+          },
+          {
+            "id": "later",
+            "label": "Not yet",
+            "tradeoff": "Mara notes your answer. Nothing changes: no work is set.",
+            "outcome_copy": "You tell Mara you can't say yet. You haven't agreed to anything."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 8,
+          "reason": "body is 504 characters (wants 120-360)."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-05."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "Short practical questions and the ten-seconds concern fit Mara: \"A stranger gets ten seconds with it\" and \"It's less a game than a dare\" land well. But only one question appears, \"Want to see it?\", and the dry humor is thin, so she sounds a little generic."
+        },
+        "fits_the_moment": {
+          "score": 5,
+          "reason": "\"You've had two months of paid jobs, so I'll ask about one more\" is correct for 5 January, and the platform tradeoff is right. But \"There's a cabinet in the garage that's gone sour\" is a problem: the garage is Steve's, and the player has only a rebuilt computer there. \"A stranger gets ten seconds\" also has no setup for why this is Mara's job, and it hints at a released game when none exists."
+        },
+        "choices_honest": {
+          "score": 6,
+          "reason": "\"Show me the job\" is mostly accurate: it is a quote that needs confirmation and time. But the body says \"I can send the details and the pay\", and the tradeoff says \"Mara may send a quote\". The wiring only writes a remembered value and a proposal that still needs a runtime adapter, so \"may send\" is hedged but still promises a quote. The other two choices are honest, and \"Nothing changes\" is true. \"I'd rather keep my days\" also hints at own-game work that the game does not set up."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Sentences are short, plain and warm, with no hype or slang. \"Happy new year\" is fine. Minor slips: \"a real tradeoff\" and \"Platforms can be bought now\" read slightly like system text instead of a personal letter, and \"Want to see it?\" is a bit flat."
+        }
+      },
+      "total": 84,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "choices_honest"
+      ]
+    },
+    {
+      "round": 4,
+      "role": "refiner",
+      "letter": {
+        "headline": "A Cabinet Needs Fixing",
+        "body": "Happy new year. You've had two months of paid jobs, so I'll ask about one more. A client of mine has an arcade cabinet that's gone sour. The controls stick and the picture swims. I'm the one who gets asked to fix these, and nobody else wants it. People walk up to it, get ten seconds, and it spends them badly. It's less a game than a dare.\n\nIf you want it, I'll ask for a quote. Nothing is booked until you confirm it. It would take some of your working days, and those might otherwise go toward saving for a platform. Platforms can be bought now, so that's a real tradeoff. Want me to ask?",
+        "choices": [
+          {
+            "id": "contract",
+            "label": "Ask for a quote",
+            "tradeoff": "Mara will ask for a quote on this one cabinet. Nothing is booked, and nothing is promised until a quote comes back and you confirm it.",
+            "outcome_copy": "You ask Mara to look into a quote. You haven't taken the job."
+          },
+          {
+            "id": "own_game",
+            "label": "I'd rather keep my days",
+            "tradeoff": "Mara notes your answer. Nothing changes: no work is set.",
+            "outcome_copy": "You tell Mara you'd rather not take it. She notes it."
+          },
+          {
+            "id": "later",
+            "label": "Not yet",
+            "tradeoff": "Mara notes your answer. Nothing changes: no work is set.",
+            "outcome_copy": "You tell Mara you can't say yet. You haven't agreed to anything."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 8,
+          "reason": "body is 591 characters (wants 120-360)."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-05."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 6,
+          "reason": "The short questions fit (\"Want me to ask?\") and the dry line \"It's less a game than a dare\" works. But \"People walk up to it, get ten seconds, and it spends them badly\" only gestures at her 'first ten seconds' concern. There's no plain question about whether strangers would understand the cabinet. \"Happy new year\" is generic."
+        },
+        "fits_the_moment": {
+          "score": 5,
+          "reason": "\"You've had two months of paid jobs, so I'll ask about one more\" is accurate and does not treat paid work as new. But \"Platforms can be bought now, so that's a real tradeoff\" is stated flatly and doesn't tie to the garage or the savings. The letter also never names the founder's Radio tinkering, and the cabinet jobs listed from 1972-01-01 are not acknowledged as already open. \"A client of mine\" and \"I'm the one who gets asked\" are vague about who the client is."
+        },
+        "choices_honest": {
+          "score": 6,
+          "reason": "The contract choice is accurate: \"Nothing is booked, and nothing is promised until a quote comes back and you confirm it.\" The letter body, though, says \"If you want it, I'll ask for a quote\", and the tradeoff says Mara \"will ask for a quote\". That is a bit stronger than a proposal marked \"requires_runtime_adapter\" with guards on worker time and offer availability. The tradeoff never mentions that the offer might no longer be available. Under own_game, the label \"I'd rather keep my days\" fits poorly with the id and does not mention the game. \"Nothing changes: no work is set\" is honest for both of the other choices."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Short, plain sentences, no hype and no slang. The dry notes (\"nobody else wants it\", \"a dare\") fit. Small flaws: \"Happy new year\" is a bland opener, and \"spends them badly\" is slightly abstract rather than specific to the garage."
+        }
+      },
+      "total": 83,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "choices_honest"
+      ]
+    }
+  ],
+  "result": {
+    "id": "first_contract",
+    "kind": "original_story",
+    "headline": "A Cabinet Needs Fixing",
+    "body": "You've had two months of paid jobs, so I'll ask. I've got a cabinet that's gone sour. The controls stick and the picture swims. A stranger gets ten seconds with it, and right now it spends them badly. It's less a game than a dare.\n\nI can send the details and the pay for this one. It would eat some of your working days, and those might otherwise go toward saving for a platform. Read it first. Then tell me yes or no.",
+    "speaker_id": "npc_mara_bell",
+    "trigger": {
+      "type": "campaign_day",
+      "not_before": "1972-01-05",
+      "once": true,
+      "late_load": "archive_without_interrupt"
+    },
+    "choices": [
+      {
+        "id": "contract",
+        "label": "Show me the job",
+        "tradeoff": "Mara says she'll send the details and the pay for this one cabinet. Nothing is booked, and you decide after you read it.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "contract"
+        },
+        "proposal": {
+          "type": "quote_freelance_contract",
+          "status": "requires_runtime_adapter",
+          "commitment": "quoted_then_confirmed",
+          "guards": [
+            "available_worker_time",
+            "offer_still_available"
+          ]
+        },
+        "outcome_copy": "You tell Mara to send the details. You haven't taken the job yet."
+      },
+      {
+        "id": "own_game",
+        "label": "I'd rather keep my days",
+        "tradeoff": "Mara notes your answer. Nothing changes: no work is set, and your money and skills stay as they are.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "own_game"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Mara you'd rather keep your days for your own plans. She notes it."
+      },
+      {
+        "id": "later",
+        "label": "Not yet",
+        "tradeoff": "Mara notes your answer. Nothing changes: no work is set, and your money and skills stay as they are.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "later"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Mara you can't say yet. You haven't agreed to anything."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.first_contract",
+    "content_status": "authored_not_installed"
+  }
+}

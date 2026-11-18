@@ -1,0 +1,364 @@
+{
+  "scene": "first_ledger",
+  "accepted": false,
+  "before": 78,
+  "final": 90,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "A Week in the Garage",
+        "body": "Alex, one week in Steve's garage. I'm writing about the smaller studios, and I'd like to know how this desk looks now.\n\nThe paid jobs roughly cover the bills, and there's no game of yours to sell yet. Where would you look first: the money in and out, or where the days went?",
+        "choices": [
+          {
+            "id": "receipts",
+            "label": "Start with the money",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with what came in and what went out this week."
+          },
+          {
+            "id": "schedule",
+            "label": "Start with where time went",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with how the days were spent, job by job."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You put Nell off for now. The week's entries stay in the ledger."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-08."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "Warm and curious, and 'how this desk looks now' fits Nell's desk-focused voice. But she never ties a headline to this desk's work, and 'I'm writing about the smaller studios' is generic, with no observation of her own."
+        },
+        "fits_the_moment": {
+          "score": 3,
+          "reason": "The trigger is 'first_week_settled' and the headline is 'A Week in the Garage', but the studio opened 1971-11-01 and the letter arrives on or after 1972-01-08. 'one week in Steve's garage' is wrong for a studio about two months old. 'The paid jobs roughly cover the bills' and 'no game of yours to sell yet' do match the state."
+        },
+        "choices_honest": {
+          "score": 8,
+          "reason": "Each tradeoff says 'Your reply is remembered. It doesn't assign work or change money or skills,' which matches the wiring that only writes narrative.choice.first_ledger. The outcome copy promises nothing extra. The 'later' outcome, 'The week's entries stay in the ledger,' is a small unpromised claim about the ledger but is harmless."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Short, plain and dry, with no hype or slang. 'I'd like to know how this desk looks now' is slightly vague, and the headline 'A Week in the Garage' is a bit generic for a personal letter."
+        }
+      },
+      "total": 84,
+      "fixing": [
+        "voice",
+        "fits_the_moment"
+      ]
+    },
+    {
+      "round": 2,
+      "role": "refiner",
+      "letter": {
+        "headline": "Two Months in the Garage",
+        "body": "Alex, it's been about two months in Steve's garage. I keep writing about the smaller studios, and the thing I notice is that the ones I admire could always say where their month went. I'd like to know how this desk looks now.\n\nThe paid jobs roughly cover the bills, and there's no game of yours to sell yet. Where would you look first: the money in and out, or where the days went?",
+        "choices": [
+          {
+            "id": "receipts",
+            "label": "Start with the money",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with what came in and what went out this week."
+          },
+          {
+            "id": "schedule",
+            "label": "Start with where time went",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with how the days were spent, job by job."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You put Nell off for now. The week's entries stay in the ledger."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 8,
+          "reason": "body is 381 characters (wants 120-360)."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-08."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "Nell's warmth and observation come through in \"the ones I admire could always say where their month went\" and she does ask about the desk. But the headline's effect on the work is missing, and \"I'd like to know how this desk looks now\" is a bit vague and flat."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "\"Two Months in the Garage\" and \"about two months\" fit the 1 November opening and avoid saying 'first week'. But the trigger is first_week_settled, and the outcome copy says \"what came in and what went out this week\" and \"The week's entries stay in the ledger\", which clashes with a two-month framing. The letter also never mentions that the founder has been doing paid jobs, or any of the jobs by name. It reads as generic."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff, \"Your reply is remembered. It doesn't assign work or change money or skills\", matches the wiring, which only writes a value. The \"later\" outcome, \"The week's entries stay in the ledger\", is a small unsupported claim about the ledger, and \"this week\" in the receipts outcome is inconsistent with the letter's two-month framing."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Sentences are short and plain, with no hype or slang, and the tone is dry and personal. \"I keep writing about the smaller studios\" is slightly generic, and \"the thing I notice is that\" is a little wordy for a letter to one person in a garage."
+        }
+      },
+      "total": 88,
+      "fixing": [
+        "voice",
+        "fits_the_moment"
+      ]
+    },
+    {
+      "round": 3,
+      "role": "refiner",
+      "letter": {
+        "headline": "Two Months in the Garage",
+        "body": "Alex, it's been about two months in Steve's garage. I keep writing about the smaller studios, and the thing I notice is that the ones I admire could always say where their month went. Now that the first paid jobs have settled, I'd like to see what they've done to your desk: what moved forward, and what got set aside to make room for them.\n\nThe paid jobs roughly cover the bills, and there's no game of yours to sell yet. Where would you look first: the money in and out, or where the days went?",
+        "choices": [
+          {
+            "id": "receipts",
+            "label": "Start with the money",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with what came in and what went out as the paid jobs settled."
+          },
+          {
+            "id": "schedule",
+            "label": "Start with where time went",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with how the days were spent, job by job."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You put Nell off for now. The paid jobs' entries stay in the ledger."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 8,
+          "reason": "body is 496 characters (wants 120-360)."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-08."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 8,
+          "reason": "Warm and observant, and it asks what the jobs did to the desk: \"what moved forward, and what got set aside to make room for them.\" It's a bit generic and could come from any columnist. It doesn't tie to Alex's radio work or the garage desk."
+        },
+        "fits_the_moment": {
+          "score": 7,
+          "reason": "\"about two months in Steve's garage\" and \"the first paid jobs have settled\" fit the 1972-01-08 date. But \"the first paid jobs\" suggests paid work is only now beginning, when Alex has done it since November. \"Now that\" also treats January as the start of paid work. \"No game of yours to sell yet\" is accurate."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff says \"Your reply is remembered. It doesn't assign work or change money or skills,\" which matches the wiring that only writes a value. The outcome copy promises nothing extra. One small point: \"The paid jobs' entries stay in the ledger\" in the later choice hints at ledger behaviour the choice doesn't cause."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Plain, dry and free of hype, with short sentences. \"the thing I notice is that the ones I admire could always say where their month went\" is a long, slightly abstract sentence. The line about the smaller studios is a little editorial for a personal letter to a one-person garage studio."
+        }
+      },
+      "total": 90,
+      "fixing": [
+        "fits_the_moment"
+      ]
+    },
+    {
+      "round": 4,
+      "role": "refiner",
+      "letter": {
+        "headline": "Two Months in the Garage",
+        "body": "Alex, it's been about two months in Steve's garage. I keep writing about the smaller studios, and the thing I notice is that the ones I admire could always say where their month went. Since the paid jobs have been part of your work for a while now, I'd like to see what they've done to your desk: what moved forward, and what got set aside to make room for them.\n\nThe paid jobs roughly cover the bills, and there's no game of yours to sell yet. Where would you look first: the money in and out, or where the days went?",
+        "choices": [
+          {
+            "id": "receipts",
+            "label": "Start with the money",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with what came in and what went out as the paid jobs settled."
+          },
+          {
+            "id": "schedule",
+            "label": "Start with where time went",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with how the days were spent, job by job."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You put Nell off for now. The paid jobs' entries stay in the ledger."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 8,
+          "reason": "body is 518 characters (wants 120-360)."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-08."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 8,
+          "reason": "Warm and observant, and it asks how the jobs changed the desk ('what they've done to your desk: what moved forward, and what got set aside'), which is Nell's brief. 'I keep writing about the smaller studios' fits a correspondent, but 'the ones I admire could always say where their month went' is a little general."
+        },
+        "fits_the_moment": {
+          "score": 7,
+          "reason": "It correctly says 'about two months in Steve's garage' and avoids 'first week'. But 'Since the paid jobs have been part of your work for a while now' is vague and slightly stiff, and 'what got set aside to make room for them' implies a game was being built, when no platform could be bought before 1972-01-01 and paid jobs were the only work."
+        },
+        "choices_honest": {
+          "score": 8,
+          "reason": "Each tradeoff says 'Your reply is remembered. It doesn't assign work or change money or skills,' which matches a write-only value. The 'later' outcome, 'The paid jobs' entries stay in the ledger,' is true but suggests a ledger effect the choice doesn't cause. The 'receipts' and 'schedule' outcomes ('You tell Nell you'd start with...') are honest."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Plain, dry and personal, with no hype or slang. 'Since the paid jobs have been part of your work for a while now' is wordy, and the long opening sentence about 'the ones I admire' is looser than the short-sentence house style."
+        }
+      },
+      "total": 90,
+      "fixing": [
+        "fits_the_moment"
+      ]
+    }
+  ],
+  "result": {
+    "id": "first_ledger",
+    "kind": "original_story",
+    "headline": "Two Months in the Garage",
+    "body": "Alex, it's been about two months in Steve's garage. I keep writing about the smaller studios, and the thing I notice is that the ones I admire could always say where their month went. Now that the first paid jobs have settled, I'd like to see what they've done to your desk: what moved forward, and what got set aside to make room for them.\n\nThe paid jobs roughly cover the bills, and there's no game of yours to sell yet. Where would you look first: the money in and out, or where the days went?",
+    "speaker_id": "npc_nell_hart",
+    "trigger": {
+      "type": "first_week_settled",
+      "not_before": "1972-01-08",
+      "once": true,
+      "late_load": "archive_without_interrupt",
+      "conditions": [
+        "week_1_settlement_record_exists"
+      ]
+    },
+    "choices": [
+      {
+        "id": "receipts",
+        "label": "Start with the money",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_ledger",
+          "value": "receipts"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Nell you'd start with what came in and what went out as the paid jobs settled."
+      },
+      {
+        "id": "schedule",
+        "label": "Start with where time went",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_ledger",
+          "value": "schedule"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Nell you'd start with how the days were spent, job by job."
+      },
+      {
+        "id": "later",
+        "label": "Ask me again later",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.first_ledger",
+          "value": "later"
+        },
+        "proposal": null,
+        "outcome_copy": "You put Nell off for now. The paid jobs' entries stay in the ledger."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.first_ledger",
+    "content_status": "authored_not_installed"
+  }
+}
