@@ -1,0 +1,138 @@
+{
+  "scene": "first_ledger",
+  "accepted": true,
+  "before": 80,
+  "final": 91,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "Two months in the garage",
+        "body": "You've had the garage since November, so I'd like to hear how the first accounts look. What has the radio and odd-job work paid, and what has the desk cost you?\n\nIf the game isn't ready to sell yet, that's part of the story too.",
+        "choices": [
+          {
+            "id": "receipts",
+            "label": "I'd start with the figures",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd begin with what the studio has earned and spent."
+          },
+          {
+            "id": "schedule",
+            "label": "I'd look at where the time went",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd begin with how the days were spent at the desk."
+          },
+          {
+            "id": "later",
+            "label": "I'll get back to you",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You leave the talk for later. The ledger keeps its entries meanwhile."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-08."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "Warm and curious, and it asks about the desk (\"what has the desk cost you?\"), which fits Nell's brief. But it is fairly generic and could come from any correspondent. There is no distinctive Courier phrasing and no headline tie-in, so it falls just short of 8."
+        },
+        "fits_the_moment": {
+          "score": 8,
+          "reason": "\"Since November\", \"two months\" and the garage all fit the date, and \"radio and odd-job work\" matches the paid jobs. \"If the game isn't ready to sell yet\" is true, since no game has been released. Nothing contradicts the player's situation."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Every tradeoff says the reply is remembered and doesn't assign work or change money or skills, which matches the wiring that only writes a value. The outcome copy promises nothing beyond that, and \"The ledger keeps its entries meanwhile\" is harmless."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Plain, short and warm, with no hype, slang or marketing language. It is modest and brief, with little that is memorable or dry, but brevity is not a fault."
+        }
+      },
+      "total": 91,
+      "fixing": []
+    }
+  ],
+  "result": {
+    "id": "first_ledger",
+    "kind": "original_story",
+    "headline": "Two months in the garage",
+    "body": "You've had the garage since November, so I'd like to hear how the first accounts look. What has the radio and odd-job work paid, and what has the desk cost you?\n\nIf the game isn't ready to sell yet, that's part of the story too.",
+    "speaker_id": "npc_nell_hart",
+    "trigger": {
+      "type": "first_week_settled",
+      "not_before": "1972-01-08",
+      "once": true,
+      "late_load": "archive_without_interrupt",
+      "conditions": [
+        "week_1_settlement_record_exists"
+      ]
+    },
+    "choices": [
+      {
+        "id": "receipts",
+        "label": "I'd start with the figures",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_ledger",
+          "value": "receipts"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Nell you'd begin with what the studio has earned and spent."
+      },
+      {
+        "id": "schedule",
+        "label": "I'd look at where the time went",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_ledger",
+          "value": "schedule"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Nell you'd begin with how the days were spent at the desk."
+      },
+      {
+        "id": "later",
+        "label": "I'll get back to you",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.first_ledger",
+          "value": "later"
+        },
+        "proposal": null,
+        "outcome_copy": "You leave the talk for later. The ledger keeps its entries meanwhile."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.first_ledger",
+    "content_status": "authored_not_installed"
+  }
+}

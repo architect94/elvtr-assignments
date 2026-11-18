@@ -1,0 +1,143 @@
+{
+  "scene": "first_contract",
+  "accepted": true,
+  "before": 87,
+  "final": 92,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "Room for a cabinet, and a job",
+        "body": "Mara Bell, Lantern Venue Cooperative. I've got room for a cabinet. Can someone walking in off the street work out how to play it?\n\nUntil you have one, there's paid work on the board. It takes your hours, so look before you say yes.",
+        "choices": [
+          {
+            "id": "contract",
+            "label": "Show me the paid work",
+            "tradeoff": "You look over the jobs on offer. Taking one later uses your working time and pays what it says.",
+            "outcome_copy": "You say you'll look at the jobs on the board before taking any."
+          },
+          {
+            "id": "own_game",
+            "label": "I'll make my own game",
+            "tradeoff": "Your answer is remembered. No work is given out, and your money and skills stay as they are.",
+            "outcome_copy": "You tell Mara you'd rather spend your time on your own game."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your answer is remembered. No work is given out, and your money and skills stay as they are.",
+            "outcome_copy": "You tell Mara you'll think it over and haven't agreed to any job."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-05."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 8,
+          "reason": "The short practical question ('Can someone walking in off the street work out how to play it?') matches Mara's first-ten-seconds concern, and nothing contradicts her voice. Dry humor is light, so it isn't a 10."
+        },
+        "fits_the_moment": {
+          "score": 8,
+          "reason": "Nothing contradicts the situation: paid work is treated as existing, not as a new idea, and no game is claimed to exist. 'Until you have one' fits the platform becoming available on 1972-01-01. The letter leaves some things unsaid, which is allowed."
+        },
+        "choices_honest": {
+          "score": 8,
+          "reason": "The 'contract' choice is described as looking over jobs and the 'own_game' and 'later' choices are described as remembered answers that give no work and change no money or skills. The wiring opens a quote, which 'Show me the paid work' and 'pays what it says' fit loosely. 'Taking one later uses your working time and pays what it says' is a mild stretch, but it is conditional on a later step and promises nothing beyond the quote."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "The letter is plain, short and free of hype, slang and marketing. It is modest and brief, with no especially memorable line, so it stays at 8."
+        }
+      },
+      "total": 92,
+      "fixing": []
+    }
+  ],
+  "result": {
+    "id": "first_contract",
+    "kind": "original_story",
+    "headline": "Room for a cabinet, and a job",
+    "body": "Mara Bell, Lantern Venue Cooperative. I've got room for a cabinet. Can someone walking in off the street work out how to play it?\n\nUntil you have one, there's paid work on the board. It takes your hours, so look before you say yes.",
+    "speaker_id": "npc_mara_bell",
+    "trigger": {
+      "type": "campaign_day",
+      "not_before": "1972-01-05",
+      "once": true,
+      "late_load": "archive_without_interrupt"
+    },
+    "choices": [
+      {
+        "id": "contract",
+        "label": "Show me the paid work",
+        "tradeoff": "You look over the jobs on offer. Taking one later uses your working time and pays what it says.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "contract"
+        },
+        "proposal": {
+          "type": "quote_freelance_contract",
+          "status": "requires_runtime_adapter",
+          "commitment": "quoted_then_confirmed",
+          "guards": [
+            "available_worker_time",
+            "offer_still_available"
+          ]
+        },
+        "outcome_copy": "You say you'll look at the jobs on the board before taking any."
+      },
+      {
+        "id": "own_game",
+        "label": "I'll make my own game",
+        "tradeoff": "Your answer is remembered. No work is given out, and your money and skills stay as they are.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "own_game"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Mara you'd rather spend your time on your own game."
+      },
+      {
+        "id": "later",
+        "label": "Ask me again later",
+        "tradeoff": "Your answer is remembered. No work is given out, and your money and skills stay as they are.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "later"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Mara you'll think it over and haven't agreed to any job."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.first_contract",
+    "content_status": "authored_not_installed"
+  }
+}

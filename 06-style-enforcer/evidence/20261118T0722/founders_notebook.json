@@ -1,0 +1,136 @@
+{
+  "scene": "founders_notebook",
+  "accepted": true,
+  "kept": true,
+  "before": 90,
+  "final": 90,
+  "rounds": [
+    {
+      "round": 0,
+      "role": "current",
+      "letter": {
+        "headline": "A question from Nell",
+        "body": "I'm writing about the small studios getting started around here. I'd like to hear about yours.\n\nWhat sort of games do you want to make? It's all right if you haven't worked it out yet. I'm interested in what you'd like to try.",
+        "choices": [
+          {
+            "id": "readable",
+            "label": "Games people can pick up easily",
+            "tradeoff": "Tell Nell that clear controls and an easy first try matter to you.",
+            "outcome_copy": "Your reply describes games that a newcomer can understand without much help."
+          },
+          {
+            "id": "inventive",
+            "label": "Games with unusual ideas",
+            "tradeoff": "Tell Nell that you want room to experiment, even when an idea takes several tries.",
+            "outcome_copy": "You tell Nell you'd like to try ideas that might surprise people."
+          },
+          {
+            "id": "storyful",
+            "label": "Games with characters and stories",
+            "tradeoff": "Tell Nell that characters and small stories matter to the games you want to make.",
+            "outcome_copy": "You tell Nell you'd like people to remember the characters as well as the game."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-01."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "The warmth and curiosity come through in \"I'd like to hear about yours\" and \"It's all right if you haven't worked it out yet.\" It never asks how a headline changes the work on this desk, and the letter has no headline to react to. That leaves it a little generic for a correspondent."
+        },
+        "fits_the_moment": {
+          "score": 8,
+          "reason": "Nothing contradicts the situation. A small studio that is two months old and has not shipped a game can reasonably be asked what it wants to make. The letter doesn't say anything false about the timeline, the platform or the paid jobs."
+        },
+        "choices_honest": {
+          "score": 8,
+          "reason": "Each choice only describes telling Nell something, which matches the remembered-value wiring. Nothing promises money, skills or work. \"Even when an idea takes several tries\" is framing, not a promise."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "The letter is plain, short and warm, with no hype, slang or marketing language. It is modest and has no line a reader would remember, but brevity is not a fault."
+        }
+      },
+      "total": 90,
+      "fixing": []
+    }
+  ],
+  "result": {
+    "id": "founders_notebook",
+    "kind": "original_story",
+    "headline": "A question from Nell",
+    "body": "I'm writing about the small studios getting started around here. I'd like to hear about yours.\n\nWhat sort of games do you want to make? It's all right if you haven't worked it out yet. I'm interested in what you'd like to try.",
+    "speaker_id": "npc_nell_hart",
+    "trigger": {
+      "type": "campaign_day",
+      "not_before": "1972-01-01",
+      "once": true,
+      "late_load": "archive_without_interrupt"
+    },
+    "choices": [
+      {
+        "id": "readable",
+        "label": "Games people can pick up easily",
+        "tradeoff": "Tell Nell that clear controls and an easy first try matter to you.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.founders_notebook",
+          "value": "readable"
+        },
+        "proposal": null,
+        "outcome_copy": "Your reply describes games that a newcomer can understand without much help."
+      },
+      {
+        "id": "inventive",
+        "label": "Games with unusual ideas",
+        "tradeoff": "Tell Nell that you want room to experiment, even when an idea takes several tries.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.founders_notebook",
+          "value": "inventive"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Nell you'd like to try ideas that might surprise people."
+      },
+      {
+        "id": "storyful",
+        "label": "Games with characters and stories",
+        "tradeoff": "Tell Nell that characters and small stories matter to the games you want to make.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.founders_notebook",
+          "value": "storyful"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Nell you'd like people to remember the characters as well as the game."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.founders_notebook",
+    "content_status": "authored_not_installed"
+  }
+}
