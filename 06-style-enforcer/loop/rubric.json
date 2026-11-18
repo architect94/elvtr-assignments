@@ -1,9 +1,9 @@
 {
  "version": 1,
- "about": "The Evaluator's rubric for Evolution of Gaming story letters. Every rule is scored 0-10 with a reason; the total is the weighted average out of 100. Rules marked code are scored by code against the game's own data; rules marked model are scored by the model. Zach owns this file: edit weights, wording and the threshold. Model rules carry anchors: what a 10, an 8 and a 5 look like, so the Evaluator grades against a standard rather than hunting for one more fault.",
+ "about": "The Evaluator's rubric for Evolution of Gaming story letters. Every rule is scored 0-10 with a reason; the total is the weighted average out of 100. Rules marked code are scored by code against the game's own data; rules marked model are scored by the model. Zach owns this file: edit weights, wording and the threshold. Model rules carry anchors: what a 10, an 8 and a 5 look like, so the Evaluator grades against a standard rather than hunting for one more fault. fix_below is 7 by Zach's call (17 Nov 2026, decision 2026-11-18): a 7 is a small quibble, a 5 is something a player would notice.",
  "threshold": 85,
  "max_rounds": 4,
- "fix_below": 8,
+ "fix_below": 7,
  "rules": [
   {
    "id": "structure_locked",
