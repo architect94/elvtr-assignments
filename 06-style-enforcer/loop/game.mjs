@@ -65,6 +65,18 @@ export function apply(scene, edit) {
 }
 
 // What the player has lived through by this scene's date, stated from game data.
+/// When the letter arrives, in words the writer can use. The trigger's internal name is kept out of the brief: the
+/// first live run read "first_week_settled" as "the first week" and marked every honest letter down for it.
+export function arrival(scene) {
+  const t = scene.trigger;
+  const when = {
+    campaign_day: `It arrives on ${t.not_before}, a fixed day.`,
+    first_week_settled: `It arrives on or after ${t.not_before}, once the studio's first settled accounts exist. The studio has been open since 1 November by then, so this is not its first week; do not call it one.`,
+    first_actual_release: `It arrives on the day the player's first game is actually released, whenever that is: the date, the game's name and how long it took are not known when the letter is written, so it must not name or assume them. By then the founder has done months of paid jobs, bought a platform and made a game in the garage.`,
+  }[t.type] || `It arrives on or after ${t.not_before}.`;
+  return `When this letter arrives: ${when}`;
+}
+
 export function moment(game, scene) {
   const date = scene.trigger.not_before;
   const jobs = game.briefs.filter((b) => b.introduced_on <= date).map((b) => `${b.title} (from ${b.introduced_on})`);
@@ -72,7 +84,7 @@ export function moment(game, scene) {
     `The studio opened on ${game.openingDate} in uncle ${game.founder.supporter.name.split(" ")[0]}'s garage. The founder is Alex Rivera; his strength is ${game.founder.strength.label}. His opening, as the game shows it: "${game.founder.opening.body.replace(/\{cash\}/g, "his savings")}"`,
     `No game platform could be bought until ${game.platformDate}, so until then the founder earned money with paid jobs. Jobs open on or before ${date}: ${jobs.join("; ")}.`,
     `Studio bills are paid every day; paid jobs roughly cover them. A first game needs its setup charge plus the bills while it is made.`,
-    `This letter's trigger: ${JSON.stringify(scene.trigger)}.`,
+    arrival(scene),
   ];
   return lines.join("\n");
 }

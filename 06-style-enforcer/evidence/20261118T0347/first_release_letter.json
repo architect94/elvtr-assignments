@@ -1,0 +1,370 @@
+{
+  "scene": "first_release_letter",
+  "accepted": false,
+  "before": 83,
+  "final": 85,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "A note from Juniper Circuit",
+        "body": "Heard your first game is out. Well done, Alex!\n\nOurs keeps us busy too. Things that look simple on paper fight back once you build them. What caught you off guard?",
+        "choices": [
+          {
+            "id": "scope",
+            "label": "Fitting the work to our time",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You write back about finding a size for the game that the time allowed."
+          },
+          {
+            "id": "players",
+            "label": "Seeing it through the players' eyes",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You write back about what you learned from watching people play it."
+          },
+          {
+            "id": "reflect",
+            "label": "Still thinking it over",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You say you'd like a little time to think it over before you answer."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-01."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 4,
+          "reason": "Eli is meant to be a friendly rival who remembers your decisions, but the letter is generic: \"Ours keeps us busy too\" and \"Things that look simple on paper fight back\" mention no earlier decision and no Juniper Circuit game. It also has no sense of Eli as a person."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "The release trigger fits \"Heard your first game is out\", and nothing says the paid work was a new idea. It is vague about the garage, the radio-tinkering background and the paid jobs that came before, so it could be sent to any studio. \"Well done, Alex!\" also sounds more like a standard congratulation than a note to a garage founder."
+        },
+        "choices_honest": {
+          "score": 8,
+          "reason": "Each tradeoff, \"Your reply is remembered. It doesn't assign work or change money or skills,\" matches the wiring, which only writes a remembered value. The outcome copy stays within that. The three tradeoffs are identical, and \"Still thinking it over\" doesn't answer the question \"What caught you off guard?\" very well, though that is a small issue."
+        },
+        "house_tone": {
+          "score": 6,
+          "reason": "The sentences are short, plain and free of marketing language. The exclamation mark in \"Well done, Alex!\" goes against the no-exclamation rule. The letter is also not very personal or specific to a one-person garage studio, so it reads a bit generic rather than dry and warm."
+        }
+      },
+      "total": 83,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "house_tone"
+      ]
+    },
+    {
+      "round": 2,
+      "role": "refiner",
+      "letter": {
+        "headline": "A note from Juniper Circuit",
+        "body": "Heard your first game is out. Two months of paid jobs in Steve's garage, then a game. Not bad for a radio man, Alex.\n\nOurs is keeping us busy. I won't say it's been easy. What caught you off guard?",
+        "choices": [
+          {
+            "id": "scope",
+            "label": "Fitting the work to our time",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You write back about finding a size for the game that the time allowed."
+          },
+          {
+            "id": "players",
+            "label": "Seeing it through the players' eyes",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You write back about what you learned from watching people play it."
+          },
+          {
+            "id": "reflect",
+            "label": "Still thinking it over",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You say you'd like a little time to think it over before you answer."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-01."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 5,
+          "reason": "\"Friendly competition\" is present in \"Not bad for a radio man, Alex\" and the peer-studio line \"Ours is keeping us busy\", but nothing shows Eli remembering Alex's decisions or having their own struggle beyond the vague \"I won't say it's been easy\"."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "\"Two months of paid jobs in Steve's garage, then a game\" fits the 1 Nov to 1 Jan timeline and treats paid work as the normal start. But \"Heard your first game is out\" and \"What caught you off guard?\" assume Alex was surprised, and the letter never names which game or what it took to get it out."
+        },
+        "choices_honest": {
+          "score": 8,
+          "reason": "Every tradeoff says \"Your reply is remembered. It doesn't assign work or change money or skills,\" which matches the wiring that only writes a value. The outcome copy stays within that, though \"what you learned from watching people play it\" implies a playtest that the game may not have recorded."
+        },
+        "house_tone": {
+          "score": 7,
+          "reason": "The sentences are short, plain and dry, with no hype: \"Not bad for a radio man, Alex.\" The letter is thin and generic, though. \"Ours is keeping us busy\" and \"I won't say it's been easy\" say nothing specific about Juniper Circuit, and the choice labels are a bit abstract (\"Fitting the work to our time\")."
+        }
+      },
+      "total": 85,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "house_tone"
+      ]
+    },
+    {
+      "round": 3,
+      "role": "refiner",
+      "letter": {
+        "headline": "A note from Juniper Circuit",
+        "body": "Alex, I heard your game is out. You left the library, took paid jobs in Steve's garage to cover the bills, then paid the setup charge and made it. Good going for a radio man.\n\nOurs is still on the bench, and the bills don't wait for us either. What was hardest to get right?",
+        "choices": [
+          {
+            "id": "scope",
+            "label": "Making it fit the time we had",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You write back about finding a size for the game that the time allowed."
+          },
+          {
+            "id": "players",
+            "label": "Watching how people played it",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You write back about what you learned from watching people play it."
+          },
+          {
+            "id": "reflect",
+            "label": "Not sure yet, still thinking",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You say you'd like a little time to think it over before you answer."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-01."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 5,
+          "reason": "\"Good going for a radio man\" is friendly and remembers Alex's decisions, which fits Eli. But there's no sense of friendly competition beyond \"the bills don't wait for us either\". The letter doesn't show Eli succeeding or struggling on their own terms, and \"Ours is still on the bench\" is vague."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "The trigger is the first release, and the letter recaps the jobs, the setup charge and the making of the game correctly. But \"took paid jobs in Steve's garage to cover the bills\" is a flat summary, and \"I heard your game is out\" doesn't say when or what it was. The recap reads like a game log, not something a peer would write. Eli saying \"the bills don't wait for us either\" is fine for the period."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff says \"Your reply is remembered. It doesn't assign work or change money or skills,\" which matches the wiring that only writes a value. The outcome copy describes only the reply. The one weakness is that the three tradeoffs are identical and the labels carry all the difference."
+        },
+        "house_tone": {
+          "score": 7,
+          "reason": "Short, plain sentences, no hype and no slang. \"Good going for a radio man\" is warm and a little dry. The recap sentence \"You left the library, took paid jobs in Steve's garage to cover the bills, then paid the setup charge and made it\" is a bit mechanical and reads like the game's own bookkeeping, not a personal note."
+        }
+      },
+      "total": 85,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "house_tone"
+      ]
+    },
+    {
+      "round": 4,
+      "role": "refiner",
+      "letter": {
+        "headline": "A note from Juniper Circuit",
+        "body": "Alex, your game is out, so now I have to keep up. You quit the library, took paid jobs in Steve's garage, paid the setup charge and made it anyway. Good going for a radio man.\n\nOurs is keeping us busy, and the bills don't wait for us either. What was hardest to get right?",
+        "choices": [
+          {
+            "id": "scope",
+            "label": "Making it fit the time we had",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You write back about finding a size for the game that the time allowed."
+          },
+          {
+            "id": "players",
+            "label": "Watching how people played it",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You write back about what you learned from watching people play it."
+          },
+          {
+            "id": "reflect",
+            "label": "Not sure yet, still thinking",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You say you'd like a little time to think it over before you answer."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-01."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 5,
+          "reason": "The cast voice is friendly competition and remembering decisions; \"so now I have to keep up\" and \"Good going for a radio man\" give the rivalry and recall of Alex's choices. But \"Ours is keeping us busy\" is generic, and Eli says nothing about their own successes or struggles, which the voice calls for."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "The trigger is the first release, and the letter recalls \"quit the library, took paid jobs in Steve's garage, paid the setup charge\". That matches the player's history and doesn't treat paid work as new. But \"Alex, your game is out\" assumes Eli knows Alex's game and that it is the first. \"Radio man\" fits, but nothing marks the 1972 moment, and Eli's own claim that \"Ours is keeping us busy\" is vague."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff says \"Your reply is remembered. It doesn't assign work or change money or skills,\" which matches a wiring that only writes a remembered value. The outcome copy only describes writing back or saying you'd like time. A small nit is that \"remembered\" doesn't say by whom or where it comes back."
+        },
+        "house_tone": {
+          "score": 7,
+          "reason": "Short, plain sentences with no exclamation marks, hype or slang, and \"Good going for a radio man\" is dry and warm. The \"Ours is keeping us busy, and the bills don't wait for us either\" line is a little flat and generic. For a personal letter, the sign-off and the specific detail about Eli's own studio are thin."
+        }
+      },
+      "total": 85,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "house_tone"
+      ]
+    }
+  ],
+  "result": {
+    "id": "first_release_letter",
+    "kind": "original_story",
+    "headline": "A note from Juniper Circuit",
+    "body": "Heard your first game is out. Two months of paid jobs in Steve's garage, then a game. Not bad for a radio man, Alex.\n\nOurs is keeping us busy. I won't say it's been easy. What caught you off guard?",
+    "speaker_id": "npc_eli_torres",
+    "trigger": {
+      "type": "first_actual_release",
+      "not_before": "1972-01-01",
+      "once": true,
+      "late_load": "archive_without_interrupt",
+      "conditions": [
+        "actual_release_count_gte_1"
+      ]
+    },
+    "choices": [
+      {
+        "id": "scope",
+        "label": "Fitting the work to our time",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_release_letter",
+          "value": "scope"
+        },
+        "proposal": null,
+        "outcome_copy": "You write back about finding a size for the game that the time allowed."
+      },
+      {
+        "id": "players",
+        "label": "Seeing it through the players' eyes",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_release_letter",
+          "value": "players"
+        },
+        "proposal": null,
+        "outcome_copy": "You write back about what you learned from watching people play it."
+      },
+      {
+        "id": "reflect",
+        "label": "Still thinking it over",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.first_release_letter",
+          "value": "reflect"
+        },
+        "proposal": null,
+        "outcome_copy": "You say you'd like a little time to think it over before you answer."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.first_release_letter",
+    "content_status": "authored_not_installed"
+  }
+}

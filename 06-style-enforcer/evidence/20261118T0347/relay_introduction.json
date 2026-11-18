@@ -1,0 +1,362 @@
+{
+  "scene": "relay_introduction",
+  "accepted": true,
+  "before": 88,
+  "final": 93,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "Mara has room for a cabinet",
+        "body": "I've got room for a cabinet at Lantern. Can someone walking in off the street work out how to play it?\n\nWhen you've got a game ready, I'll watch. I can see how newcomers find the controls, or who comes back for a second go. Which would you like?",
+        "choices": [
+          {
+            "id": "readability",
+            "label": "Watch the first-time players",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You've asked Lantern to watch how first-time players get started."
+          },
+          {
+            "id": "replay",
+            "label": "Watch the repeat players",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You've asked Lantern to watch who comes back for another round."
+          },
+          {
+            "id": "later",
+            "label": "I'll be in touch when it's ready",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You let Lantern know you'll be in touch when there's a game to try."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-03."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 8,
+          "reason": "\"Can someone walking in off the street work out how to play it?\" is a short practical question that matches Mara's focus on the first ten seconds, and \"I'll watch\" is plain. The dry humor is missing, so it is competent but a little flat."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "\"When you've got a game ready\" fits a studio with no release yet. But \"I've got room for a cabinet at Lantern\" arrives with no link to the paid venue and cabinet jobs the founder has done, and it never mentions that platforms only opened on 1 January. A founder two months in would expect that link, and Lantern is not introduced."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Every tradeoff says \"Your reply is remembered. It doesn't assign work or change money or skills,\" which is what a remembered-value write does. The outcomes \"You've asked Lantern to watch...\" and \"You let Lantern know...\" slightly imply Lantern acts on the reply, but they promise no money, skills or work."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Sentences are short, warm and plain, with no hype or slang. \"I can see how newcomers find the controls, or who comes back for a second go\" is specific. The tone is a little generic and has few details from the garage or the one-person studio."
+        }
+      },
+      "total": 90,
+      "fixing": [
+        "fits_the_moment"
+      ]
+    },
+    {
+      "round": 2,
+      "role": "refiner",
+      "letter": {
+        "headline": "Mara has room for a cabinet",
+        "body": "You've done a few jobs for venues like mine, and now platforms are open since 1 January. I've got room for a cabinet at Lantern. Can someone walking in off the street work out how to play it?\n\nWhen you've got a game ready, I'll watch. Which would you like me to watch?",
+        "choices": [
+          {
+            "id": "readability",
+            "label": "Watch the first-time players",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You've asked Lantern to watch how first-time players get started."
+          },
+          {
+            "id": "replay",
+            "label": "Watch the repeat players",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You've asked Lantern to watch who comes back for another round."
+          },
+          {
+            "id": "later",
+            "label": "I'll be in touch when it's ready",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You let Lantern know you'll be in touch when there's a game to try."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-03."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 6,
+          "reason": "Short practical questions fit (\"Can someone walking in off the street work out how to play it?\"), and the first-ten-seconds concern comes through. But there's almost no dry humor, and \"Which would you like me to watch?\" is generic. The voice is thin rather than wrong."
+        },
+        "fits_the_moment": {
+          "score": 5,
+          "reason": "\"now platforms are open since 1 January\" is clumsy, and \"You've done a few jobs for venues like mine\" is vague about which jobs. It never names the player's own work, such as the venue controls jobs. \"When you've got a game ready\" is right because no game exists yet. But the offer of a cabinet reads as if the player already has something to place, and the letter doesn't acknowledge the two months of paid work."
+        },
+        "choices_honest": {
+          "score": 8,
+          "reason": "Every tradeoff says \"Your reply is remembered. It doesn't assign work or change money or skills,\" which matches the wiring. The outcomes are mild, and \"You've asked Lantern to watch\" is a slight stretch, since the game only records a value. The body's \"I'll watch\" promises something the game doesn't do, but it is soft."
+        },
+        "house_tone": {
+          "score": 7,
+          "reason": "Short, plain sentences with no hype or slang. \"now platforms are open since 1 January\" is awkward grammar and breaks the warm, personal feel. The letter is also a little generic for a one-person garage studio, with no garage, radio or specific detail."
+        }
+      },
+      "total": 85,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "house_tone"
+      ]
+    },
+    {
+      "round": 3,
+      "role": "refiner",
+      "letter": {
+        "headline": "Mara has room for a cabinet",
+        "body": "Two months of fixing radios and venue controls for the likes of me, and now the shelves are open since New Year's Day. I've got a spot by the door at Lantern. Can someone walking in off the street work out your game in ten seconds?\n\nNo game yet, I know. The garage is still a workshop. What should I watch first when there is one?",
+        "choices": [
+          {
+            "id": "readability",
+            "label": "Watch the first-time players",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You've asked Lantern to watch how first-time players get started."
+          },
+          {
+            "id": "replay",
+            "label": "Watch the repeat players",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You've asked Lantern to watch who comes back for another round."
+          },
+          {
+            "id": "later",
+            "label": "I'll be in touch when it's ready",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You let Lantern know you'll be in touch when there's a game to try."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-03."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 6,
+          "reason": "The short practical question \"Can someone walking in off the street work out your game in ten seconds?\" fits Mara's concern with the first ten seconds. The dry humor is thin, though. \"for the likes of me\" and \"now the shelves are open since New Year's Day\" read stiff and don't sound like her."
+        },
+        "fits_the_moment": {
+          "score": 5,
+          "reason": "\"Two months of fixing radios and venue controls\" matches the paid-jobs period. But \"venue controls\" jobs only open on 1972-01-01, so the claim that Alex fixed them for two months is wrong. \"The garage is still a workshop\" works. \"now the shelves are open since New Year's Day\" is confusing, since the player didn't have shelves or a platform to sell on until then, and it is also awkwardly worded."
+        },
+        "choices_honest": {
+          "score": 7,
+          "reason": "Each tradeoff, \"Your reply is remembered. It doesn't assign work or change money or skills,\" matches the wiring, which only writes a remembered value. The outcome copy is mostly fine. \"You've asked Lantern to watch...\" implies Lantern will act on the request, which the game doesn't do, and 'readability' and 'replay' differ only in what is remembered."
+        },
+        "house_tone": {
+          "score": 7,
+          "reason": "The letter is short, warm and plain, with no hype or slang. It loses some points for the clumsy \"for the likes of me\" and \"now the shelves are open since New Year's Day.\" It also reads a bit generic for a one-person garage studio, because it never mentions the garage setting or Steve's computer concretely."
+        }
+      },
+      "total": 84,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "choices_honest",
+        "house_tone"
+      ]
+    },
+    {
+      "round": 4,
+      "role": "refiner",
+      "letter": {
+        "headline": "Mara has room for a cabinet",
+        "body": "Alex, I've got room for a cabinet by the door at Lantern. Can someone walk in off the street and work out how to play it in ten seconds? I'd like to know before I clear the space.\n\nYou don't have a game yet. I'm told the garage is still a workshop. What should I watch first when there is one?",
+        "choices": [
+          {
+            "id": "readability",
+            "label": "Watch the first-time players",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You told Mara you'd like to know how first-time players get started."
+          },
+          {
+            "id": "replay",
+            "label": "Watch the repeat players",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You told Mara you'd like to know who comes back for another round."
+          },
+          {
+            "id": "later",
+            "label": "I'll be in touch when it's ready",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You told Mara you'll be in touch when there's a game to try."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-03."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 8,
+          "reason": "\"Can someone walk in off the street and work out how to play it in ten seconds?\" matches Mara's short practical questions and her care about the first ten seconds, and \"I'm told the garage is still a workshop\" is dry. It's a little thin on humor overall, and \"What should I watch first when there is one?\" is a bit generic."
+        },
+        "fits_the_moment": {
+          "score": 8,
+          "reason": "\"You don't have a game yet\" is correct for 3 January 1972, and the garage workshop line fits. \"I'm told the garage is still a workshop\" is a small stretch, since the founder has spent two months doing paid jobs, including cabinet work from 1 January. The letter never mentions that work, so a cabinet by the door doesn't tie into what the player has lived through."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff, \"Your reply is remembered. It doesn't assign work or change money or skills,\" matches the wiring, which only writes a remembered value. The outcome copy promises nothing beyond what was said. One small issue: \"I'll be in touch when it's ready\" is a statement of intent, which is fine, but 'readability' and 'replay' labels are framed as what to watch, so the stored value is only a preference."
+        },
+        "house_tone": {
+          "score": 9,
+          "reason": "Short, plain sentences with no hype, slang or marketing language, and it reads as a personal note to a one-person studio. \"I'd like to know before I clear the space\" is warm and specific. The only weakness is that the body is brief and has little garage-specific texture."
+        }
+      },
+      "total": 93,
+      "fixing": []
+    }
+  ],
+  "result": {
+    "id": "relay_introduction",
+    "kind": "original_story",
+    "headline": "Mara has room for a cabinet",
+    "body": "Alex, I've got room for a cabinet by the door at Lantern. Can someone walk in off the street and work out how to play it in ten seconds? I'd like to know before I clear the space.\n\nYou don't have a game yet. I'm told the garage is still a workshop. What should I watch first when there is one?",
+    "speaker_id": "npc_mara_bell",
+    "trigger": {
+      "type": "campaign_day",
+      "not_before": "1972-01-03",
+      "once": true,
+      "late_load": "archive_without_interrupt"
+    },
+    "choices": [
+      {
+        "id": "readability",
+        "label": "Watch the first-time players",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.relay_introduction",
+          "value": "readability"
+        },
+        "proposal": null,
+        "outcome_copy": "You told Mara you'd like to know how first-time players get started."
+      },
+      {
+        "id": "replay",
+        "label": "Watch the repeat players",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.relay_introduction",
+          "value": "replay"
+        },
+        "proposal": null,
+        "outcome_copy": "You told Mara you'd like to know who comes back for another round."
+      },
+      {
+        "id": "later",
+        "label": "I'll be in touch when it's ready",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.relay_introduction",
+          "value": "later"
+        },
+        "proposal": null,
+        "outcome_copy": "You told Mara you'll be in touch when there's a game to try."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.relay_introduction",
+    "content_status": "authored_not_installed"
+  }
+}

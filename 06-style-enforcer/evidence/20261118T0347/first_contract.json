@@ -1,0 +1,373 @@
+{
+  "scene": "first_contract",
+  "accepted": false,
+  "before": 74,
+  "final": 88,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "Cabinet room, and a little pay",
+        "body": "Mara Bell here, Lantern Venue Cooperative. I've got room for a cabinet. Can someone walking in off the street work out how to play it?\n\nThere's also paid work: fixing venue controls and cabinets. Look at the jobs first. They'd take time from your own game.",
+        "choices": [
+          {
+            "id": "contract",
+            "label": "Show me the jobs",
+            "tradeoff": "Opens the list of paid jobs. Taking one later uses your working time and pays what the job says.",
+            "outcome_copy": "You ask to see the paid jobs before you decide on any of them."
+          },
+          {
+            "id": "own_game",
+            "label": "I'll stick to my game",
+            "tradeoff": "Your answer is remembered. It gives you no work and changes no money or skills.",
+            "outcome_copy": "You tell Mara you'd rather keep your hours for your own game."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your answer is remembered. It gives you no work and changes no money or skills.",
+            "outcome_copy": "You tell Mara you haven't decided and take on no job today."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-05."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "Short practical question \"Can someone walking in off the street work out how to play it?\" and the opening \"Mara Bell here\" fit her voice. The dry humor is thin, and the second paragraph is flat and administrative."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "\"There's also paid work\" and \"a little pay\" in the headline read as if paid work were news, when the founder has taken jobs for two months. The letter never says what a cabinet is or that a platform can now be bought, so the \"your own game\" framing lacks grounding."
+        },
+        "choices_honest": {
+          "score": 5,
+          "reason": "The \"contract\" choice says \"Opens the list of paid jobs\", but the wiring only writes a value and a proposal that quotes a freelance contract, with a later confirmation. It does not open a list. \"pays what the job says\" also overpromises, because the quote is not confirmed and depends on worker time and the offer still being available. The two other choices correctly say they only remember the answer."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Sentences are short, plain and free of hype and slang. The headline \"Cabinet room, and a little pay\" and \"They'd take time from your own game\" read a bit like a notice and less like a personal letter to a one-person garage studio."
+        }
+      },
+      "total": 85,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "choices_honest"
+      ]
+    },
+    {
+      "round": 2,
+      "role": "refiner",
+      "letter": {
+        "headline": "A cabinet, and a platform to buy",
+        "body": "Mara Bell here, Lantern Venue Cooperative. I've got room for a cabinet. Can someone walking in off the street work out how to play it? Or do they just stand there and look at it?\n\nIt's January, so you can buy a platform now, and a cabinet is the box a game lives in. You've been taking paid jobs since November. I can offer you a freelance contract on venue controls or cabinets. I'll quote it first.",
+        "choices": [
+          {
+            "id": "contract",
+            "label": "Quote me a contract",
+            "tradeoff": "Asks for a quote on a freelance contract. It needs your working time, and the offer must still stand when you confirm.",
+            "outcome_copy": "You ask Mara for a quote. Nothing is settled until you confirm it."
+          },
+          {
+            "id": "own_game",
+            "label": "I'll stick to my game",
+            "tradeoff": "Your answer is remembered. It gives you no work and changes no money or skills.",
+            "outcome_copy": "You tell Mara you'd rather keep your hours for your own game."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your answer is remembered. It gives you no work and changes no money or skills.",
+            "outcome_copy": "You tell Mara you haven't decided and take on no job today."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 8,
+          "reason": "body is 400 characters (wants 120-360)."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-05."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 8,
+          "reason": "Opens with short practical questions ('Can someone walking in off the street work out how to play it? Or do they just stand there and look at it?') and cares about the first ten seconds, which fits Mara. The dry humor is light, and 'Mara Bell here, Lantern Venue Cooperative' reads a little like a sign-off."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "'You've been taking paid jobs since November' correctly treats paid work as established, and 'It's January, so you can buy a platform now' fits the date. But 'a cabinet is the box a game lives in' explains an unfamiliar term to a player who has made no game, and the letter never mentions the garage, Steve or the bills. It also says nothing about the first game's setup charge, so the platform line feels detached."
+        },
+        "choices_honest": {
+          "score": 6,
+          "reason": "'contract' is accurate: 'Asks for a quote... needs your working time, and the offer must still stand' matches the guards. But the body says 'I can offer you a freelance contract... I'll quote it first', and the outcome 'Nothing is settled until you confirm it' leaves unclear whether a quote actually appears. The own_game and later tradeoffs are honest, though 'Ask me again later' implies a repeat ask. The game only stores the value 'later', and 'take on no job today' hints at a revisit the wiring doesn't promise."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Plain, short sentences, no hype and no slang. 'Or do they just stand there and look at it?' is dry and personal. It is slightly generic for a one-person garage studio, and 'a cabinet is the box a game lives in' reads a bit like explainer copy."
+        }
+      },
+      "total": 87,
+      "fixing": [
+        "fits_the_moment",
+        "choices_honest"
+      ]
+    },
+    {
+      "round": 3,
+      "role": "refiner",
+      "letter": {
+        "headline": "A cabinet, and a platform to buy",
+        "body": "Mara Bell, Lantern Venue Cooperative. I've got room for a cabinet. Can someone walking in off the street work out how to play it?\n\nIt's January, so you can buy a platform. A first game needs its setup charge plus Steve's garage bills while it's made. Paid jobs since November roughly cover those bills. Want a quote on controls work?",
+        "choices": [
+          {
+            "id": "contract",
+            "label": "Quote me a contract",
+            "tradeoff": "Asks for a quote on a freelance contract. It needs your working time, and the offer must still stand when you confirm.",
+            "outcome_copy": "You ask Mara for a quote. You'll get it to look over, and nothing is settled until you confirm."
+          },
+          {
+            "id": "own_game",
+            "label": "I'll stick to my game",
+            "tradeoff": "Your answer is remembered. It gives you no work and changes no money or skills.",
+            "outcome_copy": "You tell Mara you'd rather keep your hours for your own game."
+          },
+          {
+            "id": "later",
+            "label": "I haven't decided",
+            "tradeoff": "Your answer is remembered. It gives you no work and changes no money or skills.",
+            "outcome_copy": "You tell Mara you haven't decided and take on no job today."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-05."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "\"Can someone walking in off the street work out how to play it?\" nails Mara's short practical question about the first ten seconds. But the dry humor is thin, and the \"Mara Bell, Lantern Venue Cooperative.\" opener reads like a signature block, not speech."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "\"Paid jobs since November roughly cover those bills\" and \"It's January, so you can buy a platform\" fit the timeline, and it avoids \"first week\". But \"Steve's garage bills\" muddles the brief, which says studio bills, and \"Want a quote on controls work?\" doesn't tie to the open January jobs. It also never says that a first game has not been made yet."
+        },
+        "choices_honest": {
+          "score": 8,
+          "reason": "The 'later' and 'own_game' tradeoffs (\"gives you no work and changes no money or skills\") match the wiring exactly. The contract tradeoff is accurate about working time and the offer standing. But the outcome \"You'll get it to look over\" is slightly more than the runtime adapter guarantees, since the proposal is still 'requires_runtime_adapter'. The own_game outcome \"keep your hours for your own game\" is fine."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Short, plain sentences, no hype, no slang. It's a little flat and transactional: \"A first game needs its setup charge plus Steve's garage bills while it's made\" reads like a spec, not a personal letter to a one-person studio."
+        }
+      },
+      "total": 88,
+      "fixing": [
+        "voice",
+        "fits_the_moment"
+      ]
+    },
+    {
+      "round": 4,
+      "role": "refiner",
+      "letter": {
+        "headline": "A cabinet, and a platform to buy",
+        "body": "I've got room for a cabinet. Can someone walking in off the street work out how to play it? Ten seconds, tops.\n\nIt's January, so you can buy a platform. You've made no game yet, and a first one needs its setup charge plus the studio bills while it's made. Paid jobs roughly cover those bills.\n\nWant a quote on tuning a cabinet's controls?",
+        "choices": [
+          {
+            "id": "contract",
+            "label": "Quote me a contract",
+            "tradeoff": "Asks for a quote on a freelance contract. It needs your working time, and the offer must still stand when you confirm.",
+            "outcome_copy": "You ask Mara for a quote. You'll get it to look over, and nothing is settled until you confirm."
+          },
+          {
+            "id": "own_game",
+            "label": "I'll stick to my game",
+            "tradeoff": "Your answer is remembered. It gives you no work and changes no money or skills.",
+            "outcome_copy": "You tell Mara you'd rather keep your hours for your own game."
+          },
+          {
+            "id": "later",
+            "label": "I haven't decided",
+            "tradeoff": "Your answer is remembered. It gives you no work and changes no money or skills.",
+            "outcome_copy": "You tell Mara you haven't decided and take on no job today."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-05."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 6,
+          "reason": "The short questions fit: \"Can someone walking in off the street work out how to play it? Ten seconds, tops.\" The dry humor is thin, though, and \"Want a quote on tuning a cabinet's controls?\" reads like a menu prompt. It doesn't sound like a liaison from a venue cooperative."
+        },
+        "fits_the_moment": {
+          "score": 4,
+          "reason": "\"It's January, so you can buy a platform\" and \"Paid jobs roughly cover those bills\" explain paid work as if the player hadn't been doing it for two months. The letter never says the founder has been taking jobs since November. \"I've got room for a cabinet\" appears with no setup, and it names a Tune a cabinet's controls job, which does exist from 1972-01-01."
+        },
+        "choices_honest": {
+          "score": 6,
+          "reason": "The \"own_game\" and \"later\" tradeoffs are accurate: \"gives you no work and changes no money or skills.\" The \"contract\" outcome \"You'll get it to look over\" is fair, and \"nothing is settled until you confirm\" matches quoted_then_confirmed. The body says \"Want a quote on tuning a cabinet's controls?\", but the wiring is a generic freelance contract quote, so the specific job is not promised. \"I'll stick to my game\" implies the player has a game, and the letter itself says \"You've made no game yet.\""
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "The sentences are short, plain and free of hype. The one flat, slightly clinical line is \"a first one needs its setup charge plus the studio bills while it's made.\" It reads as explanation rather than a personal note to a one-person garage studio."
+        }
+      },
+      "total": 83,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "choices_honest"
+      ]
+    }
+  ],
+  "result": {
+    "id": "first_contract",
+    "kind": "original_story",
+    "headline": "A cabinet, and a platform to buy",
+    "body": "Mara Bell, Lantern Venue Cooperative. I've got room for a cabinet. Can someone walking in off the street work out how to play it?\n\nIt's January, so you can buy a platform. A first game needs its setup charge plus Steve's garage bills while it's made. Paid jobs since November roughly cover those bills. Want a quote on controls work?",
+    "speaker_id": "npc_mara_bell",
+    "trigger": {
+      "type": "campaign_day",
+      "not_before": "1972-01-05",
+      "once": true,
+      "late_load": "archive_without_interrupt"
+    },
+    "choices": [
+      {
+        "id": "contract",
+        "label": "Quote me a contract",
+        "tradeoff": "Asks for a quote on a freelance contract. It needs your working time, and the offer must still stand when you confirm.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "contract"
+        },
+        "proposal": {
+          "type": "quote_freelance_contract",
+          "status": "requires_runtime_adapter",
+          "commitment": "quoted_then_confirmed",
+          "guards": [
+            "available_worker_time",
+            "offer_still_available"
+          ]
+        },
+        "outcome_copy": "You ask Mara for a quote. You'll get it to look over, and nothing is settled until you confirm."
+      },
+      {
+        "id": "own_game",
+        "label": "I'll stick to my game",
+        "tradeoff": "Your answer is remembered. It gives you no work and changes no money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "own_game"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Mara you'd rather keep your hours for your own game."
+      },
+      {
+        "id": "later",
+        "label": "I haven't decided",
+        "tradeoff": "Your answer is remembered. It gives you no work and changes no money or skills.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.first_contract",
+          "value": "later"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Mara you haven't decided and take on no job today."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.first_contract",
+    "content_status": "authored_not_installed"
+  }
+}

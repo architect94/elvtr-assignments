@@ -1,0 +1,370 @@
+{
+  "scene": "first_ledger",
+  "accepted": false,
+  "before": 75,
+  "final": 88,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "Your first week in the garage",
+        "body": "Nell Hart here, from The Circuit Courier. A week in Steve's garage is a fair test of any desk.\n\nBetween the radio jobs and the bills, how did the week add up? I'd like to hear what took your time, and what the money did. If there's no game to show yet, that's part of the story too.",
+        "choices": [
+          {
+            "id": "receipts",
+            "label": "Start with the money",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with what the garage earned and what it spent."
+          },
+          {
+            "id": "schedule",
+            "label": "Start with where time went",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with how the week's hours were spent at the desk."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You put Nell off for now. The week's entries stay in the ledger."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-08."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "\"Nell Hart here, from The Circuit Courier\" and \"A week in Steve's garage is a fair test of any desk\" are warm and in character. But she never asks how a headline changes the work on this desk, and there is no headline or news hook, so the observant-correspondent angle is thin."
+        },
+        "fits_the_moment": {
+          "score": 2,
+          "reason": "The headline \"Your first week in the garage\" and the line \"A week in Steve's garage\" treat the studio as one week old. The trigger is 1972-01-08, so the studio is over two months old and has been doing paid jobs since 1971-11-01. \"Between the radio jobs and the bills\" is fine, but the framing is wrong."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff, \"Your reply is remembered. It doesn't assign work or change money or skills,\" matches the wiring, which only writes a remembered value, and the outcome copy promises nothing more. One small issue: \"The week's entries stay in the ledger\" for \"later\" is a slight extra claim, and \"first_ledger\" is not clearly what that line refers to."
+        },
+        "house_tone": {
+          "score": 7,
+          "reason": "Short, plain sentences with no hype or slang, and it suits a one-person garage studio. It's a little generic, since \"how did the week add up?\" and \"that's part of the story too\" lack concrete detail such as a named job or the new platform on 1 January."
+        }
+      },
+      "total": 83,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "house_tone"
+      ]
+    },
+    {
+      "round": 2,
+      "role": "refiner",
+      "letter": {
+        "headline": "A platform to buy, at last",
+        "body": "Nell Hart here, from The Circuit Courier. I'm writing about the smaller studios. Since 1 January a game platform can be bought. How does that headline change the work on your desk?\n\nYou've had two months of paid jobs and daily bills in Steve's garage. How did the week since New Year add up?",
+        "choices": [
+          {
+            "id": "receipts",
+            "label": "Start with the money",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with what the garage earned and what it spent."
+          },
+          {
+            "id": "schedule",
+            "label": "Start with where time went",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with how the week's hours were spent at the desk."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You put Nell off for now. The week's entries stay in the ledger."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-08."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 8,
+          "reason": "The opener \"How does that headline change the work on your desk?\" matches Nell's brief of warm, observant and desk-focused. \"Nell Hart here, from The Circuit Courier\" is a little stiff and introduces her more than a correspondent would after the first letter."
+        },
+        "fits_the_moment": {
+          "score": 6,
+          "reason": "\"You've had two months of paid jobs and daily bills\" and \"Since 1 January a game platform can be bought\" are correct for the date. But \"the week since New Year\" and the trigger \"first_week_settled\" tie the letter to a single week. Alex has been doing paid jobs for ten weeks, so the framing implies the week is a new milestone. The letter also never says that the paid jobs open on 1972-01-01 (Restore a venue's controls and the others) are the new work."
+        },
+        "choices_honest": {
+          "score": 6,
+          "reason": "The tradeoff lines (\"Your reply is remembered. It doesn't assign work or change money or skills.\") are honest about the first_ledger write. The outcome copy is less so. \"The week's entries stay in the ledger\" for 'later' suggests the ledger is touched. \"You tell Nell you'd start with how the week's hours were spent at the desk\" also invents a time-tracking detail the wiring doesn't record. The 'Start with where time went' label implies an hours breakdown that the game doesn't provide."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Sentences are short and plain, with no hype or slang. \"A platform to buy, at last\" is mildly breathless for a dry tone. \"I'm writing about the smaller studios\" is slightly generic rather than specific to one person in a garage."
+        }
+      },
+      "total": 88,
+      "fixing": [
+        "fits_the_moment",
+        "choices_honest"
+      ]
+    },
+    {
+      "round": 3,
+      "role": "refiner",
+      "letter": {
+        "headline": "A platform to buy, at last",
+        "body": "Nell Hart here, from The Circuit Courier. I'm writing about the smaller studios. Since 1 January a game platform can be bought. How does that headline change the work on your desk?\n\nYou've done paid jobs and paid daily bills in Steve's garage since November. Some new jobs opened on 1 January too. How do the books look now?",
+        "choices": [
+          {
+            "id": "receipts",
+            "label": "Start with the money",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with what the garage earned and what it spent."
+          },
+          {
+            "id": "schedule",
+            "label": "Start with the new jobs",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with the new jobs that opened on 1 January."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You put Nell off for now and tell her to ask again another day."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-08."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 6,
+          "reason": "Nell's opening \"Nell Hart here, from The Circuit Courier. I'm writing about the smaller studios.\" is stiff, and \"How does that headline change the work on your desk?\" fits her brief. But the letter has little of her warmth or observation. It reads like a template, not a correspondent who has noticed this particular garage."
+        },
+        "fits_the_moment": {
+          "score": 7,
+          "reason": "It correctly says paid jobs and daily bills have run \"since November\" and that the platform could be bought \"Since 1 January\", and it never says 'first week'. But \"Some new jobs opened on 1 January too\" is vague. The trigger is the first week settled, and the letter never links to that settlement. \"At last\" also reads as slightly off for a founder who knew the date."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff, \"Your reply is remembered. It doesn't assign work or change money or skills.\", matches the wiring, which only writes a value, and no outcome promises money or work. One small gap: the \"Ask me again later\" outcome says \"ask again another day\", which suggests Nell will return. The wiring does nothing to make that happen."
+        },
+        "house_tone": {
+          "score": 7,
+          "reason": "The sentences are short and plain with no hype or slang. The headline \"A platform to buy, at last\" is slightly grand. \"How do the books look now?\" is dry in a good way. The letter is generic, with few specifics about a one-person garage studio, such as the cot, the radio jobs or any job name."
+        }
+      },
+      "total": 88,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "house_tone"
+      ]
+    },
+    {
+      "round": 4,
+      "role": "refiner",
+      "letter": {
+        "headline": "A garage, a cot and a platform",
+        "body": "Nell Hart here, from The Circuit Courier. I'm writing about the smaller studios. What have you been working on? Since 1 January a game platform can be bought. Does that change the work at the door-and-crates desk?\n\nYou've lived on radio jobs and paid the daily bills in Steve's garage since November. That first week of the new year is now settled. How do the books look?",
+        "choices": [
+          {
+            "id": "receipts",
+            "label": "Start with the money",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with what the garage earned and what it spent."
+          },
+          {
+            "id": "schedule",
+            "label": "Start with the new jobs",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You tell Nell you'd start with the new jobs that opened on 1 January."
+          },
+          {
+            "id": "later",
+            "label": "Ask me again later",
+            "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+            "outcome_copy": "You put Nell off for now and tell her to ask again another day."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 8,
+          "reason": "body is 371 characters (wants 120-360)."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-08."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 5,
+          "reason": "Nell's warmth and her question about the desk are there, but \"Nell Hart here, from The Circuit Courier. I'm writing about the smaller studios. What have you been working on?\" reads like a cold-call press query. It also has no observation about a headline. The desk question \"Does that change the work at the door-and-crates desk?\" is on target but clumsy."
+        },
+        "fits_the_moment": {
+          "score": 3,
+          "reason": "\"That first week of the new year is now settled\" treats the first week of January as the start, but the studio is two months old. The trigger is a week-1 settlement record, and the letter's framing leans on the 'first week' idea the rule forbids. \"You've lived on radio jobs\" narrows the paid work to radio. The jobs list has more than that, and the line implies paid work is ending, when the jobs continue and new ones opened on 1 January. \"Since 1 January a game platform can be bought\" is accurate, but the letter never says no game has shipped."
+        },
+        "choices_honest": {
+          "score": 6,
+          "reason": "The tradeoffs are accurate: \"Your reply is remembered. It doesn't assign work or change money or skills.\" The labels and outcomes are mostly honest as well. \"Start with the new jobs\" and \"you'd start with what the garage earned and what it spent\" suggest a follow-up conversation or review that the game doesn't do. All three tradeoff lines are identical, so they don't tell the choices apart."
+        },
+        "house_tone": {
+          "score": 6,
+          "reason": "The sentences are short and there is no hype or slang. The headline \"A garage, a cot and a platform\" is nice. But \"I'm writing about the smaller studios. What have you been working on?\" is generic and press-release-like, and the questions pile up. \"The door-and-crates desk\" is awkward. The letter isn't very specific to this one-person studio."
+        }
+      },
+      "total": 78,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "choices_honest",
+        "house_tone"
+      ]
+    }
+  ],
+  "result": {
+    "id": "first_ledger",
+    "kind": "original_story",
+    "headline": "A platform to buy, at last",
+    "body": "Nell Hart here, from The Circuit Courier. I'm writing about the smaller studios. Since 1 January a game platform can be bought. How does that headline change the work on your desk?\n\nYou've had two months of paid jobs and daily bills in Steve's garage. How did the week since New Year add up?",
+    "speaker_id": "npc_nell_hart",
+    "trigger": {
+      "type": "first_week_settled",
+      "not_before": "1972-01-08",
+      "once": true,
+      "late_load": "archive_without_interrupt",
+      "conditions": [
+        "week_1_settlement_record_exists"
+      ]
+    },
+    "choices": [
+      {
+        "id": "receipts",
+        "label": "Start with the money",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_ledger",
+          "value": "receipts"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Nell you'd start with what the garage earned and what it spent."
+      },
+      {
+        "id": "schedule",
+        "label": "Start with where time went",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.first_ledger",
+          "value": "schedule"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Nell you'd start with how the week's hours were spent at the desk."
+      },
+      {
+        "id": "later",
+        "label": "Ask me again later",
+        "tradeoff": "Your reply is remembered. It doesn't assign work or change money or skills.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.first_ledger",
+          "value": "later"
+        },
+        "proposal": null,
+        "outcome_copy": "You put Nell off for now. The week's entries stay in the ledger."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.first_ledger",
+    "content_status": "authored_not_installed"
+  }
+}

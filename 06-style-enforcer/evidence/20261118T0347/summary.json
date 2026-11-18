@@ -1,0 +1,74 @@
+{
+  "run": "20261118T0347",
+  "root": "/home/claude/eog-mb",
+  "model": "claude-sonnet-5-5 via claude cli",
+  "rubric_threshold": 85,
+  "sources": [
+    {
+      "path": "source/data/story_studio_scenes.json",
+      "sha256": "cb22fac8faa66ed9e3897787d73113ae4ae909b18f2b3dce3e42f3da1ed15962"
+    },
+    {
+      "path": "source/data/story_timeline.player.json",
+      "sha256": "7155fa875828f7c5e925ce888dd8a3d803dcf65aa2ed2913bbcd805f7befb4bb"
+    },
+    {
+      "path": "source/data/founder_origins_v1.json",
+      "sha256": "6a49b0526f2661c7ef9addaeb4df0fff24b3c1c70c930ffc510276787d272e3c"
+    },
+    {
+      "path": "source/data/timeline.json",
+      "sha256": "43c23dfb621953743d86d52ab195ffe5ff07316f4e98433d0fdfe30561de0b96"
+    },
+    {
+      "path": "source/data/platform_catalogue_v1.json",
+      "sha256": "de3e3fa3c9fb25738dfefdb90346a963c6acd415c230cf75a9db700390954234"
+    },
+    {
+      "path": "source/data/freelance_briefs_v1.json",
+      "sha256": "5d4b1d4fe3d89cbfb6774fb57e3ceb200743ec14c4098aea130802ff739d72c2"
+    }
+  ],
+  "usage": {
+    "input": 752779,
+    "output": 24037,
+    "calls": 43
+  },
+  "scenes": [
+    {
+      "scene": "founders_notebook",
+      "accepted": true,
+      "before": 89,
+      "final": 93,
+      "rounds": 3
+    },
+    {
+      "scene": "relay_introduction",
+      "accepted": true,
+      "before": 88,
+      "final": 93,
+      "rounds": 4
+    },
+    {
+      "scene": "first_contract",
+      "accepted": false,
+      "before": 74,
+      "final": 88,
+      "rounds": 4
+    },
+    {
+      "scene": "first_ledger",
+      "accepted": false,
+      "before": 75,
+      "final": 88,
+      "rounds": 4
+    },
+    {
+      "scene": "first_release_letter",
+      "accepted": false,
+      "before": 83,
+      "final": 85,
+      "rounds": 4
+    }
+  ]
+}

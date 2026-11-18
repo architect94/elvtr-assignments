@@ -1,0 +1,285 @@
+{
+  "scene": "founders_notebook",
+  "accepted": true,
+  "before": 89,
+  "final": 93,
+  "rounds": [
+    {
+      "round": 1,
+      "role": "generator",
+      "letter": {
+        "headline": "Games you can buy, at last",
+        "body": "I'm writing about the smaller studios. A game machine can be bought from today, so how does that change the work on your desk in the garage?\n\nUntil now it's been radio jobs to pay the bills. What would you like to make first?",
+        "choices": [
+          {
+            "id": "readable",
+            "label": "Easy to pick up and play",
+            "tradeoff": "Tell Nell that clear controls and an easy first try matter to you.",
+            "outcome_copy": "You tell Nell a newcomer should be able to understand your game without much help."
+          },
+          {
+            "id": "inventive",
+            "label": "Unusual ideas, tried again",
+            "tradeoff": "Tell Nell you want room to experiment, even when an idea takes several tries.",
+            "outcome_copy": "You tell Nell you'd like to try ideas that might surprise people."
+          },
+          {
+            "id": "storyful",
+            "label": "Characters and small stories",
+            "tradeoff": "Tell Nell that characters and small stories matter to the games you want to make.",
+            "outcome_copy": "You tell Nell you'd like people to remember the characters as well as the game."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-01."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 6,
+          "reason": "\"I'm writing about the smaller studios\" and \"how does that change the work on your desk in the garage?\" fit Nell's habit of asking how a headline changes the work on this desk. But the letter is thin: it has little warmth or observation, and the headline \"Games you can buy, at last\" reads more like press copy than a correspondent's note."
+        },
+        "fits_the_moment": {
+          "score": 4,
+          "reason": "\"Until now it's been radio jobs to pay the bills\" is right that paid work came first. But \"A game machine can be bought from today\" is vague, and it skips the setup charge and the ongoing bills. \"What would you like to make first?\" fits, though the letter never acknowledges that two months of paid jobs came before this. The jobs are also all radio work, when the list includes numbers, explaining, and naming a knob."
+        },
+        "choices_honest": {
+          "score": 8,
+          "reason": "Each tradeoff is framed as telling Nell something (\"Tell Nell that clear controls and an easy first try matter to you\"), and each outcome is \"You tell Nell...\". That matches a wiring that only writes a remembered value. The \"even when an idea takes several tries\" line is slightly suggestive of a real commitment, and \"What would you like to make first?\" in the body hints at a decision the game does not make."
+        },
+        "house_tone": {
+          "score": 7,
+          "reason": "Sentences are short, there is no hype, and there is no slang. But \"at last\" in the headline leans toward marketing, and the body is flat. It lacks the dry, personal and specific detail of a one-person garage studio; \"the smaller studios\" is generic."
+        }
+      },
+      "total": 83,
+      "fixing": [
+        "voice",
+        "fits_the_moment",
+        "house_tone"
+      ]
+    },
+    {
+      "round": 2,
+      "role": "refiner",
+      "letter": {
+        "headline": "Two months of jobs, and now this",
+        "body": "I'm writing about the smaller studios. From today a game machine can be bought, and I'd like to know how that changes the work on your desk in the garage.\n\nYou've spent two months on paid jobs: radios, sums, a knob that needed a name. The bills run every day, and a first game needs its setup charge too. What would you like to make first?",
+        "choices": [
+          {
+            "id": "readable",
+            "label": "Easy to pick up and play",
+            "tradeoff": "Tell Nell that clear controls and an easy first try matter to you.",
+            "outcome_copy": "You tell Nell a newcomer should be able to understand your game without much help."
+          },
+          {
+            "id": "inventive",
+            "label": "Unusual ideas, tried again",
+            "tradeoff": "Tell Nell you want room to experiment, even when an idea takes several tries.",
+            "outcome_copy": "You tell Nell you'd like to try ideas that might surprise people."
+          },
+          {
+            "id": "storyful",
+            "label": "Characters and small stories",
+            "tradeoff": "Tell Nell that characters and small stories matter to the games you want to make.",
+            "outcome_copy": "You tell Nell you'd like people to remember the characters as well as the game."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 10,
+          "reason": "Headline, body, labels and outcomes all fit the letter card."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-01."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 7,
+          "reason": "Warm and curious in \"I'd like to know how that changes the work on your desk in the garage,\" which suits Nell's desk-focused question. But \"I'm writing about the smaller studios\" is a flat opener, and there's little observation of this particular desk beyond the list of jobs."
+        },
+        "fits_the_moment": {
+          "score": 8,
+          "reason": "It correctly treats the two months of paid jobs as history (\"You've spent two months on paid jobs\") and says \"From today a game machine can be bought.\" It also names the bills and setup charge accurately. A small slip: \"a knob that needed a name\" and \"sums\" are fine, but the letter says nothing of Steve's garage or the founder's radio strength, so it feels slightly generic."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Every tradeoff is framed as telling Nell something (\"Tell Nell that clear controls...\"), which matches a remembered-value write with no proposal. The outcome copy stays in what you say to Nell. Minor: \"room to experiment, even when an idea takes several tries\" hints at a working method the game does not grant."
+        },
+        "house_tone": {
+          "score": 8,
+          "reason": "Plain, short sentences with no hype or slang. The headline \"Two months of jobs, and now this\" is a little dry in a good way. \"What would you like to make first?\" is slightly generic, and \"Characters and small stories\" leans a touch toward brochure phrasing."
+        }
+      },
+      "total": 91,
+      "fixing": [
+        "voice"
+      ]
+    },
+    {
+      "round": 3,
+      "role": "refiner",
+      "letter": {
+        "headline": "Two months of jobs, and now this",
+        "body": "Nell Hart, The Circuit Courier. I'm writing about the smaller studios, and yours is the one with a door for a desk. From today a game machine can be bought. How does that change the work out in the garage?\n\nYou've spent two months on radios, sums and a knob that needed a name. The bills run every day, and a first game needs its setup charge too. What would you like to make first?",
+        "choices": [
+          {
+            "id": "readable",
+            "label": "Easy to pick up and play",
+            "tradeoff": "Tell Nell that clear controls and an easy first try matter to you.",
+            "outcome_copy": "You tell Nell a newcomer should be able to understand your game without much help."
+          },
+          {
+            "id": "inventive",
+            "label": "Unusual ideas, tried again",
+            "tradeoff": "Tell Nell you want room to experiment, even when an idea takes several tries.",
+            "outcome_copy": "You tell Nell you'd like to try ideas that might surprise people."
+          },
+          {
+            "id": "storyful",
+            "label": "Characters and small stories",
+            "tradeoff": "Tell Nell that characters and small stories matter to the games you want to make.",
+            "outcome_copy": "You tell Nell you'd like people to remember the characters as well as the game."
+          }
+        ]
+      },
+      "scores": {
+        "structure_locked": {
+          "score": 10,
+          "reason": "Only the writable text changed; ids, trigger, writes and proposals are identical."
+        },
+        "lengths": {
+          "score": 8,
+          "reason": "body is 382 characters (wants 120-360)."
+        },
+        "stand_in_names": {
+          "score": 10,
+          "reason": "No real company or product names; only the game's fictional stand-ins."
+        },
+        "chronology": {
+          "score": 10,
+          "reason": "Nothing is named before it exists on 1972-01-01."
+        },
+        "period_words": {
+          "score": 10,
+          "reason": "No words out of the 1971-72 period."
+        },
+        "facts": {
+          "score": 10,
+          "reason": "Names and places match the game's data."
+        },
+        "voice": {
+          "score": 8,
+          "reason": "Warm, observant and desk-focused: \"How does that change the work out in the garage?\" and \"the one with a door for a desk\" fit Nell well. Slightly thin on the 'how the headline changes the work' angle, since the question comes before any real headline, and the choices are about style rather than the desk."
+        },
+        "fits_the_moment": {
+          "score": 8,
+          "reason": "It correctly treats paid work as the past two months (\"radios, sums and a knob that needed a name\") and the machine as newly buyable (\"From today a game machine can be bought\"). Minor issue: \"Two months of jobs\" is fine, but the letter says nothing of Steve's garage or that no game is out yet, and \"a game machine\" is a little vague for a platform purchase."
+        },
+        "choices_honest": {
+          "score": 9,
+          "reason": "Each tradeoff only promises telling Nell something, e.g. \"Tell Nell that clear controls and an easy first try matter to you,\" which matches a write of a remembered value. One slip: \"room to experiment, even when an idea takes several tries\" hints at a working freedom the game doesn't grant."
+        },
+        "house_tone": {
+          "score": 9,
+          "reason": "Plain, short, dry sentences with no hype or slang. \"Two months of jobs, and now this\" is slightly breathless as a headline but not marketing. Labels like \"Unusual ideas, tried again\" are fine."
+        }
+      },
+      "total": 93,
+      "fixing": []
+    }
+  ],
+  "result": {
+    "id": "founders_notebook",
+    "kind": "original_story",
+    "headline": "Two months of jobs, and now this",
+    "body": "Nell Hart, The Circuit Courier. I'm writing about the smaller studios, and yours is the one with a door for a desk. From today a game machine can be bought. How does that change the work out in the garage?\n\nYou've spent two months on radios, sums and a knob that needed a name. The bills run every day, and a first game needs its setup charge too. What would you like to make first?",
+    "speaker_id": "npc_nell_hart",
+    "trigger": {
+      "type": "campaign_day",
+      "not_before": "1972-01-01",
+      "once": true,
+      "late_load": "archive_without_interrupt"
+    },
+    "choices": [
+      {
+        "id": "readable",
+        "label": "Easy to pick up and play",
+        "tradeoff": "Tell Nell that clear controls and an easy first try matter to you.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.founders_notebook",
+          "value": "readable"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Nell a newcomer should be able to understand your game without much help."
+      },
+      {
+        "id": "inventive",
+        "label": "Unusual ideas, tried again",
+        "tradeoff": "Tell Nell you want room to experiment, even when an idea takes several tries.",
+        "safe_default": false,
+        "writes": {
+          "key": "narrative.choice.founders_notebook",
+          "value": "inventive"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Nell you'd like to try ideas that might surprise people."
+      },
+      {
+        "id": "storyful",
+        "label": "Characters and small stories",
+        "tradeoff": "Tell Nell that characters and small stories matter to the games you want to make.",
+        "safe_default": true,
+        "writes": {
+          "key": "narrative.choice.founders_notebook",
+          "value": "storyful"
+        },
+        "proposal": null,
+        "outcome_copy": "You tell Nell you'd like people to remember the characters as well as the game."
+      }
+    ],
+    "delivery": "optional_inbox",
+    "priority": 60,
+    "seen_key": "scene.founders_notebook",
+    "content_status": "authored_not_installed"
+  }
+}
