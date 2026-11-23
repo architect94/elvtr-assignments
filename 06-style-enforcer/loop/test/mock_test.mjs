@@ -43,7 +43,10 @@ check("Changing the game's wiring (trigger date) is caught", wired.structure_loc
 
 const run = await runScene(game, rubric, "first_contract", scripted);
 check("Loop: round 1 scores below threshold, so it refines without a human", run.rounds[0].total < rubric.threshold && run.rounds.length === 2, run.rounds.map((r) => r.total));
-check("Loop: the Refiner is told exactly which rules failed and why", ["stand_in_names", "chronology", "period_words", "facts"].every((id) => refinerSaw.includes(id)) && refinerSaw.includes("Rally Table"), refinerSaw?.slice(0, 300));
+// Every rule scored under the rubric's fix_below (7 since Zach's call of 17 Nov) reaches the Refiner with its reason;
+// a rule at or above it (the planted "online" scores 7, a small quibble) is kept, not rewritten.
+const flagged = Object.entries(run.rounds[0].scores).filter(([, v]) => v.score < rubric.fix_below).map(([k]) => k);
+check("Loop: the Refiner is told exactly which rules failed and why", flagged.length >= 3 && ["stand_in_names", "chronology", "facts"].every((id) => flagged.includes(id)) && flagged.every((id) => refinerSaw.includes(id)) && refinerSaw.includes("Rally Table"), { flagged, saw: refinerSaw?.slice(0, 200) });
 check("Loop: the refined letter is accepted above threshold", run.accepted && run.final >= rubric.threshold, { final: run.final });
 check("Loop: the game's wiring is byte-identical in the accepted letter", ["id", "speaker_id", "trigger", "delivery", "seen_key", "content_status"].every((k) => JSON.stringify(run.result[k]) === JSON.stringify(original[k])) && run.result.choices.every((c, i) => JSON.stringify(c.writes) === JSON.stringify(original.choices[i].writes) && JSON.stringify(c.proposal) === JSON.stringify(original.choices[i].proposal)));
 check("Loop: every round's scores and reasons are kept as the receipt", run.rounds.every((r) => Object.keys(r.scores).length === rubric.rules.length && Object.values(r.scores).every((s) => s.reason)));
