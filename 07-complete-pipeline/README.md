@@ -1,50 +1,31 @@
 # Evolution of Gaming — Complete AI Dev Pipeline (ELVTR Assignment #7)
 
-**Status: in progress. Due 29 November 2026, 11:59 PM ET.** This README follows the assignment template; sections marked *(pending)* are filled from the recorded run, not from memory.
+**Student:** Zach Sutterfield · **Game:** Evolution of Gaming · **Engine:** Godot 4.5.2 (web, Windows, Android)
 
-## Play it (gate criterion)
+**Play it:** **[xalorin.itch.io/evolution-of-gaming](https://xalorin.itch.io/evolution-of-gaming)** *(FILL IN after upload)*. It runs in the browser. Press **Play**, name your studio, and take the first paid job from the garage card. No install, no account.
 
-**Playable link:** *(pending — the web build is being cut down from 387 MB to ~138 MB on the game's `task/web-build-size` branch so it loads inside the two-minute gate; it will be hosted on itch.io.)*
+**Pipeline run video:** *(FILL IN: link)* · **Full audit (long form):** [AUDIT.md](AUDIT.md) · **Evidence:** [evidence/title-run-2026-11-29/](evidence/title-run-2026-11-29/)
 
-How to play in under two minutes: open the link, wait for the title screen, press **New studio**, name your studio, and take the first paid job from the garage card. No install, no account.
+## The pipeline
 
-**Student:** Zach Sutterfield · **Capstone game:** Evolution of Gaming · **Engine:** Godot 4.5.2 (web export; Android debug APK also built)
+Evolution of Gaming is a studio-management game that opens on 1 November 1971, in a garage borrowed from your uncle Steve, before the first commercial video game. The pipeline shown here made the game's **living title screen**, start to finish:
 
-**Game concept:** a studio-management game that opens on 1 November 1971, before the first commercial video game, in a garage borrowed from your uncle Steve. You take paid work, buy your first platform when one exists, make games, hire, move, and grow through the real history of the industry, with every real company and product as a fictional stand-in and your own studio written into the news.
+```
+Zach's direction (voice notes) → Claude writes the art brief → Astra (ChatGPT) paints a storyboard pass
+   → Zach reviews → … 9 passes … → Astra builds a layered Godot art scene + handoff
+   → Claude wires it into the game → targeted engine tests → build → itch.io / Downloads
+```
 
-## Pipeline source code and engine integration
+- **Run:** 28 Nov 11:11 → 29 Nov 14:32, 12 commits on `astra/title-opening`, 9 storyboard passes, 5 motion proofs. The output is one Godot scene, `living_title_art.tscn`, with 31 sprite layers drawn from 29 painted textures, 4 shaders and a ribbon route file.
+- **Into the engine:** the game's title instantiates that scene (`source/scripts/title_scene.gd`) and drives only its clock. Astra can repaint a layer or move the ribbon (`rainbow_motion.json`) and the game picks it up with no code change. Integration commit `09268931` on `task/living-title` in `architect94/evolution-of-gaming`.
+- **Proof it works in game:** [in_game_entrance_1440x810.jpg](evidence/title-run-2026-11-29/in_game_entrance_1440x810.jpg), seven moments of the real entrance captured from the engine. `test_title_scene`: 18 checks, 0 failures. Those checks cover one ribbon, one cat, a tap that skips without pressing Play, the clock kept across Options, and reduced motion.
 
-**Pipeline repository:** `architect94/elvtr-assignments` (this repo) — the pipeline is the audio pipeline: *(pending: folder name)*. The game repository is `architect94/evolution-of-gaming`.
+## Audit (short form; every answer is expanded in [AUDIT.md](AUDIT.md))
 
-**Pipeline run video:** *(pending — screen recording of the next real run: the licensed music/sound library matched against the game's music and sound slots, with Suno/synthesized fallbacks for anything the library lacks.)*
+**1. What it produced, what's still manual.** It produced a shipped, animated title scene (paper wash, room, window street life, five live screens, Oliver the cat, one ribbon) and the code that plays it. Still manual: Zach's review of each pass; carrying messages between Claude and Astra by hand; the itch.io upload; signing a release build. Removing them would take a shared message board both agents read and write (the hub exists, but it isn't wired to ChatGPT), a written style contract the art is checked against before Zach sees it, and an upload script (itch's `butler`).
 
-**Automated flow:** the pipeline writes finished OGG files and a manifest (`source/assets/audio/music/music_manifest.json`) into the game checkout; the game's music player reads the manifest at start (roles → files, loop offsets applied in code), so a new or replaced track plays in the engine with no .import edit, scene change or code change. Sound effects follow the same pattern *(pending: SFX manifest)*.
+**2. What I'd change.** I'd lock the base scene and the layer contract *before* the first storyboard. Pass 1 repainted the whole room in a different style and spent two passes getting back. I'd have started Astra from the shipped room, already split into layers, with a one-page constraints file: style, the buttons stay, a fixed canvas size. I did exactly that from pass 2 on, and the passes converged.
 
-## Pipeline audit and cost analysis
+**3. Cost of the real run.** Total: **$ (FILL IN)**. That's subscription time measured over the run: ChatGPT (Astra) $(FILL)/mo and Claude $(FILL)/mo, prorated over the ~27 hours of the run. Most expensive step: **iteration on the storyboard**, 9 passes for 1 approved board. Sustainable for a solo developer? Yes on flat subscriptions. The limit is usage caps, not dollars: one Claude model hit its usage limit mid-review on 28 Nov.
 
-*(The template header says ">20 PAGE"; the rubric says a ~1-page README audit. Asking Avery on 23 Nov which applies; this README is written to the rubric's length and can be expanded.)*
-
-### 1. Pipeline production and functionality
-- **What did the pipeline produce?** *(pending: the list of tracks and sounds present in the playable build, with their source — library, Suno, or synthesized — and the manifest entries that prove it.)*
-- **What manual steps remain?** *(pending: known today — Zach's listen-and-pick on candidate reels; the Settings slider default; editor re-import on first open.)*
-- **What would it take to eliminate them?** *(pending)*
-
-### 2. Architectural reflection
-- **Decision to change:** *(pending — candidate: Suno tracks were generated and looped first, then a licensed human-made library was bought; the library should have been the first pass and the generator the fallback.)*
-- **Specific alternative:** *(pending)*
-
-### 3. Cost analysis (from the actual run)
-- **Total actual run cost:** $*(pending)* — measured from the recorded run's receipts (model tokens, Suno credits, library licence amortisation).
-- **Most expensive pipeline step:** *(pending)*
-- **Solo/small-team sustainability:** *(pending)*
-
-### 4. Mid-project cost-reduction change
-- **Strategy/prompting — before:** *(pending)* | **after:** *(pending)*
-- **Token/API cost — before:** *(pending)* | **after:** *(pending)*
-
-## Questions for Avery (23 Nov)
-1. The template says ">20 PAGE" for the audit; the rubric calls for a roughly one-page README audit. Are both required?
-2. Does a direct Godot desktop download count for the two-minute playable-link requirement, or must it be a browser build?
-
-## Evidence
-`evidence/` *(pending — one folder per recorded run: receipts with token counts and costs, the video link, the manifest diff, and the in-game capture of the files playing.)*
+**4. Cost-reduction change made mid-project (measured).** Before: every change ran **all 155 engine tests, 23.0 minutes**. It was started six times in two days, and those runs ate about a day's worth of model usage. After (29 Nov), only the tests that cover what changed run, with a full pass only before a build: the garage cleanup's **11 tests, 1.2 minutes, 1,301 checks**. That's **95% less test time per change**. The full pass still exists and still gates builds.

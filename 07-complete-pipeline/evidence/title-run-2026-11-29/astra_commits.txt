@@ -1,0 +1,12 @@
+76a521de | 29 Nov 14:32 | Settle Oliver on the organizer and ground the living title furniture
+ec0286f6 | 29 Nov 14:16 | Set the title desk inside the painted edge and perch Oliver on the drawer lid
+283d8921 | 29 Nov 14:01 | Animate the approved living title, ground the desk and hand off the art scene
+a8c66306 | 29 Nov 13:32 | Preview a wider title ribbon descending the cream page with two circular turns
+b8389ea9 | 29 Nov 13:20 | Show one ribbon circle at the title, Play and lower-left About
+be1d8985 | 29 Nov 13:11 | Match all three title ribbon loops and tuck the exit behind the painted floor
+88494d4b | 28 Nov 21:00 | Storyboard the level header entry, linked circles and low desk exit
+aba07d62 | 28 Nov 14:03 | Storyboard the circular title ribbon and both clean seam crossings
+8244bee6 | 28 Nov 13:21 | Revise the travelling title ribbon, trade prints and registered window light
+720bda1e | 28 Nov 12:32 | Revise the title opening and split the painted lounge into animation layers
+0686529a | 28 Nov 11:58 | Revise the opening storyboard on the shipped lounge and Godot menu
+985f889e | 28 Nov 11:11 | Storyboard the title opening and its paper-side fallback
