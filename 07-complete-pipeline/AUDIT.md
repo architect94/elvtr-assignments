@@ -151,18 +151,19 @@ Every tool in this run is a **flat monthly subscription**, so the run has no per
 
 | Tool | Plan | Monthly price | Share of this run |
 |---|---|---|---|
-| ChatGPT (Astra) | *(FILL IN plan)* | $*(FILL)* | *(FILL: hours/messages on the title run)* |
-| Claude (Claude Code, reviewers) | *(FILL IN plan)* | $*(FILL)* | the integration, tests, builds and reviews |
+| ChatGPT (Astra) | ChatGPT Pro | $200 | storyboards, art, the Godot scene, Oliver fixes |
+| Claude (Claude Code, reviewers) | Claude Max | $100 | the integration, tests, builds and reviews |
+| Suno (the game's music) | Pro | $10 | not used in this run |
 | Godot 4.5.2 | open source | $0 | — |
 | itch.io hosting | free | $0 | — |
 
-**Total actual cost of the run = (ChatGPT + Claude monthly) × (27 h ÷ 720 h a month) = $*(FILL IN)*.**
+**Total actual cost of the run = ($200 + $100) × (27 h ÷ 720 h a month) = $11.25.** Neither plan went over its included usage. The whole studio's tool bill is $310 a month.
 
 That figure is the honest prorated cost. The real constraint is **usage caps**, not dollars. On 28 Nov a reviewer agent stopped mid-review with "You've hit your Fable limit · resets Nov 30, 4 am". I switched the session to Claude Opus 5.5 and re-ran the review. A cap like that costs time, not money, and on a deadline day time is the scarcer of the two.
 
 ### 3.2 The most expensive step
 
-**Storyboard iteration.** Nine passes produced one approved board. Each pass is an agent generation plus my review plus a relay. By commit timestamps, the loop ran from 11:11 on 28 Nov to 13:32 on 29 Nov. The engine build of the approved scene took 29 minutes (13:32 → 14:01). Claude's integration, from the handoff to a passing test, took about an hour. So iteration is about 90% of the run's length, and the reason is section 2.1.
+**Storyboard iteration, about $10 of the $11.25.** Nine passes produced one approved board. Each pass is an agent generation plus my review plus a relay. By commit timestamps, the loop ran from 11:11 on 28 Nov to 13:32 on 29 Nov. The engine build of the approved scene took 29 minutes (13:32 → 14:01). Claude's integration, from the handoff to a passing test, took about an hour. So iteration is about 90% of the run's length, and the reason is section 2.1.
 
 ### 3.3 Measured token use on the Claude side
 
