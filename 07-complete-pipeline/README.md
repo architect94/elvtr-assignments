@@ -4,7 +4,19 @@
 
 **Play it:** **[xalorin.itch.io/evolution-of-gaming](https://xalorin.itch.io/evolution-of-gaming)** *(FILL IN after upload)*. It runs in the browser. Press **Play**, name your studio, and take the first paid job from the garage card. No install, no account.
 
-**Pipeline run video:** *(FILL IN: link)* · **Full audit (long form):** [AUDIT.md](AUDIT.md) · **Evidence:** [evidence/title-run-2026-11-29/](evidence/title-run-2026-11-29/)
+**Full audit (long form):** [AUDIT.md](AUDIT.md) · **Evidence:** [evidence/title-run-2026-11-29/](evidence/title-run-2026-11-29/)
+
+## Deliverable 2: pipeline source code & engine integration
+
+**Pipeline repository link:** https://github.com/architect94/elvtr-assignments/tree/assignment-7/07-complete-pipeline (this write-up and its evidence). The pipeline's work lives in the game repository `architect94/evolution-of-gaming`: Astra's art on branch `astra/title-opening`, folder `source/assets/opening/title/`, and the integration on branch `task/living-title`.
+
+**Pipeline run video link:** *(FILL IN: link)*, a screen recording of a live run. Astra takes a fix brief for Oliver the cat, paints and animates it, and pushes it. Claude pulls it, tests it and builds it, and the fix plays in the game's title.
+
+### Integration breakdown
+
+**Target game engine:** Godot 4.5.2 (web export for the playable link; Windows and Android builds from the same project).
+
+**Automated flow:** the art agent's output is a native Godot scene (`living_title_art.tscn`), its painted layers, its shaders and a route file (`rainbow_motion.json`), committed straight into the game's own asset folder. The game's title screen (`source/scripts/title_scene.gd`) instantiates that scene by path and talks to it through two calls, `set_wash()` and `set_art_time()`, so it only drives the clock. Nothing is reformatted, re-imported by hand or rebuilt between the agent and the engine. When Astra repaints a layer, adds drawn cells to Oliver's sheet or reroutes the ribbon, the next build plays it with no code change. That happened twice on 29 Nov: commit `688af888` (Oliver's glances) went in as files only, and the title test (18 checks) passed unchanged.
 
 ## The pipeline
 
