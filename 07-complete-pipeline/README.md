@@ -4,7 +4,7 @@
 
 **Play it:** **[xalorin.itch.io/evolution-of-gaming](https://xalorin.itch.io/evolution-of-gaming)**. It runs in the browser. Press **Play**, name your studio, then open **Work** in the bottom bar and take your first paid job. No install, no account.
 
-**Full audit (long form):** [AUDIT.md](AUDIT.md) · **Evidence:** [evidence/title-run-2026-11-29/](evidence/title-run-2026-11-29/)
+**Full audit (long form, 34 pages with figures):** [AUDIT_Evolution_of_Gaming.pdf](AUDIT_Evolution_of_Gaming.pdf) · same text as [AUDIT.md](AUDIT.md) · **Evidence:** [evidence/title-run-2026-11-29/](evidence/title-run-2026-11-29/)
 
 ## Deliverable 2: pipeline source code & engine integration
 
