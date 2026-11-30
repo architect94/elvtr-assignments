@@ -63,6 +63,9 @@ Assignments 3 to 6 each built one piece of this: a crew, a content pipeline grou
 | 9 | `a8c66306` 13:32 | **Approved:** a wider ribbon descending the cream page with two circular turns |
 | Build | `283d8921` 14:01 | The approved title animated as a Godot scene; desk grounded; handoff to Claude |
 | Polish | `ec0286f6`, `76a521de` 14:16 / 14:32 | Desk inside the painted edge; Oliver settled on the organizer lid |
+| Live run (recorded) | `19d22268` 29 Nov evening | Oliver fix brief: head no longer separates at the shoulder, breathing stays in the body, tail sways, head turns. Claude pulled it, ran the title test, built all three platforms; the fix plays in the web build at the end of the video |
+
+The recorded run is the pipeline video. [`oliver_fix_in_engine.jpg`](evidence/title-run-2026-11-29/oliver_fix_in_engine.jpg) shows Oliver captured from the engine at 12 points across his 36-second cycle after that fix: no seam at the neck, the head turns, the tail moves.
 
 **Stage 4: engine scene.** Astra's final delivery isn't a picture. It's a scene the engine runs: `living_title_art.tscn`, 31 sprite layers from 29 painted textures, 4 shaders (ribbon, wash, breeze, beam-masked dust), and `rainbow_motion.json`, the one file that defines the ribbon's route. Its script exposes two calls: `set_wash(0..1)` and `set_art_time(seconds)`.
 
