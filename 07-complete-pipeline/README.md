@@ -32,7 +32,7 @@ Zach's direction (voice notes) → Claude writes the art brief → Astra (ChatGP
 - **Into the engine:** the game's title instantiates that scene (`source/scripts/title_scene.gd`) and drives only its clock. Astra can repaint a layer or move the ribbon (`rainbow_motion.json`) and the game picks it up with no code change. Integration commit `09268931` on `task/living-title` in `architect94/evolution-of-gaming`.
 - **Proof it works in game:** [in_game_entrance_1440x810.jpg](evidence/title-run-2026-11-29/in_game_entrance_1440x810.jpg), seven moments of the real entrance captured from the engine. `test_title_scene`: 18 checks, 0 failures. Those checks cover one ribbon, one cat, a tap that skips without pressing Play, the clock kept across Options, and reduced motion.
 
-## Audit (short form; every answer is expanded in [AUDIT.md](AUDIT.md))
+## Audit (short form; every answer is expanded in the 34-page [AUDIT_Evolution_of_Gaming.pdf](AUDIT_Evolution_of_Gaming.pdf))
 
 **1. What it produced, what's still manual.** It produced a shipped, animated title scene (paper wash, room, window street life, five live screens, Oliver the cat, one ribbon) and the code that plays it. Still manual: Zach's review of each pass; carrying messages between Claude and Astra by hand; the itch.io upload; signing a release build. Removing them would take a shared message board both agents read and write (the hub exists, but it isn't wired to ChatGPT), a written style contract the art is checked against before Zach sees it, and an upload script (itch's `butler`).
 
