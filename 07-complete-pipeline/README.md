@@ -2,7 +2,7 @@
 
 **Student:** Zach Sutterfield · **Game:** Evolution of Gaming · **Engine:** Godot 4.5.2 (web, Windows, Android)
 
-**Play it:** **[xalorin.itch.io/evolution-of-gaming](https://xalorin.itch.io/evolution-of-gaming)** *(FILL IN after upload)*. It runs in the browser. Press **Play**, name your studio, and take the first paid job from the garage card. No install, no account.
+**Play it:** **[xalorin.itch.io/evolution-of-gaming](https://xalorin.itch.io/evolution-of-gaming)**. It runs in the browser. Press **Play**, name your studio, then open **Work** in the bottom bar and take your first paid job. No install, no account.
 
 **Full audit (long form):** [AUDIT.md](AUDIT.md) · **Evidence:** [evidence/title-run-2026-11-29/](evidence/title-run-2026-11-29/)
 
