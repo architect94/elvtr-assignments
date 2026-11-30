@@ -246,7 +246,7 @@ The token side follows the same shape. A full test run means the agent reads 155
 | Game repo, branch `task/living-title`, commit `09268931` | The integration: `title_scene.gd`, `opening_ui.gd`, test, export rules |
 | Game repo, `evidence/regression/2026-11-28-text-buttons-full/` | The 155-suite full run used as "before" (39,470 checks, 0 failures) |
 | Game repo, `records/decisions/2026-11-29-no-old-saves-direct-push.md` | The decision that removed the old-save code and tests |
-| Pipeline run video | *(FILL IN link)* |
+| Pipeline run video | [Google Drive](https://drive.google.com/file/d/1BqZXSNqZLXW5O4yc9v5sZl-Nmqk9QyUP/view?usp=sharing) (13½ min, trimmed from 38 min) |
 
 ## 6. What this audit doesn't prove
 

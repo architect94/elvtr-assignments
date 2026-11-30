@@ -10,7 +10,7 @@
 
 **Pipeline repository link:** https://github.com/architect94/elvtr-assignments/tree/assignment-7/07-complete-pipeline (this write-up and its evidence). The pipeline's work lives in the game repository `architect94/evolution-of-gaming`: Astra's art on branch `astra/title-opening`, folder `source/assets/opening/title/`, and the integration on branch `task/living-title`.
 
-**Pipeline run video link:** *(FILL IN: link)*, a screen recording of a live run. Astra takes a fix brief for Oliver the cat, paints and animates it, and pushes it. Claude pulls it, tests it and builds it, and the fix plays in the game's title.
+**Pipeline run video link:** [https://drive.google.com/file/d/1BqZXSNqZLXW5O4yc9v5sZl-Nmqk9QyUP/view?usp=sharing](https://drive.google.com/file/d/1BqZXSNqZLXW5O4yc9v5sZl-Nmqk9QyUP/view?usp=sharing) (13½ minutes, trimmed from a 38-minute live recording; the long waits are cut). A screen recording of a live run. Astra takes a fix brief for Oliver the cat, paints and animates it, and pushes it. Claude pulls it, tests it and builds it, and the fix plays in the game's title.
 
 ### Integration breakdown
 
